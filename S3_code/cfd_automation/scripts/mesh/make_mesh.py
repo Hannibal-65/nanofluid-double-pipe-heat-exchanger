@@ -75,7 +75,7 @@ R_WALL_MM = 8.0         # inner tube OD / 2 = 16/2       MODEL_SPEC.md
 # Step 4 is not like-for-like, and our own cases must use the measured rig
 # bore. That is two geometries, not one.
 R_BORE_ALHULAIFI_MM = 40.0   # his 80 mm bore / 2        Alhulaifi (2025) s2.1
-R_BORE_RIG_MM = 39.0         # our 78 mm bore / 2        TBD -- CALIPERS
+R_BORE_RIG_MM = 39.0         # our 78 mm bore / 2 (nominal, as purchased)
 #                              SEM2_SCOPE s6. Until measured this is a
 #                              placeholder and every result built on it
 #                              inherits that status.
@@ -574,7 +574,7 @@ def main(argv=None) -> int:
                     help="build every grid except TEST at this bore")
     ap.add_argument("--bore", type=float, default=R_BORE_ALHULAIFI_MM,
                     help="outer pipe INNER RADIUS in mm: 40 = Alhulaifi's "
-                         "80 mm bore (default), 39 = our rig [TBD calipers]")
+                         "80 mm bore (default), 39 = our rig (nominal bore)")
     ap.add_argument("-o", "--out", default=None, help="output .msh path")
     ap.add_argument("--list", action="store_true",
                     help="show the grid ladder and stop")

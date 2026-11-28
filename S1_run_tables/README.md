@@ -22,6 +22,7 @@ The 413 runs were solved in three campaigns: 170 in the first, 116 in the second
 ## Notes
 
 - h and Nu are on the bulk-mean definition throughout.
+- `PREDICTIONS_FOR_THE_RIG.md` is kept byte for byte as it stood on 30 October 2026, because Table E.4 of the report prints its checksum. The cells it leaves open are the measurements that did not exist on that date; the report gives them in Chapter 9.
 - The 16 hybrid runs of the first campaign that were superseded by the hybrid runs of the second are kept in the first campaign's table and marked in `APPENDIX_CFD_RUN_TABLES.md`.
 - The scripts that produced these tables are in `../S3_code/`.
 - `PREDICTIONS_ADDENDUM_V2.md` is the first version of the addendum and holds estimates, not solved values.

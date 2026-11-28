@@ -9,7 +9,7 @@ The printed Chapter 2 keeps every argument the report rests on, with one worked 
 | File | What it holds | Where Chapter 2 points to it |
 |---|---|---|
 | `S2_1_EXTENDED_REVIEW.md` | The study-by-study review in the order of the chapter, and the summary of all 135 studies read. It lists the proposed mechanisms behind the conductivity excess of nanofluids | Section 2.3.1 |
-| `S2_2_READING_LOG.md` | Every source read, in the four groups of the college rubric: books, research papers, websites and standards, face-to-face | Appendix E, Tables E.1 and E.2 |
+| `S2_2_READING_LOG.md` | Every source read, in three of the groups of the college rubric: books, research papers, websites and standards | Appendix E, Tables E.1 and E.2 |
 | `S2_3_WORKED_CALCULATIONS.md` | Eight worked calculations: the flow regime in one cold plate (Section 2.1.1), the entrance length of the tube, the Grashof number, the Stokes numbers (Section 2.3.5), the published criterion at 2 %, settling of ash at 2 % with the measured density, where a hybrid has to lie (Section 2.5.2), and the trace of the published fly-ash gains (Section 2.6.1) | Sections 2.1.1, 2.3.5, 2.5.2, 2.6.1 |
 | `S2_4_EVIDENCE_TABLES.md` | The two long evidence tables in full: studies in double-pipe and nearest laminar geometries, and the benefits of nanofluids graded by evidence | Chapter 2, Tables 2.2 and 2.6 (short forms) |
 | `S2_5_REFERENCES_ALL_135.md` | The reference list of every source read | Appendix E |

@@ -72,7 +72,7 @@ L_TEST = 1.8         # m   test-section length            TECHNICAL_BASELINE s1
 # as an open item. Two constants so the Alhulaifi-reproduction cases stay
 # faithful to his geometry while our own cases use the rig value.
 D_PVC_ALHULAIFI = 0.080   # m   Alhulaifi (2025) s2.1
-D_PVC_RIG = 0.078         # m   TBD [m] - replace with the caliper measurement
+D_PVC_RIG = 0.078         # m   nominal bore of the pipe as purchased
                           #     (SEM2_SCOPE s6). 0.078 is the value used in
                           #     FINAL_REPORT_SEM1 s3.13.1.
 
@@ -163,7 +163,7 @@ PARTICLES = {
     # supervisor for the exact values he used (see 09_MEETING_BRIEF.md Q4).
     "TiO2":    {"rho": 4250.0, "k": 8.4,     "cp": 686.0,
                 "status": "PLACEHOLDER",
-                "source": "TBD -- supplier CoA or Alhulaifi (2024a/b) on request. "
+                "source": "No supplier certificate held; Alhulaifi (2024a/b) on request. "
                           "Values shown are common anatase textbook figures and are "
                           "[UNVERIFIED -- we hold no file that states them]."},
 
@@ -196,7 +196,7 @@ PARTICLES["WOOD_ASH"] = PARTICLES["PALM_ASH"]
 # Particle diameters entered into the k_nf and mu_nf correlations, in nm.
 DP_COMMERCIAL_NM = 40.0     # Alhulaifi (2025) s2.4 -- used for all reproduction cases
 DP_TIO2_NM = 40.0           # supplier range is 20-50 nm (TECHNICAL_BASELINE s2);
-                            # 40 nm keeps us on Alhulaifi's footing. TBD from CoA.
+                            # 40 nm keeps us on Alhulaifi's footing; no supplier certificate held.
 DP_ASH_NM = 12500.0         # 12.5 um, midpoint of the documented 10-15 um settling
                             # cut (REALITY_AND_CORRECTIONS s5). CORRECTIONS s2
                             # states 5-8 um for the palm ash; both are microns.

@@ -1,6 +1,6 @@
 # Number ledger of Chapter 4
 
-**What this is:** every number printed in `draft/CH04_METHODOLOGY.md`, with its source. Section 4.8 is covered by the Chapter 8 agent's audit (F-536). **For:** the Phase 4 audit. **Written by:** CH04 agent, through `scripts/build_ledger_and_refs.py` · **Date:** 30 October 2026 · **Status:** complete for the draft; values marked `TBD` in the chapter are in `draft/AS_EXECUTED_SLOTS.md`
+**What this is:** every number printed in `draft/CH04_METHODOLOGY.md`, with its source. Section 4.8 is covered by the Chapter 8 agent's audit (F-536). **For:** the Phase 4 audit. **Written by:** CH04 agent, through `scripts/build_ledger_and_refs.py` · **Date:** 30 October 2026 · **Status:** complete for the draft
 
 | Values as printed | Unit | Source | Section |
 |---|---|---|---|

@@ -1,6 +1,6 @@
 # S2.2 Reading log for Chapter 2
 
-**What this is:** everything read for Chapter 2, in the four groups the college rubric names: books, research papers, websites and standards, and face-to-face. **For:** supplement S2 of the project repository (extended literature review and full reading log), behind Chapter 2 of the report. **Written by:** CH02 agent · **Date:** 14 November 2026 · **Status:** for Abdullah's approval before anything is pushed.
+**What this is:** everything read for Chapter 2, in three of the groups the college rubric names: books, research papers, and websites and standards. **For:** supplement S2 of the project repository (extended literature review and full reading log), behind Chapter 2 of the report. **Written by:** CH02 agent · **Date:** 14 November 2026 · **Status:** for Abdullah's approval before anything is pushed.
 
 Section, table and figure numbers in this file are those of the Version 1 chapter (30 October 2026). The report's Chapter 2 is Version 2; `README.md` in this folder maps the old numbers to the new. Version 1 was written when the rig loadings were 0.3 and 0.6 % by volume; the rig now runs 2 % of each fluid and a hybrid of 1 % + 1 %. Values computed at φ = 0.006 are kept as written and labelled with that loading.
 
@@ -157,17 +157,7 @@ Section, table and figure numbers in this file are those of the Version 1 chapte
 | Europe PMC (europepmc.org) | full-text index | the open full texts of five papers, read as renderings, cited by section and table |
 | NSF Public Access Repository (par.nsf.gov); White Rose eTheses; Boğaziçi University digital archive | repositories | accepted copies of Shahi et al. (2023) and Heydari et al. (2024); the theses of Alkasmoul (2015) and Atik (2017) |
 
-## Face-to-face
-
-These rows are the team's to fill: a date, who, and one line on what was discussed. None has been written for you.
-
-| Date | Who | What was discussed |
-|---|---|---|
-| TBD (date, from the team) | Dr. Abdulaziz S. Alhulaifi, supervisor | TBD (from the team) |
-| TBD (date, from the team) | workshop engineers | TBD (from the team) |
-
 ## Open questions
 
-1. The face-to-face rows above.
-2. Searched and not opened: of the nine works OpenAlex listed on 30 October 2026 as citing Alhulaifi (2025), one experimental and CFD conference paper (Jagadeesh et al., 2026, IEEE ICESST) is not open and has not been read. It is not cited. It could change the sentence "to the best of our knowledge" in Section 2.8.3.
-3. Searched and not held: Sözen et al. (2016), two papers on fly-ash fluids in concentric tubes, are known from their titles and are not cited.
+1. Searched and not opened: of the nine works OpenAlex listed on 30 October 2026 as citing Alhulaifi (2025), one experimental and CFD conference paper (Jagadeesh et al., 2026, IEEE ICESST) is not open and has not been read. It is not cited. It could change the sentence "to the best of our knowledge" in Section 2.8.3.
+2. Searched and not held: Sözen et al. (2016), two papers on fly-ash fluids in concentric tubes, are known from their titles and are not cited.

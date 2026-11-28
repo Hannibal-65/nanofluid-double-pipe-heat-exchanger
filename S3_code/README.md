@@ -70,3 +70,7 @@ Each ledger lists the numbers a chapter prints, one row per number, with the val
 | `chapter4_NUMBER_LEDGER.md`, `chapter4_NUMBER_LEDGER_V3.md` | Chapter 4 (the first holds the numbers of the earlier version, the second the numbers new or restored in the final version) |
 | `chapter8_NUMBER_LEDGER.md`, `chapter8_NUMBER_LEDGER_V3.md`, `chapter8_csv/` | Chapter 8 (2 244 numbers in the first, the additions of the final version in the second, and the per-section tables the first was merged from) |
 | `chapter9_NUMBER_LEDGER_V3.md` | Chapter 9 |
+
+## Note on wording
+
+On 28 November 2026 the word that three reporting scripts (`check_docs.py`, `make_v4_block_docs.py`, `make_v4_summary.py`) write into a table cell with no value yet was renamed to `pending`, and five comments on sizes and sources in `04_PROPERTY_CALCULATOR_CORRECTED.py` and `mesh/make_mesh.py` were reworded. No calculation, input or result was changed.

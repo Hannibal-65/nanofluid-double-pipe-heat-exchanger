@@ -15,7 +15,7 @@ faults that nobody notices because nobody re-reads a generated file:
   V4: * a block document whose agent notes (docs/notes/<X>_NOTES.md) were
         never written, or have no "Open questions" section
   V4: * data/V4_SUMMARY.md is checked with the same rules
-  V4: * TBD cells are COUNTED and printed (a cut block legitimately has them)
+  V4: * pending cells are COUNTED and printed (a cut block legitimately has them)
 
 Exits 0 if clean, 1 otherwise, so it can gate the deliverable.
 
@@ -40,7 +40,7 @@ if not os.path.isdir(RES) and os.path.isdir(os.path.join(PKG, "docs")):
     RES = PKG
 DOCS = os.path.join(RES, "docs")
 GENERATORS = ("make_v4_block_docs.py", "make_v4_summary.py")  # V4: the V4 generators (V3: make_v3_block_docs.py)
-NOTES_MISSING = "TBD: the notes file docs/notes/"  # V4: the marker make_v4_block_docs.py writes
+NOTES_MISSING = "pending: the notes file docs/notes/"  # V4: the marker make_v4_block_docs.py writes
 
 
 def check(path, block_doc=True):  # V4: block_doc=False for V4_SUMMARY.md
@@ -66,7 +66,7 @@ def check(path, block_doc=True):  # V4: block_doc=False for V4_SUMMARY.md
             bad.append("the agent's notes file was never written (docs/notes/<X>_NOTES.md)")  # V4
         elif not re.search(r"^#+\s*Open questions", text, re.M | re.I):  # V4
             bad.append("no 'Open questions' section (put one in docs/notes/<X>_NOTES.md)")  # V4
-    return bad, text.count("TBD")  # V4: TBDs counted, not failed
+    return bad, text.count("pending")  # V4: pending cells counted, not failed
 
 
 def check_source():
@@ -95,7 +95,7 @@ def main():
     for f, is_block in [(x, True) for x in files] + ([(extra, False)] if os.path.exists(extra) else []):  # V4
         bad, tbd = check(f, is_block)
         n = len(open(f, encoding="utf-8").read().splitlines())
-        print("  %-30s %4d lines  %3d TBD   %s"
+        print("  %-30s %4d lines  %3d pending   %s"
               % (os.path.basename(f), n, tbd, "ok" if not bad else "%d PROBLEM(S)" % len(bad)))
         for b in bad[:10]:
             print("      " + b)

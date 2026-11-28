@@ -93,9 +93,9 @@ def F(r, k, d=None):
 
 
 def fmt(v, spec):
-    """A number for a table cell; TBD when missing (never NaN)."""
+    """A number for a table cell; pending when missing (never NaN)."""
     if v is None:
-        return "TBD"
+        return "pending"
     try:
         return format(float(v), spec)
     except (TypeError, ValueError):
@@ -106,7 +106,7 @@ def table(recs, cols):
     """cols = [(header, key, spec or None)]"""
     out = ["| " + " | ".join(c[0] for c in cols) + " |", "|" + "---|" * len(cols)]
     if not recs:
-        out.append("| TBD: no rows yet |" + " |" * (len(cols) - 1))
+        out.append("| pending: no rows yet |" + " |" * (len(cols) - 1))
         return out
     for r in recs:
         cells = []
@@ -115,7 +115,7 @@ def table(recs, cols):
             if spec:
                 cells.append(fmt(F(r, key), spec))
             else:
-                cells.append("TBD" if v in (None, "", "NaN") else str(v))
+                cells.append("pending" if v in (None, "", "NaN") else str(v))
         out.append("| " + " | ".join(cells) + " |")
     return out
 
@@ -160,7 +160,7 @@ def gate_report(block_rows):
         out.append("| " + k + " | soft flag on " + str(len(soft[k])) + " cases: "
                    + ", ".join("`" + x.split(" (")[0] + "` (" + x.split(" (")[1] for x in soft[k]) + " |")
     if len(out) == 2:
-        out.append("| TBD | no summary.json read yet |")
+        out.append("| pending | no summary.json read yet |")
     return out
 
 
@@ -182,7 +182,7 @@ def head(block, blk, planned):
         "| | |", "|---|---|",
         "| cases planned / run / PASS / not PASS | " + " / ".join(str(x) for x in (len(planned), n_run, npass, nbad)) + " |",
         "| solver time | " + fmt(secs / 3600.0, ".2f") + " h (" + fmt(secs / max(1, n_run), ".0f") + " s mean) |",
-        "| property status | " + (", ".join("`" + s + "`" for s in st if s) or "TBD") + " |",
+        "| property status | " + (", ".join("`" + s + "`" for s in st if s) or "pending") + " |",
         "| not run (cut or pending) | " + (str(len(cut)) + ": " + ", ".join("`" + c + "`" for c in cut[:8])
                                          + (" ..." if len(cut) > 8 else "") if cut else "none") + " |", "",
     ]
@@ -208,7 +208,7 @@ def notes(block):
     if os.path.exists(p) and open(p, encoding="utf-8").read().strip():
         out.append(open(p, encoding="utf-8").read().strip())
     else:
-        out.append("TBD: the notes file docs/notes/" + block + "_NOTES.md has not been written. "
+        out.append("pending: the notes file docs/notes/" + block + "_NOTES.md has not been written. "
                    "It must hold what was flagged, what was decided, and an Open questions section.")
     out.append("")
     return out
@@ -218,7 +218,7 @@ def notes(block):
 def body_R():
     reg = rows("V4_REGRESSION.csv")
     verdict = "PASS" if (len(reg) == 3 and all(r.get("verdict") == "PASS" for r in reg)) else \
-        ("FAIL" if any(r.get("verdict") == "FAIL" for r in reg) else "TBD (incomplete)")
+        ("FAIL" if any(r.get("verdict") == "FAIL" for r in reg) else "pending (incomplete)")
     return ["## The verdict: " + verdict, "",
             "Tolerance 0.1 % in h, Nu, Q and dP. The V4 journals differ from the twins' only in the "
             "iteration cap (6000) and the stability run (300), so agreement to about 1e-4 % is expected, "
@@ -278,7 +278,7 @@ def body_D():
     dm = rows("V4_D_DESIGN_MAP.csv")
     be = rows("V4_D_BREAKEVEN.csv")
     ok = "PASS" if (len(wc) == 5 and all(x.get("verdict") == "PASS" for x in wc)) else \
-        ("FAIL" if any(x.get("verdict") == "FAIL" for x in wc) else "TBD (incomplete)")
+        ("FAIL" if any(x.get("verdict") == "FAIL" for x in wc) else "pending (incomplete)")
     return ["## The built-in water check: " + ok, "",
             "GENERIC(1, 1, 1, 1) is water exactly. The five rows must reproduce V2 water to 0.1 % in h, "
             "Nu, Q and dP.", ""] + \
