@@ -1,0 +1,5 @@
+macro,value,source
+zzMdot,7.758,"a06_water_curve.csv, Re 800, column mdot (kg/s) x 1000"
+zzH,285.4,"a06_water_curve.csv, Re 800, column h"
+zzNu,6.58,"a06_water_curve.csv, Re 800, column Nu"
+zzQ,226.1,"a06_water_curve.csv, Re 800, column Q"

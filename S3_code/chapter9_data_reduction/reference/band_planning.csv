@@ -1,0 +1,13 @@
+family,phi_tio2_pct,phi_ash_pct,set,regime,U_bias_pct,source
+TiO2,2,0,A,no-gravity,0.362,REVISION_V3/band_recheck/BAND_RECHECK.md Section 3.4 (estimate: 0.6 % shifts x 3.33)
+TiO2,2,0,A,self-mixing,0.083,same
+TiO2,2,0,B,no-gravity,0.147,same (solved)
+TiO2,2,0,B,self-mixing,0.032,same (solved)
+PalmAsh,0,2,A,no-gravity,0.052,same (estimate)
+PalmAsh,0,2,A,self-mixing,0.012,same
+PalmAsh,0,2,B,no-gravity,0.091,same (estimate)
+PalmAsh,0,2,B,self-mixing,0.021,same
+Hybrid,1,1,A,no-gravity,0.199,same (estimate)
+Hybrid,1,1,A,self-mixing,0.046,same
+Hybrid,1,1,B,no-gravity,0.113,same (estimate)
+Hybrid,1,1,B,self-mixing,0.026,same

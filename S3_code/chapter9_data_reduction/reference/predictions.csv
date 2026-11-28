@@ -1,0 +1,20 @@
+family,phi_tio2_pct,phi_ash_pct,set,variant,status,Re400,Re800,Re1200,Re1600,Re2000,mean5,source
+TiO2,2,0,B,dispersed,solved and frozen (30 Oct),3.99,3.70,3.54,3.45,3.40,3.62,PREDICTIONS_FOR_THE_RIG.md Table P-5
+TiO2,2,0,B,clumped,solved and frozen (30 Oct),3.94,3.59,3.36,3.20,3.08,3.43,PREDICTIONS_FOR_THE_RIG.md Table P-5
+TiO2,2,0,A,,estimate (addendum version 1; solved value pending),3.54,3.38,3.23,3.11,3.00,3.25,PREDICTIONS_ADDENDUM_V2.md Section 3
+PalmAsh,0,2,A,,estimate (addendum version 1; solved value pending),2.28,2.05,1.81,1.64,1.48,1.85,PREDICTIONS_ADDENDUM_V2.md Section 3
+PalmAsh,0,2,B,,estimate (addendum version 1; solved value pending),-0.71,-0.82,-0.93,-1.05,-1.18,-0.94,PREDICTIONS_ADDENDUM_V2.md Section 3
+Hybrid,1,1,A,,estimate (addendum version 1; solved value pending),2.92,2.72,2.53,2.39,2.25,2.56,PREDICTIONS_ADDENDUM_V2.md Section 3
+Hybrid,1,1,B,,estimate (addendum version 1; solved value pending),1.64,1.45,1.27,1.14,1.02,1.31,PREDICTIONS_ADDENDUM_V2.md Section 3
+TiO2,1,0,B,dispersed,solved and frozen (30 Oct),1.98,1.84,1.76,1.72,1.69,1.80,PREDICTIONS_FOR_THE_RIG.md Table P-5
+TiO2,1,0,B,clumped,solved and frozen (30 Oct),1.96,1.78,1.67,1.59,1.53,1.71,PREDICTIONS_FOR_THE_RIG.md Table P-5
+TiO2,0.6,0,A,,frozen (30 Oct; solved or interpolated),1.05,1.00,0.96,0.93,0.89,0.97,PREDICTIONS_FOR_THE_RIG.md Table P-5
+TiO2,0.6,0,B,,frozen (30 Oct; solved or interpolated),1.18,1.10,1.05,1.03,1.01,1.08,PREDICTIONS_FOR_THE_RIG.md Table P-5
+PalmAsh,0,0.6,A,,frozen (30 Oct; solved or interpolated),0.73,0.66,0.59,0.53,0.49,0.60,PREDICTIONS_FOR_THE_RIG.md Table P-5
+PalmAsh,0,0.6,B,,frozen (30 Oct; solved or interpolated),-0.20,-0.21,-0.23,-0.24,-0.26,-0.23,PREDICTIONS_FOR_THE_RIG.md Table P-5
+Hybrid,0.3,0.3,A,,frozen (30 Oct; solved or interpolated),0.89,0.83,0.77,0.73,0.69,0.78,PREDICTIONS_FOR_THE_RIG.md Table P-5
+Hybrid,0.3,0.3,B,,frozen (30 Oct; solved or interpolated),0.49,0.45,0.41,0.39,0.38,0.42,PREDICTIONS_FOR_THE_RIG.md Table P-5
+TiO2,0.3,0,A,,frozen (30 Oct; interpolated or scaled),0.52,0.50,0.48,0.46,0.44,0.48,PREDICTIONS_FOR_THE_RIG.md Table P-5
+TiO2,0.3,0,B,,frozen (30 Oct; interpolated or scaled),0.59,0.55,0.53,0.51,0.50,0.54,PREDICTIONS_FOR_THE_RIG.md Table P-5
+PalmAsh,0,0.3,A,,frozen (30 Oct; interpolated or scaled),0.36,0.33,0.30,0.26,0.24,0.30,PREDICTIONS_FOR_THE_RIG.md Table P-5
+PalmAsh,0,0.3,B,,frozen (30 Oct; interpolated or scaled),-0.09,-0.10,-0.11,-0.11,-0.12,-0.11,PREDICTIONS_FOR_THE_RIG.md Table P-5

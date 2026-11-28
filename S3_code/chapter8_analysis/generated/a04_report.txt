@@ -1,0 +1,129 @@
+====================================================================================================
+1. THE FIVE FLUIDS' PROPERTIES FROM THE STUDY'S OWN EQS. 9-12 AT 295.15 K, 5 %, 40 nm (hand calculation)
+ fluid  rho_p   k_p  rho_ratio  k_ratio  mu_ratio  cp_mass  cp_vol  cp_mass_ratio  cp_vol_ratio  Pr_mass  Pr_vol  rhocp_ratio
+    Cu   8978 387.6     1.3991   1.1484    1.6956   2961.3    3991        0.70828       0.95456   6.9451    9.36      0.99092
+   CuO   6500    20     1.2751   1.0904    1.6956   3251.6  3998.8        0.77769       0.95641   8.0311  9.8767      0.99165
+ Al2O3   3600    36     1.1301   1.1061    1.6956   3636.7  4010.2        0.86981       0.95915   8.8551  9.7646      0.98295
+  SiO2   2200   1.2       1.06   1.0532    1.6956     3820  4007.1        0.91365       0.95841    9.769  10.248       0.9685
+FlyAsh    600 0.071    0.98001   1.0234    1.6956   4077.3  4011.7         0.9752       0.95951   10.731  10.558      0.95571
+water: Pr 6.6410
+hand values against the values in the run table: largest relative difference 4.4e-07; S1 and S2 differ in c_p only: True
+
+====================================================================================================
+2. CHANGE OF Nu AGAINST WATER AT THE SAME Re (bulk-mean; properties as published; water = S1 water)
+--- c_p by mass (S1)
+fluid   Cu  CuO  Al2O3  SiO2  FlyAsh  spread                             order
+Re                                                                            
+400   2.68 6.06   8.98 11.39   14.01   11.33  Cu < CuO < Al2O3 < SiO2 < FlyAsh
+800   2.40 6.35   9.56 12.41   15.42   13.01  Cu < CuO < Al2O3 < SiO2 < FlyAsh
+1200  2.32 6.56   9.91 12.97   16.16   13.84  Cu < CuO < Al2O3 < SiO2 < FlyAsh
+1600  2.27 6.68  10.11 13.29   16.58   14.31  Cu < CuO < Al2O3 < SiO2 < FlyAsh
+2000  2.23 6.75  10.23 13.50   16.85   14.62  Cu < CuO < Al2O3 < SiO2 < FlyAsh
+--- c_p as Eq. 10 is printed (S2)
+fluid    Cu   CuO  Al2O3  SiO2  FlyAsh  spread                             order
+Re                                                                              
+400   10.99 12.08  11.88 12.86   13.50    2.50  Cu < Al2O3 < CuO < SiO2 < FlyAsh
+800   11.66 13.06  12.78 14.04   14.85    3.19  Cu < Al2O3 < CuO < SiO2 < FlyAsh
+1200  12.07 13.60  13.29 14.68   15.56    3.50  Cu < Al2O3 < CuO < SiO2 < FlyAsh
+1600  12.29 13.91  13.58 15.04   15.98    3.68  Cu < Al2O3 < CuO < SiO2 < FlyAsh
+2000  12.44 14.11  13.77 15.28   16.23    3.80  Cu < Al2O3 < CuO < SiO2 < FlyAsh
+--- Re 2000 against the published values (Section 4.1 of the study)
+        published    S1  S1_minus_pub    S2  S2_minus_pub
+fluid                                                    
+Cu           2.52  2.23         -0.29 12.44          9.92
+CuO          6.84  6.75         -0.09 14.11          7.27
+Al2O3       10.55 10.23         -0.32 13.77          3.22
+SiO2        13.79 13.50         -0.29 15.28          1.49
+FlyAsh      17.16 16.85         -0.31 16.23         -0.93
+spread: published 14.64; S1 14.62; S2 3.80
+S1: largest |difference| 0.32, rms 0.27, mean -0.26, correlation 0.9999
+S2: largest |difference| 9.92, rms 5.74, correlation 0.9508
+--- the same S1 runs in h, in Nu on the other two definitions, and in duty (Re 2000)
+        S1_dNu  S1_dh  S1_dNu_inlet  S1_dNu_lm  S1_dQ
+fluid                                                
+Cu        2.23  17.40          2.56       2.19   4.56
+CuO       6.75  16.41          8.58       6.53   4.69
+Al2O3    10.23  21.93         13.05       9.90   6.12
+SiO2     13.50  19.53         17.35      13.06   5.81
+FlyAsh   16.85  19.58         21.69      16.32   6.01
+the study's statement 'from 400 to 2000 ... up to 65 %' (Section 4.3): Nu(Re 2000)/Nu(Re 400) - 1 in S1:
+   water   63.7 %
+   Cu      63.0 %
+   CuO     64.8 %
+   Al2O3   65.6 %
+   SiO2    66.8 %
+   FlyAsh  67.8 %
+
+====================================================================================================
+3. TABLE 1 OF THE STUDY (grid 10: h 267.816981, Nu 5.675059321) UNDER ITS TWO READINGS
+conductivity implied by Table 1, k = h D / Nu = 0.66069 W/m.K; Eq. 11 for CuO 5 % at 295.15 K gives 0.65546; water 0.60110
+                                                                              reading      h     Nu       k  h_vs_Table1_pct  Nu_vs_Table1_pct
+A: Re 800, h referred to the inlet temperature, properties at the solved bulk (V2 B1) 270.49 5.6861 0.66598          0.99646           0.19376
+B: Re 400, bulk-mean h (its Eqs. 13, 17), properties at 295.15 K, c_p by mass (V3 S1) 263.15 5.6206 0.65546          -1.7437          -0.96015
+                                       B': as B with c_p as Eq. 10 is printed (V3 S2) 278.08 5.9396 0.65546           3.8331            4.6611
+                                                 (for contrast) Re 800, bulk-mean, S1 320.77 6.8513 0.65546           19.771            20.726
+                                          (for contrast) Re 800, inlet-referenced, S1 251.74 5.3769 0.65546          -6.0028           -5.2533
+--- the ten grids, reading A (22 September grid study, CuO 5 %, Re 800, inlet-referenced)
+ grid  elements  cells_ours  Nu_study  Nu_ours_inlet  h_study  h_ours_inlet  Nu_diff_pct  h_diff_pct
+    1     42000       42000   5.68309         5.6943  268.196        270.88     0.197265     1.00065
+    2     49000       49000   5.68136         5.6909  268.115       270.718     0.167851    0.971001
+    3     63000       63000   5.67891        5.68897  267.999       270.626     0.177061    0.980284
+    4     77000       77000   5.67774        5.68837  267.944       270.597     0.187146     0.99045
+    5     91000       91000   5.67678        5.68709  267.898       270.537     0.181678    0.984938
+    6    105000      105000     5.676         5.6867  267.862       270.518     0.188441    0.991755
+    7    119000      119000   5.67558        5.68659  267.842       270.513     0.194077    0.997436
+    8    133000      133000   5.67501        5.68619  267.815       270.494      0.19707     1.00045
+    9    147000      147000    5.6752        5.68606  267.823       270.488     0.191371    0.994709
+   10    161000      161000   5.67506        5.68603  267.817       270.486     0.193303    0.996656
+cell counts equal on all ten grids: True; change of Nu from grid 1 to grid 10: study -0.141 %, ours -0.145 %
+
+====================================================================================================
+4. PRESSURE DROP AND PUMPING POWER (S1; the study's Figs. 6 and 7 and Section 4.2)
+  Re  fluid  S1_dP  water_dP  S1_ddP   S1_V  S1_mdot  S1_pump  mu_r2_over_rho_r  dP_ratio  mu_r_over_rho_r
+ 400     Cu 16.754    8.1527  105.51  1.212   1.6956   2.4907            2.0551    2.0551            1.212
+ 400    CuO 18.383    8.1527  125.48 1.3298   1.6956   2.9984            2.2548    2.2548           1.3298
+ 400  Al2O3 20.742    8.1527  154.42 1.5005   1.6956   3.8176            2.5442    2.5442           1.5005
+ 400   SiO2 22.113    8.1527  171.23 1.5996   1.6956   4.3386            2.7123    2.7123           1.5996
+ 400 FlyAsh 23.918    8.1527  193.38 1.7302   1.6956   5.0761            2.9338    2.9338           1.7302
+2000     Cu 102.97    50.107  105.51  1.212   1.6956   2.4907            2.0551    2.0551            1.212
+2000    CuO 112.98    50.107  125.48 1.3298   1.6956   2.9984            2.2548    2.2548           1.3298
+2000  Al2O3 127.48    50.107  154.42 1.5005   1.6956   3.8176            2.5442    2.5442           1.5005
+2000   SiO2 135.91    50.107  171.23 1.5996   1.6956   4.3386            2.7123    2.7123           1.5996
+2000 FlyAsh    147    50.107  193.38 1.7302   1.6956   5.0761            2.9338    2.9338           1.7302
+(at the same Re in the same tube: velocity ratio = mu_r/rho_r, pressure-drop ratio = mu_r^2/rho_r)
+
+====================================================================================================
+5. THE STUDY'S FIVE FLUIDS UNDER SET B (V2 B1, properties follow temperature), Re 800 and 2000
+  Re  fluid  k_ratio  mu_ratio  cp_ratio  rho_ratio    dNu    dh     ddP
+ 800     Cu    1.161      1.11    0.7079      1.399 -9.085 5.509  -11.71
+ 800    CuO    1.146     1.121    0.7775      1.275 -6.249   7.4 -0.5397
+ 800  Al2O3     1.15     1.133    0.8697       1.13 -3.256 11.28   14.63
+ 800   SiO2    1.037      1.14    0.9136       1.06 0.3113 4.012   23.05
+ 800 FlyAsh   0.9376     1.148    0.9752     0.9802  4.799 -1.74   34.36
+2000     Cu    1.159     1.125    0.7081      1.399 -10.25  3.98   -9.44
+2000    CuO    1.145      1.13    0.7776      1.275 -7.329 6.071  0.4061
+2000  Al2O3     1.15     1.135    0.8698       1.13 -4.143 10.24    14.7
+2000   SiO2    1.037     1.138    0.9136       1.06  0.131 3.878   22.55
+2000 FlyAsh   0.9383     1.142    0.9752     0.9801  5.299  -1.2   33.08
+
+====================================================================================================
+6. THE STUDY'S CORRELATION, Eq. 31: Nu = 5.8648 Lambda^0.1542, with Lambda of Eq. 29
+   Lambda = (mdot c_p / (k L))^2 (A_tube / A); A = pi D L (its Eq. 13); A_tube = pi D^2 / 4 (the tube's cross-section)
+--- S1: 30 runs; Lambda 0.512 to 33.419; CFD against Eq. 31: -2.10 to +1.46 %, rms 1.04 %
+Re      400   800   1200  1600  2000
+fluid                               
+Al2O3  -0.08 -1.40 -1.01 -0.21 +0.72
+Cu     +1.46 -0.67 -0.67 -0.10 +0.67
+CuO    +0.21 -1.36 -1.09 -0.36 +0.52
+FlyAsh -1.49 -2.10 -1.40 -0.41 +0.62
+SiO2   -0.92 -1.85 -1.28 -0.38 +0.60
+water  +0.19 -1.65 -1.57 -0.96 -0.16
+--- S2: 25 runs; Lambda 1.017 to 32.352; CFD against Eq. 31: -2.10 to +0.99 %, rms 1.06 %
+Re      400   800   1200  1600  2000
+fluid                               
+Al2O3  -0.48 -1.51 -0.99 -0.11 +0.86
+Cu     +0.03 -1.21 -0.78 +0.05 +0.99
+CuO    -0.65 -1.62 -1.07 -0.18 +0.80
+FlyAsh -1.44 -2.10 -1.41 -0.44 +0.59
+SiO2   -1.09 -1.89 -1.26 -0.32 +0.68
+a power law fitted to our 30 S1 runs in the same variable: Nu = 5.8238 Lambda^0.1551, R^2 0.9977 (published: 5.8648, 0.1542, R^2 above 0.99)

@@ -1,0 +1,5 @@
+channel,role,ice_read_C,boil_read_C,gain_team
+T1,hot inlet,0.2,99.6,1.006
+T2,hot outlet,0.3,99.8,1.005
+T3,tube (cold) outlet,0.2,99.7,1.005
+T4,tube (cold) inlet,-0.1,99.4,1.005

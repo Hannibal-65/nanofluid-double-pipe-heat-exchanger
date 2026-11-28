@@ -1,0 +1,89 @@
+1. Reproducing Table P-6 with Chapter 8's own terms
+   no-gravity   s=0.05: measurement 1.21 (file 1.21); with k term 1.50 (file 1.50)
+   no-gravity   s=0.15: measurement 2.75 (file 2.75); with k term 2.90 (file 2.90)
+   self-mixing  s=0.05: measurement 0.83 (file 0.83); with k term 1.20 (file 1.20)
+   self-mixing  s=0.15: measurement 1.50 (file 1.50); with k term 1.74 (file 1.74)
+
+2. Terms re-derived at equal measured volumetric flow, on the current flows
+   local slope n at the five flows: [0.288 0.301 0.32  0.337 0.343]
+   flow, reading error of 1 % per fluid, after D-279 and the physics: (1-n) sqrt2 e = [1.01 0.99 0.96 0.94 0.93] %  (Chapter 8: 1.45 %)
+   flow, if each sample is weighed so that e = 0.4 %: [0.4  0.4  0.38 0.38 0.37] %
+   flow gap of 2 % left uncorrected moves h by: [0.57 0.6  0.63 0.67 0.68] %
+   bias left after cancellation, no-gravity: [0.027   nan 0.067   nan 0.109] % (nan = no solved row at that flow)
+   bias left after cancellation, self-mixing: [0.011   nan 0.019   nan 0.025] % (nan = no solved row at that flow)
+   (Chapter 8 scaled from the fixed-Re budget: 0.2 to 0.9 %)
+   (rho cp) ratio, TiO2 0.6 %: r = 0.698; ratio 0.9982; c_p,p +/-15 %, rho_p +/-4 %: 0.065 %; phi +/-5 %: 0.009 %
+   (rho cp) ratio, palm ash 0.6 %: r = 0.418; ratio 0.9965; c_p,p +/-15 %, rho_p +/-4 %: 0.039 %; phi +/-5 %: 0.017 %
+   h against T_b at fixed flow: (1-n) dlnk/dT = 0.20 %/K
+   h against T_b at fixed flow: (1-n) dlnk/dT = 0.18 %/K
+   inlet temperatures within 0.5 K between water and nanofluid sessions: 0.10 %
+
+3. TC-W read three times per block on its own meter
+   no-gravity   s=0.05: equal scatter 0.99 %; 0.1K/3: 1.09; 0.15K/3: 1.19; 0.1K/6: 1.04; 0.15K/6: 1.10
+   no-gravity   s=0.15: equal scatter 2.67 %; 0.1K/3: 2.70; 0.15K/3: 2.75; 0.1K/6: 2.69; 0.15K/6: 2.71
+   self-mixing  s=0.05: equal scatter 0.65 %; 0.1K/3: 0.68; 0.15K/3: 0.72; 0.1K/6: 0.66; 0.15K/6: 0.68
+   self-mixing  s=0.15: equal scatter 1.41 %; 0.1K/3: 1.42; 0.15K/3: 1.44; 0.1K/6: 1.42; 0.15K/6: 1.43
+
+4. Session drift: an offset in K, common to the five flows
+   no-gravity  : mean 1/dT_c 0.2041, mean 1/dT_w 0.1042; 1 K of offset on dT_c (with its wall share) = 22.3 % on the mean of five
+      s=0.05: bracket detects 66 mK at 95 %; that many mK on the mean of five = 1.47 %
+      s=0.15: bracket detects 197 mK at 95 %; that many mK on the mean of five = 4.41 %
+   self-mixing : mean 1/dT_c 0.1075, mean 1/dT_w 0.0487; 1 K of offset on dT_c (with its wall share) = 11.6 % on the mean of five
+      s=0.05: bracket detects 66 mK at 95 %; that many mK on the mean of five = 0.76 %
+      s=0.15: bracket detects 197 mK at 95 %; that many mK on the mean of five = 2.28 %
+   bracket limit with flow reading e = 1.0 %, slope -0.85: flow part 59 mK; limit [88, 206] mK
+   bracket limit with flow reading e = 0.4 %, slope -0.85: flow part 23 mK; limit [70, 199] mK
+   a multiplicative factor against an additive offset, for 0.10 K of offset found at the bracket:
+      factor 1.0206; at the five flows it removes [260. 143. 100.  77.  63.] mK, where the offset is 100 mK
+
+5. The band on the mean of five flows, per cent
+    annulus  s_K  drift_mK  per_flow_min  per_flow_max  measurement  with_k  drift_term
+ no-gravity 0.05         0          1.36          2.94         0.99    1.31        0.00
+ no-gravity 0.05        10          1.36          2.94         1.09    1.39        0.45
+ no-gravity 0.05        20          1.36          2.94         1.34    1.59        0.89
+ no-gravity 0.05        30          1.36          2.94         1.67    1.88        1.34
+ no-gravity 0.05        50          1.36          2.94         2.44    2.59        2.23
+ no-gravity 0.15         0          2.93          8.41         2.67    2.80        0.00
+ no-gravity 0.15        10          2.93          8.41         2.71    2.84        0.45
+ no-gravity 0.15        20          2.93          8.41         2.81    2.94        0.89
+ no-gravity 0.15        30          2.93          8.41         2.99    3.11        1.34
+ no-gravity 0.15        50          2.93          8.41         3.48    3.58        2.23
+self-mixing 0.05         0          1.16          1.62         0.65    1.08        0.00
+self-mixing 0.05        10          1.16          1.62         0.69    1.10        0.23
+self-mixing 0.05        20          1.16          1.62         0.80    1.17        0.46
+self-mixing 0.05        30          1.16          1.62         0.95    1.28        0.69
+self-mixing 0.05        50          1.16          1.62         1.32    1.58        1.16
+self-mixing 0.15         0          2.00          4.08         1.41    1.65        0.00
+self-mixing 0.15        10          2.00          4.08         1.43    1.67        0.23
+self-mixing 0.15        20          2.00          4.08         1.48    1.71        0.46
+self-mixing 0.15        30          2.00          4.08         1.57    1.79        0.69
+self-mixing 0.15        50          2.00          4.08         1.82    2.02        1.16
+
+   per flow, all terms and the conductivity term, drift 20 mK (95 %: 40 mK), per cent
+   no-gravity   s=0.05: [1.76 2.02 2.41 2.86 3.34]
+   no-gravity   s=0.15: [3.14 4.35 5.72 7.13 8.56]
+   self-mixing  s=0.05: [1.57 1.59 1.67 1.78 1.92]
+   self-mixing  s=0.15: [2.26 2.68 3.18 3.7  4.21]
+
+6. Absolute h and Nu, 95 %, one flow, three blocks
+   no-gravity   s=0.05: (h, Nu water, Nu nanofluid) [(3.6, 3.7, 3.9), (5.1, 5.2, 5.3), (6.7, 6.7, 6.9), (8.3, 8.4, 8.5), (10.0, 10.0, 10.1)]
+   no-gravity   s=0.15: (h, Nu water, Nu nanofluid) [(4.1, 4.2, 4.3), (5.7, 5.8, 6.0), (7.6, 7.7, 7.8), (9.5, 9.6, 9.6), (11.4, 11.5, 11.5)]
+   self-mixing  s=0.05: (h, Nu water, Nu nanofluid) [(2.6, 2.8, 3.0), (3.1, 3.3, 3.5), (3.7, 3.9, 4.0), (4.3, 4.5, 4.6), (4.9, 5.0, 5.2)]
+   self-mixing  s=0.15: (h, Nu water, Nu nanofluid) [(2.8, 3.0, 3.2), (3.5, 3.6, 3.8), (4.2, 4.3, 4.5), (4.9, 5.0, 5.2), (5.6, 5.7, 5.8)]
+   flow 400: bias on dT_c 2.2 %, on T_w-T_b 2.3 %
+   flow 800: bias on dT_c 4.1 %, on T_w-T_b 2.4 %
+   flow 1200: bias on dT_c 5.8 %, on T_w-T_b 2.6 %
+   flow 1600: bias on dT_c 7.5 %, on T_w-T_b 2.7 %
+   flow 2000: bias on dT_c 9.2 %, on T_w-T_b 2.8 %
+
+7. Probe tees about one finger (taken as 20 mm) from the end caps
+   bare UA = 0.0139 W/K
+   cold outlet, flow 400: 0.134 W, 8.8 mK bare
+   cold outlet, flow 2000: 0.001 W, 0.0 mK bare
+   hot inlet: 0.416 W, 3.3 mK bare
+
+8. Reading a 60 s timed sample, 95 %
+   219 mL: 1 L cylinder, 10 mL marks: 2.31 %; 250 mL or matched cylinder, half a mark 1 mL: 0.57 %; weighed: 0.33 %
+   466 mL: 1 L cylinder, 10 mL marks: 1.12 %; 250 mL or matched cylinder, half a mark 1 mL: 0.40 %; weighed: 0.33 %
+   715 mL: 1 L cylinder, 10 mL marks: 0.77 %; 250 mL or matched cylinder, half a mark 1 mL: 0.36 %; weighed: 0.33 %
+   965 mL: 1 L cylinder, 10 mL marks: 0.62 %; 250 mL or matched cylinder, half a mark 1 mL: 0.35 %; weighed: 0.33 %

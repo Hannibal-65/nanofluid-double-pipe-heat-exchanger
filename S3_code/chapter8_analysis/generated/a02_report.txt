@@ -1,0 +1,272 @@
+====================================================================================================
+1. SOLVER SETTINGS AS TYPED INTO FLUENT (final-pass journal of every run)
+journals read: 441 ({'V2': 170, 'V4': 127, 'V3': 116, 'grid study 22 Sep': 26, 'V2 grid_check': 2})
+  axisymmetric          : {'yes': 441}
+  energy                : {'yes no no no yes': 441}
+  laminar               : {'yes': 441}
+  p-v coupling          : {'20': 441}
+  pressure scheme       : {'12': 441}
+  momentum scheme       : {'1': 441}
+  energy scheme         : {'1': 441}
+  criteria (solve)      : {'1e-6 1e-6 1e-6 1e-6': 441}
+  criteria (stability)  : {'1e-12 1e-12 1e-12 1e-12': 441}
+  gravity lines         : {0: 441}
+  iterate cap by source: {'V2': [4000], 'V2 grid_check': [4000], 'V3': [4000], 'V4': [6000], 'grid study 22 Sep': [4000]}
+  stability iterations by source: {'V2': {100: np.int64(170)}, 'V2 grid_check': {100: np.int64(2)}, 'V3': {100: np.int64(116)}, 'V4': {300: np.int64(123), 3000: np.int64(4)}, 'grid study 22 Sep': {100: np.int64(26)}}
+
+====================================================================================================
+2. THE GRID STUDY (22 September, 26 runs) AND THE TWO V2 grid_check RUNS
+fluid  grid branch  N_x  N_r  cells     t1_mm      Nu  dNu_vs_A10_pct      dP  ddP_vs_A10_pct  iter_conv  wall_drift_K  wall_drift_pct_of_dT
+  CuO   A01      A  300  140  42000 0.0500112 7.12769        0.182418 34.0553       -0.248479        543     0.0162752              0.145017
+  CuO   A02      A  350  140  49000 0.0500112 7.12236        0.107498  34.065        -0.22011        781     0.0031171             0.0277459
+  CuO   A03      A  450  140  63000 0.0500112 7.11933        0.064863 34.0728       -0.197149        871     0.0019908             0.0177169
+  CuO   A04      A  550  140  77000 0.0500112 7.11838       0.0516112 34.0816       -0.171575        767     0.0049146             0.0437439
+  CuO   A05      A  650  140  91000 0.0500112 7.11639       0.0235574  34.093       -0.137911       1196      0.000354            0.00314956
+  CuO   A06      A  750  140 105000 0.0500112 7.11577       0.0148532 34.1033       -0.107773       1210     0.0004247            0.00377847
+  CuO   A07      A  850  140 119000 0.0500112  7.1156       0.0124744 34.1132      -0.0790097       1035     0.0015892             0.0141399
+  CuO   A08      A  950  140 133000 0.0500112 7.11497      0.00361346 34.1228      -0.0508258       1404     0.0002198            0.00195539
+  CuO   A09      A 1050  140 147000 0.0500112 7.11476     0.000635528 34.1317       -0.024666       1450     0.0002229            0.00198294
+  CuO   A10      A 1150  140 161000 0.0500112 7.11471               0 34.1401               0       1305     0.0006611            0.00588141
+  CuO  B070      B 1150   70  80500 0.0500112 7.10327       -0.160877 34.0777       -0.182905       1076       5.3e-06           4.71935e-05
+  CuO  B210      B 1150  210 241500 0.0500112 7.13092        0.227843 34.1423      0.00622435       1042     0.0173248              0.154751
+  CuO  B280      B 1150  280 322000 0.0500112  7.1285        0.193762 34.1634       0.0680753       1863      0.008418             0.0751344
+  CuO Bb070     Bb 1150   70  80500 0.0995416 7.10693       -0.109431 34.0909        -0.14425       1082         9e-06           8.01094e-05
+  CuO Bb210     Bb 1150  210 241500 0.0333931 7.11957       0.0682135 34.1459       0.0168072       1500     0.0049014             0.0436456
+  CuO Bb280     Bb 1150  280 322000 0.0250643 7.12134       0.0932054 34.1456       0.0161394       2393     0.0035622             0.0317278
+  CuO  C025      C 1150  140 161000 0.0249969 7.11357      -0.0160539 34.1386     -0.00442002       1159     0.0015135             0.0134634
+  CuO  C100      C 1150  140 161000   0.10008 7.11573        0.014319 34.1298      -0.0303045       1476     0.0002538            0.00225832
+water   A01      A  300  140  42000 0.0500112 6.26264        0.156829 14.2263        -0.24286        566     0.0147833               0.11718
+water   A05      A  650  140  91000 0.0500112 6.25427       0.0229419 14.2412       -0.138546        964     0.0017913             0.0141834
+water   A10      A 1150  140 161000 0.0500112 6.25283               0 14.2609               0       1577     0.0001572            0.00124448
+water  B070      B 1150   70  80500 0.0500112  6.2429       -0.158889 14.2348       -0.182976       1088       4.8e-06           3.80297e-05
+water  B210      B 1150  210 241500 0.0500112 6.25497        0.034103 14.2642       0.0232173       1830     0.0020975             0.0166099
+water  B280      B 1150  280 322000 0.0500112 6.25655       0.0594697 14.2657        0.033399       2615     0.0024773             0.0196256
+water  C025      C 1150  140 161000 0.0249969 6.25142      -0.0225343 14.2604     -0.00366035       1591     0.0001462            0.00115718
+water  C100      C 1150  140 161000   0.10008 6.25384        0.016154 14.2566      -0.0303697       1536     0.0001992            0.00157731
+
+--- the ratio Nu(CuO 5 %)/Nu(water) on the grids both were solved on
+fluid      CuO    water    ratio  ratio_vs_A10_pts
+grid                                              
+A01   7.127691 6.262640 1.138129          0.029070
+A05   7.116388 6.254268 1.137845          0.000700
+A10   7.114712 6.252833 1.137838          0.000000
+B070  7.103266 6.242898 1.137815         -0.002266
+B210  7.130923 6.254966 1.140042          0.220370
+B280  7.128498 6.256552 1.139365          0.152712
+C025  7.113570 6.251424 1.137912          0.007375
+C100  7.115731 6.253843 1.137817         -0.002088
+
+--- Celik et al. (2008): three axial grids, h = L/N_x (branch A refines the axial direction only)
+fluid     quantity fine medium coarse  N_fine  N_medium  N_coarse    r21    r32  monotonic       p  value_fine  extrapolated  fine_minus_ext_pct  e_a21_pct  GCI_fine_pct
+  CuO           Nu  A10    A04    A01    1150       550       300 2.0909 1.8333       True  1.7076      7.1147        7.1133            0.020454   0.051611      0.025563
+  CuO Nu_ref_inlet  A10    A04    A01    1150       550       300 2.0909 1.8333       True  1.7117       5.686        5.6851             0.01622     0.0411      0.020272
+  CuO           dP  A10    A04    A01    1150       550       300 2.0909 1.8333       True 0.74945       34.14        34.219            -0.23192    0.17158       0.29057
+  CuO           Nu  A10    A05    A02    1150       650       350 1.7692 1.8571       True  1.9836      7.1147        7.1139            0.011213   0.023557      0.014015
+  CuO Nu_ref_inlet  A10    A05    A02    1150       650       350 1.7692 1.8571       True  1.9915       5.686        5.6855           0.0088444   0.018705      0.011054
+  CuO           dP  A10    A05    A02    1150       650       350 1.7692 1.8571       True  1.1018       34.14        34.194            -0.15735    0.13791         0.197
+  CuO           Nu  A10    A06    A03    1150       750       450 1.5333 1.6667       True  2.1756      7.1147         7.114           0.0096814   0.014853      0.012101
+  CuO Nu_ref_inlet  A10    A06    A03    1150       750       450 1.5333 1.6667       True  2.1808       5.686        5.6856           0.0076629     0.0118     0.0095779
+  CuO           dP  A10    A06    A03    1150       750       450 1.5333 1.6667       True 0.95488       34.14        34.213            -0.21336    0.10777       0.26727
+  CuO           Nu  A10    A05    A01    1150       650       300 1.7692 2.1667       True  2.3023      7.1147        7.1141           0.0086635   0.023557      0.010828
+  CuO Nu_ref_inlet  A10    A05    A01    1150       650       300 1.7692 2.1667       True  2.3099       5.686        5.6856           0.0068379   0.018705     0.0085468
+  CuO           dP  A10    A05    A01    1150       650       300 1.7692 2.1667       True  1.1504       34.14        34.191            -0.14844    0.13791       0.18582
+water           Nu  A10    A05    A01    1150       650       300 1.7692 2.1667       True  2.1011      6.2528        6.2522           0.0099069   0.022942      0.012382
+water Nu_ref_inlet  A10    A05    A01    1150       650       300 1.7692 2.1667       True  2.1192      4.6765        4.6762           0.0071865    0.01689     0.0089825
+water           dP  A10    A05    A01    1150       650       300 1.7692 2.1667       True  1.2925      14.261        14.279            -0.12689    0.13855       0.15881
+
+--- radial and near-wall branches: change of Nu against A10 [%], and whether the run had stopped moving
+fluid  grid  N_r   t1_mm  dNu_vs_A10_pct  ddP_vs_A10_pct  iter_conv  wall_drift_K
+  CuO  B070   70 0.05001         -0.1609         -0.1829       1076       5.3e-06
+  CuO  B210  210 0.05001          0.2278        0.006224       1042       0.01732
+  CuO  B280  280 0.05001          0.1938         0.06808       1863      0.008418
+  CuO Bb070   70 0.09954         -0.1094         -0.1442       1082         9e-06
+  CuO Bb210  210 0.03339         0.06821         0.01681       1500      0.004901
+  CuO Bb280  280 0.02506         0.09321         0.01614       2393      0.003562
+  CuO  C025  140   0.025        -0.01605        -0.00442       1159      0.001513
+  CuO  C100  140  0.1001         0.01432         -0.0303       1476     0.0002538
+water  B070   70 0.05001         -0.1589          -0.183       1088       4.8e-06
+water  B210  210 0.05001          0.0341         0.02322       1830      0.002097
+water  B280  280 0.05001         0.05947          0.0334       2615      0.002477
+water  C025  140   0.025        -0.02253        -0.00366       1591     0.0001462
+water  C100  140  0.1001         0.01615        -0.03037       1536     0.0001992
+
+--- V2 grid_check: reference-study water at Re 2000
+  A05_alhulaifi.msh      Nu 8.544669 (+0.0012 % vs A10)  dP 45.88105 Pa (-0.1760 %)  wall drift 2.2e-03 K
+  B210_alhulaifi.msh     Nu 8.548322 (+0.0440 % vs A10)  dP 45.97198 Pa (+0.0218 %)  wall drift 3.3e-03 K
+
+====================================================================================================
+3. BLOCK M: mesh B210 (1150 x 210, 241 500 cells) against A10, 'ours' conditions, Re 800
+                   fluid     quantity      B210       A10    change_pct
+                TiO2_0p6           Nu  6.575956  6.574775    0.01795348
+                TiO2_0p6 Nu_ref_inlet  4.828224  4.827629    0.01233393
+                TiO2_0p6      Nu_lmtd   6.88811   6.88673    0.02003882
+                TiO2_0p6      h_W_m2K   289.924  289.8709    0.01833262
+                TiO2_0p6        dP_Pa  12.80659  12.80428    0.01809552
+                TiO2_0p6          Q_W  270.1201  270.0389    0.03006234
+                   water           Nu  6.609398  6.608208    0.01800463
+                   water Nu_ref_inlet   4.87358  4.872973    0.01245612
+                   water      Nu_lmtd  6.912291  6.910908    0.02001357
+                   water      h_W_m2K  287.1612  287.1084    0.01837951
+                   water        dP_Pa  12.67688  12.67457    0.01819391
+                   water          Q_W  269.5895  269.5088    0.02993594
+ratio TiO2 0.6 % / water           Nu 0.9949403 0.9949408 -5.088412e-05
+ratio TiO2 0.6 % / water Nu_ref_inlet 0.9906935 0.9906947 -0.0001210432
+ratio TiO2 0.6 % / water      Nu_lmtd 0.9965017 0.9965015  2.516177e-05
+ratio TiO2 0.6 % / water      h_W_m2K  1.009621  1.009622 -4.732872e-05
+ratio TiO2 0.6 % / water        dP_Pa  1.010232  1.010233 -9.937955e-05
+ratio TiO2 0.6 % / water          Q_W  1.001968  1.001967  0.0001266068
+(for the ratio rows, 'change_pct' is the difference of the two ratios in percentage points)
+  M_our_TiO2_0p6_p006_mB_Re800: converged at 3951, wall drift 2.6e-06 K
+  M_our_water_p000_mB_Re800: converged at 3488, wall drift 1.1e-05 K
+
+--- indicative radial estimate from the two radial steps that were iterated to rest (water, Re 800):
+    70 -> 140 across from the grid study, 140 -> 210 across from block M; values relative to the 140 mesh
+    steps +0.1589 % and +0.0180 %; apparent order 2.81; the 140 mesh is -0.0265 % from the extrapolated value; GCI of the 210 mesh 0.0106 %
+
+====================================================================================================
+4. FRICTION IN THE DEVELOPED PART OF THE TUBE: f.Re from the centreline pressure gradient
+                                            case   Re  fRe_whole_tube  L_h_m  fRe_0.9-1.1m  u_c/u_m at 1 m  fRe_1.2-1.7m  u_c/u_m at 1.45 m  fRe_1.5-1.75m  u_c/u_m at 1.62 m
+    reference water, constant properties (V3 S1)  400          68.144   0.28        63.975          1.9992        63.974             1.9992         63.974             1.9992
+    reference water, constant properties (V3 S1)  800          72.109   0.56         64.11          1.9968        63.987              1.999         63.978             1.9991
+    reference water, constant properties (V3 S1) 1200          76.049   0.84        64.863          1.9833        64.146             1.9964         64.057             1.9977
+    reference water, constant properties (V3 S1) 1600          79.945   1.12        66.272          1.9576        64.631             1.9879         64.358             1.9923
+    reference water, constant properties (V3 S1) 2000          83.762    1.4        68.067          1.9248        65.454             1.9731          64.94             1.9818
+  reference CuO 5 %, constant properties (V3 S1)  400          68.144   0.28        63.975          1.9992        63.974             1.9992         63.974             1.9992
+  reference CuO 5 %, constant properties (V3 S1)  800          72.109   0.56         64.11          1.9968        63.987              1.999         63.978             1.9991
+  reference CuO 5 %, constant properties (V3 S1) 1200          76.049   0.84        64.863          1.9833        64.146             1.9964         64.057             1.9977
+  reference CuO 5 %, constant properties (V3 S1) 1600          79.945   1.12        66.272          1.9576        64.631             1.9879         64.358             1.9923
+  reference CuO 5 %, constant properties (V3 S1) 2000          83.762    1.4        68.067          1.9248        65.454             1.9731          64.94             1.9818
+rig water, properties follow temperature (V2 B4)  400          61.149   0.28        56.039          1.8924        52.948             1.8961         51.558             1.8965
+rig water, properties follow temperature (V2 B4)  800          65.201   0.56        56.847          1.8983        54.163             1.8891         52.814              1.885
+rig water, properties follow temperature (V2 B4) 1200          69.242   0.84        57.868          1.9022        55.021             1.8966         53.666             1.8917
+rig water, properties follow temperature (V2 B4) 1600          73.198   1.12        59.396          1.8916        55.899             1.9003         54.424             1.8975
+rig water, properties follow temperature (V2 B4) 2000          77.049    1.4        61.259          1.8701        56.943             1.8968         55.268             1.8977
+(exact developed laminar values: f.Re = 64, u_c/u_m = 2; L_h = 0.05 Re D is the textbook entry length)
+
+====================================================================================================
+5. ENERGY BALANCE OVER ALL 413 RUNS
+  imbalance_tube_pct          : median |x| 0.0074 %, 95th percentile 0.0192 %, largest 0.0292 % (V2 B1_alh_Cu_p050_mB_Re2000)
+  imbalance_annulus_pct       : median |x| 5.8559 %, 95th percentile 7.7785 %, largest 7.8364 % (V3 EM_rig_WA_0p6_p006_mB_eqM_Re400)
+  local_flux_vs_Q_pct         : median |x| 0.0000 %, 95th percentile 0.0000 %, largest 0.0000 % (V4 T_rig_TiO2_brk_p050_mB_eqQ_Re400)
+  mdot_integration_err_pct    : median |x| 0.1504 %, 95th percentile 0.3619 %, largest 0.4577 % (V4 D_rig_GEN_k140_mu600_p000_gen_eqQ_Re400)
+  largest |tube-side imbalance| by campaign: {'V2': 0.0292, 'V3': 0.0189, 'V4': 0.0247}
+
+====================================================================================================
+6. REPEATABILITY: the same case solved again by a later campaign
+                                      later                                  earlier  iter_earlier  iter_later  max_rel worst_quantity  min_sigfig    dh_pct    dQ_pct  dTout_K  dTwall_K
+                V3 R_alh_CuO_p050_asp_Re800             V2 B0_alh_CuO_p050_asp_Re800          1444        1444        0     T_nf_out_K          12         0         0        0         0
+               V3 R_rig_water_p000_mB_Re800            V2 B4_rig_water_p000_mB_Re800          2284        2284        0     T_nf_out_K          12         0         0        0         0
+  V3 R_rig_HYB_WA_TiO2_ownphi_p006_mB_Re800      V2 B4_rig_HYB_WA_TiO2_p006_mB_Re800          2279        2279        0     T_nf_out_K          12         0         0        0         0
+                V4 R_alh_CuO_p050_asp_Re800             V2 B0_alh_CuO_p050_asp_Re800          1444        1525 1.53e-05            Q_W           4  -0.00083   0.00153    9e-05   0.00031
+               V4 R_rig_water_p000_mB_Re800            V2 B4_rig_water_p000_mB_Re800          2284        2284 7.52e-08          dP_Pa           6  4.42e-06  4.42e-06        0         0
+         V4 R_rig_HYB_WA_TiO2_p006_mB_Re800       V3 H_rig_HYB_WA_TiO2_p006_mB_Re800          2272        2272 4.41e-08            Q_W           6  4.41e-06  4.41e-06        0         0
+              V4 C_rig_water_p000_mB_Re2000           V2 B4_rig_water_p000_mB_Re2000          1055        1055 0.000133            Q_W           3   -0.0044    0.0133  0.00041   0.00171
+ V4 D_rig_GEN_k100_mu100_p000_gen_eqQ_Re400            V2 B4_rig_water_p000_mB_Re400          2335        2339 1.71e-05            Q_W           4  0.000247  -0.00171 -0.00021  -0.00031
+ V4 D_rig_GEN_k100_mu100_p000_gen_eqQ_Re800            V2 B4_rig_water_p000_mB_Re800          2284        2268 1.05e-05            Q_W           5  9.97e-07  -0.00105   -7e-05  -0.00014
+V4 D_rig_GEN_k100_mu100_p000_gen_eqQ_Re1200           V2 B4_rig_water_p000_mB_Re1200          2243        2273 7.35e-06            Q_W           4 -9.91e-05 -0.000735   -4e-05    -8e-05
+V4 D_rig_GEN_k100_mu100_p000_gen_eqQ_Re1600           V2 B4_rig_water_p000_mB_Re1600          1119        1369 8.36e-05            Q_W           3  -0.00333   0.00836  0.00031    0.0012
+V4 D_rig_GEN_k100_mu100_p000_gen_eqQ_Re2000           V2 B4_rig_water_p000_mB_Re2000          1055        2041 0.000128            Q_W           3   -0.0044    0.0128  0.00039   0.00166
+    V4 C_rig_HYB_WA_TiO2_p006_mA_eqQ_Re2000  V3 E_rig_HYB_WA_TiO2_p006_mA_eqQ_Re2000           692        1608 0.000735            Q_W           3   -0.0623    0.0735   0.0023    0.0127
+    V4 C_rig_HYB_WA_TiO2_p006_mB_eqQ_Re2000  V3 E_rig_HYB_WA_TiO2_p006_mB_eqQ_Re2000           759        1747 0.000591          dP_Pa           3   0.00928   -0.0115 -0.00046    -0.002
+    V4 C_rig_HYB_WA_TiO2_p006_mB_eqM_Re2000 V3 EM_rig_HYB_WA_TiO2_p006_mB_eqM_Re2000           624         624 0.000899        Nu_lmtd           2   -0.0875    0.0838  0.00262    0.0159
+
+====================================================================================================
+7. ITERATIVE CONVERGENCE: how far the monitored temperatures still moved at the end of each run
+outlet temperature, range over the last 100 iterations: largest 1.03e-03 K (gate G05 limit 0.01 K); by campaign {'V2': '9.1e-04', 'V3': '1.0e-03', 'V4': '2.3e-05'}
+V4: my wall drift against the recorded G21 value, largest difference 9.7e-10 K; largest wall drift 8.49e-05 K (D_rig_GEN_k100_mu100_p000_gen_eqQ_Re1600)
+wall temperature, range over the last 100 iterations, against the V4 gate G21 (0.0002 K):
+  V2: 30 of 170 runs above the limit; median 2.1e-06 K, largest 7.84e-03 K = 0.0925 % of the wall-to-bulk difference
+     by block and water-property treatment: {('B0', 'frozen'): 1, ('B1', 'frozen'): 22, ('B3', 'variable'): 1, ('B4', 'variable'): 6}
+       B4_rig_TiO2_0p3_p003_mB_Re2000                 converged at   635  drift 7.84e-03 K (0.0925 % of dT)
+       B4_rig_HYB_WA_TiO2_p006_mA_Re1600              converged at  1047  drift 1.40e-03 K (0.0158 % of dT)
+       B4_rig_HYB_WA_TiO2_p006_mB_Re2000              converged at  1043  drift 1.25e-03 K (0.0147 % of dT)
+       B4_rig_water_p000_mB_Re2000                    converged at  1055  drift 1.21e-03 K (0.0142 % of dT)
+       B1_alh_CuO_p050_asp_Re2000                     converged at  1189  drift 9.81e-04 K (0.0106 % of dT)
+       B4_rig_water_p000_mB_Re1600                    converged at  1119  drift 9.76e-04 K (0.0109 % of dT)
+       B3_our_WA_phi3_p030_mB_Re2000                  converged at  1101  drift 9.44e-04 K (0.0101 % of dT)
+       B1_alh_CuO_p050_asp_Re1200                     converged at  1300  drift 6.20e-04 K (0.0060 % of dT)
+  V3: 47 of 116 runs above the limit; median 1.7e-04 K, largest 1.04e-02 K = 0.1228 % of the wall-to-bulk difference
+     by block and water-property treatment: {('E', 'variable'): 4, ('EM', 'variable'): 1, ('R', 'frozen'): 1, ('S1', 'frozen_inlet'): 23, ('S2', 'frozen_inlet'): 18}
+       E_rig_HYB_WA_TiO2_p006_mA_eqQ_Re2000           converged at   692  drift 1.04e-02 K (0.1228 % of dT)
+       EM_rig_HYB_WA_TiO2_p006_mB_eqM_Re2000          converged at   624  drift 9.88e-03 K (0.1161 % of dT)
+       E_rig_HYB_WA_TiO2_p006_mB_eqQ_Re2000           converged at   759  drift 4.84e-03 K (0.0570 % of dT)
+       S2_alh_FlyAsh_p050_asp_Re1600                  converged at  1094  drift 1.74e-03 K (0.0173 % of dT)
+       S1_alh_FlyAsh_p050_asp_Re1600                  converged at  1094  drift 1.74e-03 K (0.0173 % of dT)
+       E_rig_WA_0p6_p006_mA_eqQ_Re2000                converged at  1027  drift 1.46e-03 K (0.0172 % of dT)
+       E_rig_TiO2_0p6_p006_mA_eqQ_Re2000              converged at  1144  drift 7.77e-04 K (0.0092 % of dT)
+       S1_alh_Al2O3_p050_asp_Re1600                   converged at  1271  drift 6.78e-04 K (0.0069 % of dT)
+  V4: 0 of 127 runs above the limit; median 4.2e-07 K, largest 8.49e-05 K = 0.0009 % of the wall-to-bulk difference
+iterations at which the final pass met the residual target, by campaign (min / median / max):
+          min  median   max
+campaign                   
+V2        635  2229.0  2368
+V3        624  1566.5  3951
+V4        624  2233.0  2378
+largest change of the solved bulk temperature between the last two passes [K]: {'V2': 0.25, 'V3': 6.775, 'V4': 0.07}
+worst property-table error in the cells (gate G18), by campaign: {'V2': '4.7e-07', 'V3': '4.7e-07', 'V4': '4.6e-07'}
+
+====================================================================================================
+8. ANNULUS SIDE: heat given up by the hot water against heat to the tube plus heat through the outer wall
+  outer wall adiabatic: 183 runs; heat through the outer wall 0.00 to 0.00 W; closure median 0.0226 %, largest 0.0610 %
+  outer wall convective: 230 runs; heat through the outer wall 16.38 to 16.38 W; closure median 0.0254 %, largest 0.0351 %
+
+====================================================================================================
+9. ROWS ABOVE THE WALL-DRIFT LIMIT: what is known about their error
+--- calibration: runs that were solved again. Wall drift of the EARLIER run (% of dT per 100 iterations)
+    against the change in h that the re-solve produced
+                                 earlier  drift_K  drift_pct_of_dT  dh_on_resolve_pct  ratio
+            V2 B0_alh_CuO_p050_asp_Re800 0.000305          0.00272                  0      0
+           V2 B4_rig_water_p000_mB_Re800 1.36e-06         1.36e-05                  0      0
+     V2 B4_rig_HYB_WA_TiO2_p006_mB_Re800 1.41e-06         1.41e-05                  0      0
+      V3 H_rig_HYB_WA_TiO2_p006_mB_Re800 1.46e-06         1.47e-05           4.41e-06    0.3
+          V2 B4_rig_water_p000_mB_Re2000  0.00121           0.0142            -0.0044  0.311
+           V2 B4_rig_water_p000_mB_Re400 1.16e-06         1.11e-05           0.000247   22.3
+          V2 B4_rig_water_p000_mB_Re1200 1.57e-06         1.67e-05          -9.91e-05   5.94
+          V2 B4_rig_water_p000_mB_Re1600 0.000976           0.0109           -0.00333  0.305
+ V3 E_rig_HYB_WA_TiO2_p006_mA_eqQ_Re2000   0.0104            0.123            -0.0623  0.507
+ V3 E_rig_HYB_WA_TiO2_p006_mB_eqQ_Re2000  0.00484            0.057            0.00928  0.163
+V3 EM_rig_HYB_WA_TiO2_p006_mB_eqM_Re2000  0.00988            0.116            -0.0875  0.754
+for the 6 earlier runs above the limit, |change in h| / drift lies between 0.00 and 0.75
+
+--- equal-flow runs (the tube-side flow is imposed, so pass 1 and the final pass solve the same tube flow;
+    only the hot-water flow differs, by about 0.17 %): h of pass 1 against h of the final pass
+equal-flow runs: 163; below the limit: 158: |final - pass 1| in h: median 0.0005 %, 95th percentile 0.0115 %, largest 0.0130 %
+block
+C     0.0004
+D     0.0117
+E     0.0112
+EM    0.0114
+T     0.0130
+equal-flow runs above the limit: 5
+campaign                               case_id   drift_K  final_iter  pass1_iter  final_minus_pass1_pct
+      V3  E_rig_HYB_WA_TiO2_p006_mA_eqQ_Re2000    0.0104         692        1488                0.06154
+      V3 EM_rig_HYB_WA_TiO2_p006_mB_eqM_Re2000  0.009881         624        2054                0.08743
+      V3  E_rig_HYB_WA_TiO2_p006_mB_eqQ_Re2000  0.004842         759        1654              -0.009698
+      V3       E_rig_WA_0p6_p006_mA_eqQ_Re2000   0.00146        1027        1158               0.002593
+      V3     E_rig_TiO2_0p6_p006_mA_eqQ_Re2000 0.0007769        1144        1397               0.001746
+
+--- fixed-Re runs with properties that follow temperature, above the limit
+campaign                           case_id  iter_converged  wall_drift_K  wall_drift_pct_of_dT  dh_pct
+      V2    B4_rig_TiO2_0p3_p003_mB_Re2000             635      0.007844               0.09248  0.4974
+      V2 B4_rig_HYB_WA_TiO2_p006_mA_Re1600            1047      0.001404               0.01583   1.219
+      V2 B4_rig_HYB_WA_TiO2_p006_mB_Re2000            1043       0.00125               0.01468  0.0989
+      V2       B4_rig_water_p000_mB_Re2000            1055      0.001207               0.01417       0
+      V2       B4_rig_water_p000_mB_Re1600            1119     0.0009758               0.01092       0
+      V2     B3_our_WA_phi3_p030_mB_Re2000            1101     0.0009438               0.01006   11.11
+      V2 B4_rig_HYB_WA_TiO2_p006_mA_Re2000            1305     0.0003191              0.003775   1.223
+
+--- the one such row the chapter needs: rig TiO2 0.3 % set B at Re 2000 (V2), against its neighbours
+   Re  400: 0.3 % dh +0.5246 % (converged at 2331), 0.6 % dh +1.0544 % (converged at 2291), ratio 0.4975
+   Re  800: 0.3 % dh +0.4793 % (converged at 2262), 0.6 % dh +0.9639 % (converged at 2285), ratio 0.4973
+   Re 1200: 0.3 % dh +0.4529 % (converged at 2263), 0.6 % dh +0.9111 % (converged at 2255), ratio 0.4971
+   Re 1600: 0.3 % dh +0.4347 % (converged at 1817), 0.6 % dh +0.8774 % (converged at 1985), ratio 0.4954
+   Re 2000: 0.3 % dh +0.4974 % (converged at 635), 0.6 % dh +0.8579 % (converged at 1402), ratio 0.5798
+
+--- constant-property runs above the limit (no second pass to compare): drift as % of dT
+                count  median    max
+campaign block                      
+V2       B0         1  0.0027 0.0027
+         B1        22  0.0053 0.0106
+V3       R          1  0.0027 0.0027
+         S1        23  0.0058 0.0173
+         S2        18  0.0059 0.0173

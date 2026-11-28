@@ -1,0 +1,115 @@
+====================================================================================================
+1. WATER ON THE RIG: the reference every basis is measured against (V2 B4, five flows)
+  Re       mdot       h      Nu       Q      dP           W     rho  Re_check     W_check
+ 400 0.00365047  232.67  5.3252 192.906 5.51847 2.01886e-05  997.84   401.527 2.01886e-05
+ 800 0.00775842 285.379 6.58163 226.108 13.3005 0.000103327 998.677   801.148 0.000103327
+1200  0.0119126 324.205 7.49895  242.18 22.2069 0.000264812 998.976   1200.86 0.000264812
+1600  0.0160829 356.621 8.26154   252.4  32.097 0.000516663 999.131   1600.79 0.000516663
+2000  0.0202613 385.053 8.92889 259.767  42.901 0.000869903 999.226   2000.51 0.000869903
+local exponents between successive flows: h ~ mdot^[0.271, 0.297, 0.317, 0.332]; dP ~ mdot^[1.167, 1.195, 1.227, 1.256]; W ~ mdot^[2.166, 2.195, 2.227, 2.256]; h ~ W^[0.125, 0.136, 0.143, 0.147]
+pumping power recomputed as dP x volumetric flow agrees with the column within 2.5e-12
+
+====================================================================================================
+2. THE PROJECT'S FLUIDS AT 0.6 %: the same fluid on four bases (bulk-mean h, against rig water)
+--- TiO2, set A: change in h [%] by basis and water point
+water_Re                400    800    1200   1600   2000
+basis                                                   
+same Re               +2.511 +2.520 +2.572 +2.600 +2.619
+equal volumetric flow +1.048     -- +0.960     -- +0.894
+equal mass flow       +0.536     -- +0.362     -- +0.237
+equal pumping power   +0.212     -- +0.078     --     --
+--- TiO2, set B: change in h [%] by basis and water point
+water_Re                400    800    1200   1600   2000
+basis                                                   
+same Re               +1.054 +0.964 +0.911 +0.877 +0.858
+equal volumetric flow +1.184     -- +1.055     -- +1.011
+equal mass flow       +0.671     -- +0.456     -- +0.355
+equal pumping power   +0.989     -- +0.825     --     --
+--- palm ash, set A: change in h [%] by basis and water point
+water_Re                400    800    1200   1600   2000
+basis                                                   
+same Re               +2.503 +2.520 +2.574 +2.603 +2.623
+equal volumetric flow +0.729     -- +0.588     -- +0.489
+equal mass flow       +0.539     -- +0.366     -- +0.241
+equal pumping power   -0.082     -- -0.256     --     --
+--- palm ash, set B: change in h [%] by basis and water point
+water_Re                400    800    1200   1600   2000
+basis                                                   
+same Re               +0.396 +0.419 +0.445 +0.456 +0.465
+equal volumetric flow -0.202     -- -0.225     -- -0.258
+equal mass flow       -0.391     -- -0.446     -- -0.499
+equal pumping power   -0.530     -- -0.575     --     --
+--- hybrid, set A: change in h [%] by basis and water point
+water_Re                400    800    1200   1600   2000
+basis                                                   
+same Re               +2.505 +2.519 +2.573 +2.601 +2.621
+equal volumetric flow +0.889     -- +0.774     -- +0.688
+equal mass flow       +0.537     -- +0.364     -- +0.239
+equal pumping power   +0.066     -- -0.089     --     --
+--- hybrid, set B: change in h [%] by basis and water point
+water_Re                400    800    1200   1600   2000
+basis                                                   
+same Re               +0.725 +0.691 +0.678 +0.668 +0.662
+equal volumetric flow +0.491     -- +0.415     -- +0.376
+equal mass flow       +0.140     -- +0.005     -- -0.072
+equal pumping power   +0.229     -- +0.124     --     --
+
+--- TiO2 0.6 % at the Re-1200 water point: the flows, pressure drops and gains on each basis
+set                 basis  Re_fluid  mdot_ratio  V_ratio  dP_ratio  W_ratio      dh     dNu       dQ  water_Re_at_that_power
+  A               same Re      1201       1.073    1.052     1.131    1.191   2.572   1.772    1.074                     NaN
+  A equal volumetric flow      1144        1.02        1     1.064    1.063  0.9605  0.1439    0.335                     NaN
+  A   equal pumping power      1144      0.9917      NaN       NaN        1 0.07837     NaN -0.04617                    1233
+  A       equal mass flow      1123           1   0.9809     1.039    1.019  0.3622 -0.4607  0.05359                     NaN
+  B               same Re      1201       1.015   0.9954      1.01    1.006  0.9111 -0.5536   0.1925                     NaN
+  B equal volumetric flow      1206        1.02        1     1.016    1.016   1.055 -0.4092   0.2592                     NaN
+  B   equal pumping power      1206       1.012      NaN       NaN        1  0.8245     NaN   0.1601                    1209
+  B       equal mass flow      1184           1   0.9809    0.9926   0.9736   0.456  -1.011  -0.0237                     NaN
+
+--- property ratios of the three fluids at the Re-1200 point (final-pass bulk values)
+   fluid set  k_ratio  mu_ratio  rho_ratio  cp_ratio
+    TiO2   A  1.00815   1.07059    1.01953   0.99499
+    TiO2   B  1.01470   1.01491    1.01952   0.97907
+palm ash   A  1.00822   1.06998    1.00721   0.99514
+palm ash   B  0.99892   1.02822    1.00721   0.98938
+  hybrid   A  1.00819   1.07028    1.01337   0.99506
+  hybrid   B  1.00681   1.02156    1.01337   0.98419
+
+--- equal pumping power: which comparisons fall outside water's solved range (Re 400 to 2000)
+   fluid set  water_Re                       solved       dh  water_Re_at_that_power
+    TiO2   A       400                          yes   0.2123                     413
+    TiO2   A      1200                          yes  0.07837                    1233
+    TiO2   A      2000 outside water's solved range      NaN                     NaN
+    TiO2   B       400                          yes   0.9892                   404.2
+    TiO2   B      1200                          yes   0.8245                    1209
+    TiO2   B      2000 outside water's solved range      NaN                     NaN
+palm ash   A       400                          yes -0.08156                   412.6
+palm ash   A      1200                          yes  -0.2563                    1232
+palm ash   A      2000 outside water's solved range      NaN                     NaN
+palm ash   B       400                          yes  -0.5303                     406
+palm ash   B      1200                          yes  -0.5745                    1214
+palm ash   B      2000 outside water's solved range      NaN                     NaN
+  hybrid   A       400                          yes   0.0658                   412.8
+  hybrid   A      1200                          yes -0.08867                    1232
+  hybrid   A      2000 outside water's solved range      NaN                     NaN
+  hybrid   B       400                          yes   0.2286                   405.1
+  hybrid   B      1200                          yes   0.1244                    1211
+  hybrid   B      2000 outside water's solved range      NaN                     NaN
+
+--- exactness checks of the basis algebra (TiO2 and palm ash; laminar scaling)
+   TiO2 A: same Re: mdot ratio 1.0730 (mu_r 1.0731); dP ratio 1.1314 (mu_r^2/rho_r 1.1295) | equal volume: mdot ratio 1.0195 (rho_r at 22 C); dP ratio 1.0635 (mu_r 1.0706) | equal volume minus equal mass in h: +0.598 points (0.31 x ln rho_r = +0.600)
+   TiO2 B: same Re: mdot ratio 1.0148 (mu_r 1.0147); dP ratio 1.0105 (mu_r^2/rho_r 1.0099) | equal volume: mdot ratio 1.0195 (rho_r at 22 C); dP ratio 1.0161 (mu_r 1.0149) | equal volume minus equal mass in h: +0.599 points (0.31 x ln rho_r = +0.599)
+   palm ash A: same Re: mdot ratio 1.0730 (mu_r 1.0731); dP ratio 1.1451 (mu_r^2/rho_r 1.1433) | equal volume: mdot ratio 1.0072 (rho_r at 22 C); dP ratio 1.0609 (mu_r 1.0700) | equal volume minus equal mass in h: +0.222 points (0.31 x ln rho_r = +0.223)
+   palm ash B: same Re: mdot ratio 1.0292 (mu_r 1.0293); dP ratio 1.0521 (mu_r^2/rho_r 1.0518) | equal volume: mdot ratio 1.0072 (rho_r at 22 C); dP ratio 1.0249 (mu_r 1.0282) | equal volume minus equal mass in h: +0.221 points (0.31 x ln rho_r = +0.223)
+
+====================================================================================================
+3. THE SAME COMPARISON AT 5 % TiO2 ('ours' conditions, water point Re 800)
+set                 basis  Re_fluid  mdot_ratio  dP_ratio  W_ratio     dh    dNu     dQ  mu_ratio  k_ratio  water_Re_at_that_power
+  A               same Re     800.8       1.795     2.813     4.34  22.66  15.21   9.74     1.797    1.065                     NaN
+  A equal volumetric flow     533.3       1.163     1.694    1.694  8.201  1.292  3.071     1.748    1.068                     NaN
+  A       equal mass flow     464.1           1     1.423    1.224  3.817 -2.951 0.5468     1.727     1.07                     NaN
+  A   equal pumping power     533.3         NaN       NaN        1 0.8515    NaN    NaN     1.748    1.068                    1002
+  B               same Re     803.6       1.133     1.108     1.08  8.663 -3.619  1.797      1.13    1.127                     NaN
+  B equal volumetric flow     822.8       1.163     1.143    1.143  9.428 -2.916  2.236     1.133    1.127                     NaN
+  B       equal mass flow     717.1           1    0.9551   0.8215   5.09 -6.908 -0.396     1.118    1.129                     NaN
+  B   equal pumping power     822.8         NaN       NaN        1  7.495    NaN    NaN     1.133    1.127                   848.3
+('ours' water was solved at Re 400, 800, 1200 and 2000; the equal-power value interpolates between them)

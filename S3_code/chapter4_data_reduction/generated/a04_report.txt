@@ -1,0 +1,38 @@
+A04: reduction chain on PREDICTED values. None of these numbers is a reading.
+A_i = pi D_i L = 0.07917 m2; A_o = 0.09048 m2; R_wall = 3.067e-05 K/W
+
+1. Readings (predicted water, Re-800 flow)
+   T1 55.00  T2 53.07  T3 22.00  T4 28.97  TW 35.71 C; cold 0.466 L/min at 22 C; hot 1.826 L/min at 55 C
+
+2. Cold-side heat rate
+   rho(22 C) = 999.64 kg/m3; mdot = rho V = 999.64 x 0.4657/60000 = 7.758 g/s
+   T_b = (22.00+28.97)/2 = 25.486 C; cp(T_b) = 4179.9 J/kgK; dT_c = 6.972 K
+   Q_c = mdot cp dT_c = 226.1 W   (P-2 prints 226.1 W)
+
+3. Hot side and the energy check
+   mdot_h = 30.052 g/s; cp = 4182.1; dT_h = 1.929 K; Q_h = 242.4 W; r = Q_h/Q_c = 1.072
+   raw eps = 7.0 %; Q_h - Q_c = 16.3 W; loss-aware eps with Q_loss 16.4 W = 0.0 %
+
+4. Coefficient, Nusselt, Reynolds, Prandtl
+   T_w - T_b = 35.706 - 25.486 = 10.220 K; copper drop Q R_wall = 6.9 mK
+   h = Q_c/[A_i (T_w - T_b)] = 279.6 W/m2K   (P-2 prints 279.6)
+   k(T_b) = 0.6070 W/mK; Nu = h D/k = 6.45   (P-2 prints 6.45)
+   mu(T_b) = 8.806e-04 Pa s; Re = 4 mdot/(pi D mu) = 801; Pr = 6.06
+
+5. Cross-checks
+   LMTD: dT1 = 26.03, dT2 = 31.07, dT_lm = 28.47 K; U (on A_i) = 100.3 W/m2K
+   h_o from the wall reading = 136.3 W/m2K; from the resistance balance = 136.9 W/m2K
+
+6. The ratio, predicted TiO2 0.6 % against water, set B, Re-1200 flow, equal volumetric flow
+   fluid label in file: TiO2_0p6 B; shifts: TC-4 +22 mK, TC-W -66 mK
+   water: dT_c 4.864, T_w-T_b 9.593 K; nanofluid: dT_c 4.885, T_w-T_b 9.517 K
+   R = (rho cp ratio 0.9982) x (4.885/4.864) x (9.593/9.517) = 1.01068, a change of +1.07 %
+   Annex A prints +1.06 %
+
+7. Water's h at the nanofluid's measured flow (D-279)
+   slope n between 0.219 and 0.466 L/min: 0.288
+   slope n between 0.466 and 0.715 L/min: 0.308
+   slope n between 0.715 and 0.965 L/min: 0.328
+   slope n between 0.965 and 1.216 L/min: 0.343
+   example: water 0.715 L/min, h 319.1; nanofluid timed 2 % high, 0.729 L/min
+   n near this flow 0.318; h_w at 0.729 = 319.1 x 1.02^0.318 = 321.1 W/m2K, +0.63 %

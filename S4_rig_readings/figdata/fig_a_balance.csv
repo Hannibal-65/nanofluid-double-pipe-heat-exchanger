@@ -1,0 +1,21 @@
+reading,setting_index,setting,fluid,hot_Lmin,tube_Lmin,eps_pct,u_eps_pct_main,inside_10pct,first_trial
+1,1,"Water, hot 1.2, tube 1.2 L/min",water,1.2,1.2,3.9728,21.3116,1,0
+2,1,"Water, hot 1.2, tube 1.2 L/min",water,1.2,1.2,-2.1911,21.1377,1,0
+3,1,"Water, hot 1.2, tube 1.2 L/min",water,1.2,1.2,-6.8123,21.2155,1,0
+4,2,"Water, hot 1.2, tube 1 L/min",water,1.2,1.0,4.4454,22.3912,1,0
+5,2,"Water, hot 1.2, tube 1 L/min",water,1.2,1.0,4.0026,22.8139,1,0
+6,2,"Water, hot 1.2, tube 1 L/min",water,1.2,1.0,7.4052,22.7533,1,0
+7,3,"Water, hot 1.2, tube 0.715 L/min",water,1.2,0.715,-5.8165,21.4894,1,0
+8,3,"Water, hot 1.2, tube 0.715 L/min",water,1.2,0.715,5.7548,21.6111,1,0
+9,3,"Water, hot 1.2, tube 0.715 L/min",water,1.2,0.715,4.5237,21.8842,1,0
+10,3,"Water, hot 1.2, tube 0.715 L/min",water,1.2,0.715,11.6647,21.8616,0,0
+11,4,"Water, hot 1.2, tube 0.466 L/min",water,1.2,0.466,8.5464,23.9422,1,0
+12,4,"Water, hot 1.2, tube 0.466 L/min",water,1.2,0.466,9.4701,23.8356,1,0
+13,4,"Water, hot 1.2, tube 0.466 L/min",water,1.2,0.466,11.0643,23.7304,0,0
+14,4,"Water, hot 1.2, tube 0.466 L/min",water,1.2,0.466,9.6922,23.7336,1,0
+15,4,"Water, hot 1.2, tube 0.466 L/min",water,1.2,0.466,6.4714,23.9402,1,0
+16,5,"TiO₂ 2 %, hot 0.9, tube 1.2 L/min",tio2,0.9,1.2,14.8550,22.0446,0,1
+17,5,"TiO₂ 2 %, hot 0.9, tube 1.2 L/min",tio2,0.9,1.2,12.9436,22.2942,0,1
+18,5,"TiO₂ 2 %, hot 0.9, tube 1.2 L/min",tio2,0.9,1.2,13.3629,22.5802,0,1
+19,6,"TiO₂ 2 % + ash 2 %, hot 1.4, tube 0.6 L/min",hybrid,1.4,0.6,-16.5525,32.0391,0,1
+20,6,"TiO₂ 2 % + ash 2 %, hot 1.4, tube 0.6 L/min",hybrid,1.4,0.6,-10.0526,32.3513,0,1

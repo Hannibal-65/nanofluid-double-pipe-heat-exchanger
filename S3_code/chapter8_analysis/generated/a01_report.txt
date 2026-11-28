@@ -1,0 +1,300 @@
+====================================================================================================
+1. RUN COUNTS
+V2: 170 rows, 105 columns, status {'PASS': 170}, solver time 22.28 h, unique case_id 170
+V3: 116 rows, 137 columns, status {'PASS': 116}, solver time 10.34 h, unique case_id 116
+V4: 127 rows, 154 columns, status {'PASS': 127}, solver time 17.29 h, unique case_id 127
+total: 413 rows; solver time 49.91 h; non-PASS rows 0
+case_id values used in more than one campaign: ['R_alh_CuO_p050_asp_Re800', 'R_rig_water_p000_mB_Re800']
+V2 failures.csv: 0 failed runs listed (empty file)
+V3 failures.csv: 0 failed runs listed (header only)
+V4 failures.csv: 0 failed runs listed (header only)
+
+====================================================================================================
+2. COLUMNS OF ALL_RESULTS.csv
+union of columns: 154; V2 105, V3 137, V4 154
+added in V3: ['hybrid_blend', 'shape2', 'cp_rule_override', 'mdot_override_kg_s', 'flow_basis', 'v2_twin_case_id', 'ref_case_id', 'ref_source', 'Re_actual', 'ref_h', 'ref_ratio_h', 'ref_Nu', 'ref_ratio_Nu', 'ref_h_ref_inlet', 'ref_ratio_h_ref_inlet', 'ref_Nu_ref_inlet', 'ref_ratio_Nu_ref_inlet', 'ref_h_lmtd', 'ref_ratio_h_lmtd', 'ref_Nu_lmtd', 'ref_ratio_Nu_lmtd', 'ref_Q', 'ref_ratio_Q', 'ref_dP', 'ref_ratio_dP', 'ref_pump', 'ref_ratio_pump', 'ref_T_wall', 'ref_ratio_T_wall', 'ref_mdot', 'ref_ratio_mdot', 'ref_status']
+added in V4: ['mu_rule_override', 'k_ratio', 'mu_ratio', 'rho_ratio', 'cp_ratio', 'multiphase', 'stability_iters', 'v3_twin_case_id', 'T_wall_drift_100it_K', 'G21_hard', 'stability_iters_ran', 'iter_cap_ran', 'mixture_reported', 'vof_min', 'vof_max', 'vof_max_dev_rel', 'slip_max_m_s']
+in V2 but not later: []
+  1 identity and set-up: 44 columns
+  2 properties and flow used in the final pass: 18 columns
+  3 solver output: 11 columns
+  4 heat-transfer coefficients (three definitions): 6 columns
+  5 hydraulics and exchanger: 14 columns
+  6 quality: 25 columns
+  7 comparisons written by the campaign: 13 columns
+  8 ratios to the reference water run (V3, V4): 23 columns
+columns empty on all 413 rows: ['hard_fail', 'soft_fail', 'multiphase', 'mixture_reported', 'vof_min', 'vof_max', 'vof_max_dev_rel', 'slip_max_m_s']
+
+====================================================================================================
+3. CASE FAMILIES
+--- V2
+                                 runs  hours
+block block_name                            
+B0    smoke                         3   0.39
+B1    reproduction_as_published    30   3.01
+      reproduction_model_B         12   1.52
+B2    model_comparison             35   4.75
+B3    concentration_sweep          35   4.35
+B4    rig_conditions               55   8.26
+--- V3
+                             runs  hours
+block block_name                        
+E     equal_volumetric_flow    20   2.27
+EM    equal_mass_flow          20   2.42
+H     hybrid_total_phi         16   2.02
+M     mesh_check_B210           2   0.66
+R     regression                3   0.34
+S1    his_calc_mass_cp         30   1.44
+S2    his_calc_volume_cp       25   1.20
+--- V4
+                             runs  hours
+block block_name                        
+C     cleanup_stopping_rule     4   1.29
+D     design_map               70   8.92
+R     regression                3   0.38
+T     tio2_loading             50   6.70
+
+families (campaign, block, set, property set, basis): see a01_families.csv; 36 rows
+   campaign block        set    prop_model        flow_basis  runs          total_phi_pct              Re_nominal
+0        V2    B0  alhulaifi  as_published          fixed_Re     1                      5                     800
+1        V2    B0       ours       model_B          fixed_Re     1                    0.6                     800
+2        V2    B0        rig       model_B          fixed_Re     1                      0                     800
+3        V2    B1  alhulaifi  as_published          fixed_Re    30                    0;5  400;800;1200;1600;2000
+4        V2    B1  alhulaifi       model_B          fixed_Re    12                    0;5                800;2000
+5        V2    B2       ours       model_A          fixed_Re    16                0.3;0.6       400;800;1200;2000
+6        V2    B2       ours       model_B          fixed_Re    19              0;0.3;0.6       400;800;1200;2000
+7        V2    B3       ours       model_A          fixed_Re    16    0.3;0.6;1;1.5;2;3;5            400;800;2000
+8        V2    B3       ours       model_B          fixed_Re    19  0;0.3;0.6;1;1.5;2;3;5            400;800;2000
+9        V2    B4        rig       model_A          fixed_Re    25                0.3;0.6  400;800;1200;1600;2000
+10       V2    B4        rig       model_B          fixed_Re    30              0;0.3;0.6  400;800;1200;1600;2000
+11       V3     E       ours       model_A  equal_volumetric     1                      5                     800
+12       V3     E       ours       model_B  equal_volumetric     1                      5                     800
+13       V3     E        rig       model_A  equal_volumetric     9                    0.6           400;1200;2000
+14       V3     E        rig       model_B  equal_volumetric     9                    0.6           400;1200;2000
+15       V3    EM       ours       model_A        equal_mass     1                      5                     800
+16       V3    EM       ours       model_B        equal_mass     1                      5                     800
+17       V3    EM        rig       model_A        equal_mass     9                    0.6           400;1200;2000
+18       V3    EM        rig       model_B        equal_mass     9                    0.6           400;1200;2000
+19       V3     H       ours       model_A          fixed_Re     3                    0.6           400;1200;2000
+20       V3     H       ours       model_B          fixed_Re     3                    0.6           400;1200;2000
+21       V3     H        rig       model_A          fixed_Re     5                    0.6  400;800;1200;1600;2000
+22       V3     H        rig       model_B          fixed_Re     5                    0.6  400;800;1200;1600;2000
+23       V3     M       ours       model_B          fixed_Re     2                  0;0.6                     800
+24       V3     R  alhulaifi  as_published          fixed_Re     1                      5                     800
+25       V3     R        rig       model_B          fixed_Re     2                  0;0.6                     800
+26       V3    S1  alhulaifi  as_published          fixed_Re    30                    0;5  400;800;1200;1600;2000
+27       V3    S2  alhulaifi  as_published          fixed_Re    25                      5  400;800;1200;1600;2000
+28       V4     C        rig       model_A  equal_volumetric     1                    0.6                    2000
+29       V4     C        rig       model_B        equal_mass     1                    0.6                    2000
+30       V4     C        rig       model_B  equal_volumetric     1                    0.6                    2000
+31       V4     C        rig       model_B          fixed_Re     1                      0                    2000
+32       V4     D        rig       generic  equal_volumetric    70                      0  400;800;1200;1600;2000
+33       V4     R  alhulaifi  as_published          fixed_Re     1                      5                     800
+34       V4     R        rig       model_B          fixed_Re     2                  0;0.6                     800
+35       V4     T        rig       model_B  equal_volumetric    50            1;2;5;10;15  400;800;1200;1600;2000
+
+--- condition sets
+alhulaifi: 100 runs; bore [0.08]; T_hw_in [335.15]; outer wall ['adiabatic']; water properties {'frozen_inlet': 55, 'frozen': 33, 'variable': 12}; mesh {'A10_alhulaifi.msh': 100}
+ours: 83 runs; bore [0.078]; T_hw_in [335.15]; outer wall ['adiabatic']; water properties {'variable': 83}; mesh {'A10_rig.msh': 81, 'B210_rig.msh': 2}
+rig: 230 runs; bore [0.078]; T_hw_in [328.15]; outer wall ['convective_h1.2575_Tinf298.15']; water properties {'variable': 230}; mesh {'A10_rig.msh': 230}
+
+--- property sets
+prop_model  as_published  generic  model_A  model_B
+campaign                                           
+V2                    31        0       57       82
+V3                    56        0       28       32
+V4                     1       70        1       55
+prop_model
+model_B         169
+as_published     88
+model_A          86
+generic          70
+
+--- flow basis (V2 rows are all fixed Re)
+flow_basis  equal_mass  equal_volumetric  fixed_Re
+campaign                                          
+V2                   0                 0       170
+V3                  20                20        76
+V4                   1               122         4
+
+--- property-input status
+prop_status  DESIGN-MAP  PLACEHOLDER  REPRODUCTION-ONLY  SENSITIVITY  published
+campaign                                                                       
+V2                    0          115                 36            0         19
+V3                    0           58                 56            0          2
+V4                   70            4                  1           50          2
+
+--- fluids by family of particle
+campaign               V2   V3   V4  All
+kind                                    
+Al2O3                   9   10    0   19
+Cu                      7   10    0   17
+CuO                     8   11    1   20
+FlyAsh                  7   10    0   17
+PALM_ASH               50   12    0   62
+SiO2                    7   10    0   17
+TiO2                   49   17   50  116
+generic (design map)    0    0   70   70
+hybrid                 16   29    4   49
+water                  17    7    2   26
+All                   170  116  127  413
+
+====================================================================================================
+4. THE THREE V3 ROWS REPLACED BY THEIR V4 BLOCK-C RE-SOLVE
+E_rig_HYB_WA_TiO2_p006_mA_eqQ_Re2000
+   -> C_rig_HYB_WA_TiO2_p006_mA_eqQ_Re2000; reference water B4_rig_water_p000_mB_Re2000 (V2); imposed flow differs by 0.0e+00
+   V3 as shipped: converged at iteration 692, dh +0.7504 %, dQ +0.1271 %
+   V4 block C   : converged at iteration 1608, stability 3000, wall drift 1.7e-10 K, dh +0.6876 %, dQ +0.2007 %  (V4_C_CLEANUP.csv: dh +0.6876 %)
+E_rig_HYB_WA_TiO2_p006_mB_eqQ_Re2000
+   -> C_rig_HYB_WA_TiO2_p006_mB_eqQ_Re2000; reference water B4_rig_water_p000_mB_Re2000 (V2); imposed flow differs by 0.0e+00
+   V3 as shipped: converged at iteration 759, dh +0.3669 %, dQ +0.1005 %
+   V4 block C   : converged at iteration 1747, stability 3000, wall drift 1.6e-10 K, dh +0.3763 %, dQ +0.0890 %  (V4_C_CLEANUP.csv: dh +0.3763 %)
+EM_rig_HYB_WA_TiO2_p006_mB_eqM_Re2000
+   -> C_rig_HYB_WA_TiO2_p006_mB_eqM_Re2000; reference water B4_rig_water_p000_mB_Re2000 (V2); imposed flow differs by 0.0e+00
+   V3 as shipped: converged at iteration 624, dh +0.0154 %, dQ -0.1533 %
+   V4 block C   : converged at iteration 624, stability 3000, wall drift 2.0e-10 K, dh -0.0722 %, dQ -0.0696 %  (V4_C_CLEANUP.csv: dh -0.0722 %)
+fourth block-C row: ['C_rig_water_p000_mB_Re2000']
+
+====================================================================================================
+5. RUNS THAT RE-SOLVE AN EARLIER CONDITION
+distinct solved conditions (same mesh, hot inlet and outer wall; flow and four properties within 5e-05): 395
+conditions solved more than once: 12, covering 30 runs
+  V2:B0_alh_CuO_p050_asp_Re800 (+0.0000 %)  ==  V2:B1_alh_CuO_p050_asp_Re800 (+0.0000 %)  ==  V3:R_alh_CuO_p050_asp_Re800 (+0.0000 %)  ==  V4:R_alh_CuO_p050_asp_Re800 (-0.0008 %)
+  V2:B0_our_TiO2_p006_mB_Re800 (+0.0000 %)  ==  V2:B3_our_TiO2_phi0p6_p006_mB_Re800 (+0.0000 %)
+  V2:B0_rig_water_p000_mB_Re800 (+0.0000 %)  ==  V2:B4_rig_water_p000_mB_Re800 (+0.0000 %)  ==  V3:R_rig_water_p000_mB_Re800 (+0.0000 %)  ==  V4:D_rig_GEN_k100_mu100_p000_gen_eqQ_Re800 (+0.0000 %)  ==  V4:R_rig_water_p000_mB_Re800 (+0.0000 %)
+  V2:B4_rig_HYB_WA_TiO2_p006_mB_Re800 (+0.0000 %)  ==  V3:R_rig_HYB_WA_TiO2_ownphi_p006_mB_Re800 (+0.0000 %)
+  V2:B4_rig_water_p000_mB_Re1200 (+0.0000 %)  ==  V4:D_rig_GEN_k100_mu100_p000_gen_eqQ_Re1200 (-0.0001 %)
+  V2:B4_rig_water_p000_mB_Re1600 (+0.0000 %)  ==  V4:D_rig_GEN_k100_mu100_p000_gen_eqQ_Re1600 (-0.0033 %)
+  V2:B4_rig_water_p000_mB_Re2000 (+0.0000 %)  ==  V4:C_rig_water_p000_mB_Re2000 (-0.0044 %)  ==  V4:D_rig_GEN_k100_mu100_p000_gen_eqQ_Re2000 (-0.0044 %)
+  V2:B4_rig_water_p000_mB_Re400 (+0.0000 %)  ==  V4:D_rig_GEN_k100_mu100_p000_gen_eqQ_Re400 (+0.0002 %)
+  V3:E_rig_HYB_WA_TiO2_p006_mA_eqQ_Re2000 (+0.0000 %)  ==  V4:C_rig_HYB_WA_TiO2_p006_mA_eqQ_Re2000 (-0.0623 %)
+  V3:E_rig_HYB_WA_TiO2_p006_mB_eqQ_Re2000 (+0.0000 %)  ==  V4:C_rig_HYB_WA_TiO2_p006_mB_eqQ_Re2000 (+0.0093 %)
+  V3:EM_rig_HYB_WA_TiO2_p006_mB_eqM_Re2000 (+0.0000 %)  ==  V4:C_rig_HYB_WA_TiO2_p006_mB_eqM_Re2000 (-0.0875 %)
+  V3:H_rig_HYB_WA_TiO2_p006_mB_Re800 (+0.0000 %)  ==  V4:R_rig_HYB_WA_TiO2_p006_mB_Re800 (+0.0000 %)
+
+====================================================================================================
+6. RAW FILES PER RUN
+run folders found: 413 of 413
+  summary.json           present in 413 of 413
+  report.txt             present in 413 of 413
+  axial_profiles.csv     present in 413 of 413
+  radial_profiles.csv    present in 413 of 413
+  field.csv              present in 413 of 413
+  axis_export.txt        present in 413 of 413
+  wall_profile.txt       present in 413 of 413
+  pass folders: {1: 55, 2: 347, 3: 11} (runs by number of passes); all four pass files present in 413 runs; total pass folders 782
+  journal.jou files in pass folders: 782
+  runs whose pass folders differ from the passes column, or with a pass file missing: 0
+  runs that also keep a loose pass file beside the pass folders: 2
+    V2 B0_rig_water_p000_mB_Re800: pass1_transcript_ERROR.trn
+    V2 B3_our_WA_phi3_p030_mA_Re2000: pass1_transcript_ERROR.trn;pass2_transcript_ERROR.trn
+  field.csv size by export tier [MB]:
+                      count    min    max
+campaign export_tier                     
+V2       F               12  12.39  12.50
+         S              158   1.24   1.26
+V3       F                8  12.42  12.50
+         S              108   1.24   1.87
+V4       F                7  12.41  12.49
+         S              120   1.24   1.25
+
+--- full-field (tier F) runs, for the field figures
+campaign block                                  case_id
+      V2    B0                B0_alh_CuO_p050_asp_Re800
+      V2    B0                B0_our_TiO2_p006_mB_Re800
+      V2    B0               B0_rig_water_p000_mB_Re800
+      V2    B1            B1_alh_FlyAsh_p050_asp_Re2000
+      V2    B3           B3_our_TiO2_phi5_p050_mA_Re800
+      V2    B3           B3_our_TiO2_phi5_p050_mB_Re800
+      V2    B3             B3_our_WA_phi3_p030_mA_Re800
+      V2    B3             B3_our_WA_phi3_p030_mB_Re800
+      V2    B3               B3_our_water_p000_mB_Re800
+      V2    B4            B4_rig_TiO2_0p6_p006_mB_Re800
+      V2    B4              B4_rig_water_p000_mB_Re2000
+      V2    B4               B4_rig_water_p000_mB_Re400
+      V3     E         E_rig_TiO2_0p6_p006_mA_eqQ_Re400
+      V3     E         E_rig_TiO2_0p6_p006_mB_eqQ_Re400
+      V3     H         H_rig_HYB_WA_TiO2_p006_mB_Re2000
+      V3     H          H_rig_HYB_WA_TiO2_p006_mB_Re400
+      V3     R                 R_alh_CuO_p050_asp_Re800
+      V3     R   R_rig_HYB_WA_TiO2_ownphi_p006_mB_Re800
+      V3     R                R_rig_water_p000_mB_Re800
+      V3    S1            S1_alh_FlyAsh_p050_asp_Re2000
+      V4     D D_rig_GEN_k120_mu100_p000_gen_eqQ_Re1200
+      V4     D D_rig_GEN_k120_mu300_p000_gen_eqQ_Re1200
+      V4     R                 R_alh_CuO_p050_asp_Re800
+      V4     R          R_rig_HYB_WA_TiO2_p006_mB_Re800
+      V4     R                R_rig_water_p000_mB_Re800
+      V4     T        T_rig_TiO2_brk_p020_mB_eqQ_Re1200
+      V4     T        T_rig_TiO2_kd3_p150_mB_eqQ_Re1200
+
+--- gates recorded in summary.json: pass / fail / not applicable, by campaign
+  G01 mass flow read back = set                                  hard      V2 170/0/0  V3 116/0/0  V4 127/0/0
+  G02 nanofluid inlet T = 295.15 K                               hard      V2 170/0/0  V3 116/0/0  V4 127/0/0
+  G03 inlet axial velocity = mdot/(rho A)                        hard      V2 170/0/0  V3 116/0/0  V4 127/0/0
+  G04 residuals < 1e-6 before the cap                            hard      V2 170/0/0  V3 116/0/0  V4 127/0/0
+  G05 T_nf_out steady over 100 iterations                        hard      V2 170/0/0  V3 116/0/0  V4 127/0/0
+  G06 no reversed flow after convergence                         hard      V2 170/0/0  V3 116/0/0  V4 127/0/0
+  G07 counter-flow: hot cools, cold heats                        hard      V2 170/0/0  V3 116/0/0  V4 127/0/0
+  G08 realism: T_b,nf < T_wall < T_b,hw                          hard      V2 170/0/0  V3 116/0/0  V4 127/0/0
+  G09 energy balance, nanofluid side                             hard      V2 170/0/0  V3 116/0/0  V4 127/0/0
+  G10 copper conserves energy                                    hard      V2 170/0/0  V3 116/0/0  V4 127/0/0
+  G11 outer PVC wall adiabatic                                   hard/soft V2 170/0/0  V3 68/0/48  V4 1/0/126
+  G12 pass rule: >= 2 passes, shift <= 0.25 C                    hard/soft V2 170/0/0  V3 61/0/55  V4 127/0/0
+  G13 integrated local flux = total Q                            soft      V2 170/0/0  V3 116/0/0  V4 127/0/0
+  G14 Fluent area of wall_inner_tube = pi D L                    hard      V2 170/0/0  V3 116/0/0  V4 127/0/0
+  G15 annulus inlet T = the row's T_hw_in_K                      hard      V2 170/0/0  V3 116/0/0  V4 127/0/0
+  G16 mesh md5 matches the row's mesh                            hard      V2 170/0/0  V3 116/0/0  V4 127/0/0
+  G17 property identities (HC=Maxwell, Timofeeva=Batchelor, rati hard      V2 170/0/0  V3 116/0/0  V4 127/0/0
+  G18 variable properties active                                 hard/soft V2 170/0/0  V3 60/0/56  V4 126/0/1
+  G19 convective outer wall                                      hard/soft V2 170/0/0  V3 48/0/68  V4 126/0/1
+  G20 mdot set gives Re_inner at the pass properties             hard      V2 0/0/0  V3 116/0/0  V4 127/0/0
+  G21 inner-wall T steady over the last 100 iterations           hard/soft V2 0/0/0  V3 0/0/0  V4 127/0/0
+gates per run: {'min': {'V2': 19, 'V3': 20, 'V4': 21}, 'max': {'V2': 19, 'V3': 20, 'V4': 21}}
+runs with a failed gate that is not marked n/a: 0; hard-fail lists non-empty: 0; soft-flag lists non-empty: 0
+
+====================================================================================================
+7. DERIVED TABLES SHIPPED WITH EACH CAMPAIGN
+campaign                   file  rows  columns
+      V2        ALL_RESULTS.csv   170      105
+      V2   CAMPAIGN_SUMMARY.csv   170       22
+      V2   MODEL_COMPARISON.csv    57       44
+      V2           failures.csv     0        0
+      V3        ALL_RESULTS.csv   116      137
+      V3   CAMPAIGN_SUMMARY.csv   116       22
+      V3   MODEL_COMPARISON.csv    28       44
+      V3         V3_E_BASES.csv    20       10
+      V3    V3_E_EQUAL_FLOW.csv    40       16
+      V3     V3_E_MODEL_GAP.csv    20        8
+      V3        V3_H_HYBRID.csv    16       16
+      V3          V3_M_MESH.csv     5        6
+      V3      V3_REGRESSION.csv     3       25
+      V3      V3_S_HIS_CALC.csv    25       15
+      V3           failures.csv     0        7
+      V4        ALL_RESULTS.csv   127      154
+      V4   CAMPAIGN_SUMMARY.csv   127       22
+      V4   MODEL_COMPARISON.csv     1       44
+      V4       V4_C_CLEANUP.csv     4       17
+      V4     V4_D_BREAKEVEN.csv    20       12
+      V4    V4_D_DESIGN_MAP.csv    70       25
+      V4   V4_D_WATER_CHECK.csv     5        9
+      V4 V4_EXPECTED_RANGES.csv   241        8
+      V4     V4_P_TWO_PHASE.csv     0        1
+      V4      V4_REGRESSION.csv     3       25
+      V4       V4_T_LOADING.csv    50       25
+      V4         V4_T_PIVOT.csv    10       18
+      V4           failures.csv     0        7
+
+====================================================================================================
+8. SOLVED RUNS THAT ARE NOT AMONG THE 413
+22 September campaign, grid study: 26 rows, 83 columns; columns: ['grid', 'branch', 'N_x', 'N_r', 'cells', 'nodes', 't1_inner_mm', 'case_id', 'status', 'hard_fail', 'soft_fail', 'set', 'fluid', 'phi', 'particles', 'dp_nm', 'prop_status', 'prop_mode', 'k_model', 'mu_model', 'Re', 'T_nf_in_K', 'T_hw_in_K', 'D_pvc_m', 'mesh', 'passes', 'last_shift_C', 'iter_converged_last', 'wall_clock_total_s', 'rho_nf', 'cp_nf', 'k_nf', 'mu_nf', 'rho_hw', 'mu_hw', 'mdot_nf', 'mdot_hw', 'V_mean_m_s', 'Pr', 'Gz', 'T_nf_out_K', 'T_bulk_nf_K', 'T_wall_i_K', 'dT_wall_bulk_K', 'T_hw_out_K', 'T_bulk_hw_K', 'T_wall_o_K', 'Q_W', 'h_W_m2K', 'Nu', 'h_ref_inlet_W_m2K', 'Nu_ref_inlet', 'h_o_W_m2K', 'Nu_o', 'dP_Pa', 'dP_HP_Pa', 'dP_over_HP', 'f', 'fRe', 'pump_W', 'dP_hw_Pa', 'LMTD_K', 'U_i_W_m2K', 'effectiveness', 'NTU', 'C_r', 'energy_imbalance_pct', 'T_out_drift_100it_K', 'Nu_hausen', 'Nu_sieder_tate', 'Nu_shah', 'vs_hausen_pct', 'vs_sieder_tate_pct', 'vs_shah_pct', 'summary_json', 'dNu_vs_A10_pct', 'dh_vs_A10_pct', 'his_h', 'his_Nu', 'h_vs_his_pct', 'Nu_vs_his_pct', 'h_ref_inlet_vs_his_pct', 'Nu_ref_inlet_vs_his_pct']
+   fluid: {'CuO': 18, 'water': 8}
+   branch: {'A': 13, 'B': 6, 'C': 4, 'Bb': 3}
+   grid: {'A01': 2, 'B070': 2, 'C025': 2, 'B280': 2, 'B210': 2, 'A10': 2, 'A05': 2, 'C100': 2, 'A07': 1, 'A08': 1, 'A09': 1, 'A02': 1, 'A06': 1, 'A04': 1, 'Bb070': 1, 'Bb210': 1, 'Bb280': 1, 'A03': 1}
+   status: {'PASS': 26}
+22 September campaign, production: 12 rows ({'ours': 7, 'rig': 5}), mesh ['A10_rig.msh']
+V2 grid_check (not in V2's ALL_RESULTS.csv): ['B1_alh_water_p000_asp_Re2000__A05_alhulaifi', 'B1_alh_water_p000_asp_Re2000__B210_alhulaifi']
+   B1_alh_water_p000_asp_Re2000__A05_alhulaifi: status PASS, mesh A05_alhulaifi.msh, Nu 8.544669, h 368.8184
+   B1_alh_water_p000_asp_Re2000__B210_alhulaifi: status PASS, mesh B210_alhulaifi.msh, Nu 8.548322, h 368.9750
+   its A10 twin B1_alh_water_p000_asp_Re2000: Nu 8.544566, h 368.8139
+V4 block P (mixture-model check): rows in ALL_RESULTS 0 ; V4_P_TWO_PHASE.csv rows 0

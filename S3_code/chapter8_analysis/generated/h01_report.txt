@@ -1,0 +1,21 @@
+chapter macros of Table tab:rig and the band: equal to the result files
+leave-one-out at the Re-800 flow: {'T_out_C': 0.119, 'T_od_090_C': 0.041, 'Q_W': -0.334, 'h_tc': 0.215, 'Nu_tc': 0.004}
+largest move at TiO2 1 and 2 %: 0.02
+largest move of a predicted change on the older ladder: 0.005
+mean of five TiO2 0.6 A 0.966
+mean of five TiO2 0.6 B 1.075
+mean of five palm ash 0.6 A 0.599
+mean of five palm ash 0.6 B -0.227
+mean of five hybrid 0.6 A 0.782
+mean of five hybrid 0.6 B 0.424
+band at t = 2.78: 3.85 ; clumped TiO2 2 % over it: 0.89
+sensor fluids: ['HYB_WA_TiO2 A', 'HYB_WA_TiO2 B', 'TiO2 1 % brinkman', 'TiO2 1 % kd_agg3', 'TiO2 2 % brinkman', 'TiO2 2 % kd_agg3', 'TiO2_0p6 A', 'TiO2_0p6 B', 'WA_0p6 A', 'WA_0p6 B']
+rho c_p ratio of TiO2 0.6 %: A 1.0144 B 0.9982 ; c_p bias 1.6
+wall thermocouple, block C water against block B4 water at Re 2000, mK: 2
+variable properties: ['5.0', '5.7', '9.2', '11.7']
+a03_global sets: ['rig' 'ours' 'ref_bulk' 'ref_inlet']
+annulus flow reproduced from Re 800: 0.030051 against 0.0300518102989
+grid-study rows: 26 columns ['grid', 'branch', 'N_x', 'N_r', 'cells', 'nodes', 't1_inner_mm', 'case_id', 'status', 'hard_fail', 'soft_fail', 'set', 'fluid', 'phi']
+frozen predictions: the file on disk equals what the script now generates
+wrote NUMERICAL_METHOD_FOR_CH4.md 4375 words
+wrote APPENDIX_CFD_RUN_TABLES.md 14287 words

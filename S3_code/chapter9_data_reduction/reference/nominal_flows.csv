@@ -1,0 +1,6 @@
+Re_target,V_nominal_L_min,V_older_ladder_L_min,source
+400,0.219,0.229,PREDICTIONS_FOR_THE_RIG.md Table P-2 (nominal) and its older-ladder note
+800,0.466,0.480,same
+1200,0.715,0.732,same
+1600,0.965,0.984,same
+2000,1.216,1.236,same

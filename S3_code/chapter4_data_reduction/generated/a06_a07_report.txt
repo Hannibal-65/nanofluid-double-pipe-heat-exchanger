@@ -1,0 +1,59 @@
+1. Blocks in the matrix (SEM2_SCOPE section 2) and brackets (D-086: three blocks each)
+   water 3 x 4 + 10 = 22; five suspensions 15 each; matrix 97; four brackets x 3 = 12; total 109
+
+2. Flow ladder: velocity and residence time
+   Re-400 flow: 0.219 L/min, 23.7 mm/s, residence 76 s
+   Re-800 flow: 0.466 L/min, 50.4 mm/s, residence 36 s
+   Re-1200 flow: 0.715 L/min, 77.4 mm/s, residence 23 s
+   Re-1600 flow: 0.965 L/min, 104.5 mm/s, residence 17 s
+   Re-2000 flow: 1.216 L/min, 131.7 mm/s, residence 14 s
+
+3. Correlation targets for water at the predicted bulk temperatures, and predicted C
+   Re-400 flow: Re 402, Pr 5.65, Re Pr D/L 17.6; Hausen 4.59, Eq. 19 form 4.80; predicted Nu(TC) 5.15; C 0.891, 0.931
+   Re-800 flow: Re 801, Pr 6.06, Re Pr D/L 37.8; Hausen 5.40, Eq. 19 form 6.17; predicted Nu(TC) 6.45; C 0.837, 0.956
+   Re-1200 flow: Re 1201, Pr 6.23, Re Pr D/L 58.2; Hausen 6.09, Eq. 19 form 7.11; predicted Nu(TC) 7.38; C 0.825, 0.963
+   Re-1600 flow: Re 1601, Pr 6.32, Re Pr D/L 78.7; Hausen 6.69, Eq. 19 form 7.86; predicted Nu(TC) 8.16; C 0.820, 0.963
+   Re-2000 flow: Re 2001, Pr 6.38, Re Pr D/L 99.2; Hausen 7.23, Eq. 19 form 8.48; predicted Nu(TC) 8.84; C 0.818, 0.959
+
+4. Doses per litre of loop; at the placeholder 8.15 L
+   TiO2               phi 0.3 %: 12.75 g/L; 103.9 g at 8.15 L
+   TiO2               phi 0.6 %: 25.50 g/L; 207.8 g at 8.15 L
+   palm ash at 2200   phi 0.3 %: 6.60 g/L; 53.8 g at 8.15 L
+   palm ash at 2200   phi 0.6 %: 13.20 g/L; 107.6 g at 8.15 L
+   palm ash at 1900   phi 0.3 %: 5.70 g/L; 46.5 g at 8.15 L
+   palm ash at 1900   phi 0.6 %: 11.40 g/L; 92.9 g at 8.15 L
+   palm ash at 2600   phi 0.3 %: 7.80 g/L; 63.6 g at 8.15 L
+   palm ash at 2600   phi 0.6 %: 15.60 g/L; 127.1 g at 8.15 L
+
+5. Excess density, against what the flask can see
+   TiO2 0.3: excess 0.975 %; a third of the solids lost moves density 0.325 %
+   TiO2 0.6: excess 1.951 %; a third of the solids lost moves density 0.650 %
+   ash 0.3: excess 0.360 %; a third of the solids lost moves density 0.120 %
+   ash 0.6: excess 0.720 %; a third of the solids lost moves density 0.240 %
+   hybrid: excess 1.336 %
+   flask, 100 g, +/-0.02 g; +/-0.3 K at 2.6e-4 /K; meniscus +/-0.05 mL: combined 0.054 % of density
+
+6. Solids sample: 50 mL at phi, 0.01 g balance
+   phi 0.3 %: 0.33 g dry; +/-0.02 g is 6.1 %
+   phi 0.6 %: 0.66 g dry; +/-0.02 g is 3.0 %
+   SHMP, level teaspoon per 10 L, taken as 5 g: 25 mg in 50 mL before washing it out
+
+7. Stokes settling (Chapter 2 Eq. 2.24), water at 22 C, against the bore
+   5 um, rho_p 2200: 17.1 um/s... 0.0171 mm/s; falls 1.3 mm in 76 s, 9 % of the bore
+   8 um, rho_p 2200: 43.9 um/s... 0.0439 mm/s; falls 3.3 mm in 76 s, 24 % of the bore
+   10 um, rho_p 2200: 68.5 um/s... 0.0685 mm/s; falls 5.2 mm in 76 s, 37 % of the bore
+   15 um, rho_p 2200: 154.2 um/s... 0.1542 mm/s; falls 11.7 mm in 76 s, 84 % of the bore
+
+8. Session clock with all flows set by timed collection (Handbook Table 2.1, unchanged steps)
+   per flow 15 + 6 + 18 + 5 = 44 min; four flows 176 min; lowest flow 60 min; set-up 90 min; shutdown 20 min
+   total 346 min = 5.8 h; session 1 adds 7 x 6 = 42 min; bracket session adds 20 min, dosing 30 min
+
+9. Predicted equal-volume against equal-mass, from A07's table (bulk-mean h, per cent)
+   TiO2 0.6: set A eq-vol +0.96, mass ratio 1.0195; set B eq-vol +1.05, mass ratio 1.0195
+   palm ash 0.6: set A eq-vol +0.59, mass ratio 1.0072; set B eq-vol -0.23, mass ratio 1.0072
+   hybrid 0.6: set A eq-vol +0.77, mass ratio 1.0134; set B eq-vol +0.41, mass ratio 1.0134
+
+10. TC-W bond: how far a bond could pull the reading toward the hot water, and what separates it from self-mixing
+   lowest flow: 2 % pull = 0.30 K on TC-W, 3 % on h, against the 11 K of the self-mixing case; cold rise stays 12.64 K
+   lowest flow: 5 % pull = 0.75 K on TC-W, 7 % on h, against the 11 K of the self-mixing case; cold rise stays 12.64 K
+   lowest flow: 10 % pull = 1.50 K on TC-W, 14 % on h, against the 11 K of the self-mixing case; cold rise stays 12.64 K

@@ -1,0 +1,84 @@
+; =====================================================================
+; B0_alh_CuO_p050_asp_Re800 -- PASS 1
+; run_case.py v3.0 (2026-09-23), 2026-09-23 05:15:53
+; mesh A10_alhulaifi.msh   model as_published   basefluid frozen   outer wall adiabatic
+; properties at T_bulk,nf = 296.9792 K   T_bulk,hw = 333.9500 K
+; =====================================================================
+/file/set-batch-options no yes yes
+/file/read-case "H:/WINDOWS_CFD_PACKAGE/SDP2_CFD_Windows_Package_V2/WINDOWS_CFD_PACKAGE_V2/scripts/mesh/out/A10_alhulaifi.msh"
+/define/models/axisymmetric? yes
+/define/models/energy? yes no no no yes
+/define/models/viscous/laminar? yes
+/define/materials/change-create air nf_b0_alh_cuo_p050_asp_re800 yes constant 1274.187522287 yes constant 3998.150265806 yes constant 0.66243461480 yes constant 1.5498737247802e-03 no no no no
+/define/materials/change-create air hot_water yes constant 984.807942500 yes constant 4185.138003244 yes constant 0.65372765091 yes constant 4.5749478125666e-04 no no no no
+/define/materials/change-create aluminum copper_sdp2 yes constant 8960 yes constant 385 yes constant 385 no
+/define/boundary-conditions/fluid fluid_inner yes nf_b0_alh_cuo_p050_asp_re800 no no no no no no
+/define/boundary-conditions/fluid fluid_annulus yes hot_water no no no no no no
+/define/boundary-conditions/solid solid_copper yes copper_sdp2 no no no no no no
+/define/boundary-conditions/mass-flow-inlet nf_inlet yes yes no 0.013633401 no 295.15 no 0 no yes
+/define/boundary-conditions/mass-flow-inlet hw_inlet yes yes no 0.027595435 no 335.15 no 0 no yes
+/define/boundary-conditions/pressure-outlet nf_outlet yes no 0 no 298.81 no yes yes no no
+/define/boundary-conditions/pressure-outlet hw_outlet yes no 0 no 332.75 no yes yes no no
+
+/report/reference-values/temperature 295.15
+/report/reference-values/length 0.014
+/report/reference-values/area 0.00015394
+/solve/set/p-v-coupling 20
+/solve/set/discretization-scheme/pressure 12
+/solve/set/discretization-scheme/mom 1
+/solve/set/discretization-scheme/temperature 1
+/solve/monitors/residual/convergence-criteria 1e-6 1e-6 1e-6 1e-6
+/solve/report-definitions/add tout-nf surface-massavg field temperature surface-names nf_outlet () quit
+/solve/report-definitions/add thw-out surface-massavg field temperature surface-names hw_outlet () quit
+/solve/report-definitions/add twall-i surface-areaavg field temperature surface-names wall_inner_tube () quit
+/solve/report-definitions/add pin-nf surface-areaavg field pressure surface-names nf_inlet () quit
+/solve/report-files/add monitors report-defs tout-nf thw-out twall-i pin-nf () file-name "H:/SDP2/CFD/campaign_v2/B0/B0_alh_CuO_p050_asp_Re800/pass1/monitors.out" quit
+/solve/initialize/hyb-initialization
+(display "==== PRE-ITERATION CHECK ====")(newline)
+/report/fluxes/mass-flow no nf_inlet () no
+(display "---- AREA_wall_inner_tube ----")(newline)
+/report/surface-integrals/area wall_inner_tube () no
+(display "---- AREA_wall_outer_pvc ----")(newline)
+/report/surface-integrals/area wall_outer_pvc () no
+(display "==== SOLVE START ====")(newline)
+/solve/iterate 4000
+(display "==== SOLVE END ====")(newline)
+(display "==== STABILITY START ====")(newline)
+/solve/monitors/residual/convergence-criteria 1e-12 1e-12 1e-12 1e-12
+/solve/iterate 100
+(display "==== STABILITY END ====")(newline)
+(display "---- T_wall_i ----")(newline)
+/report/surface-integrals/area-weighted-avg wall_inner_tube () temperature no
+(display "---- T_wall_o ----")(newline)
+/report/surface-integrals/area-weighted-avg wall_outer_tube () temperature no
+(display "---- T_pvc ----")(newline)
+/report/surface-integrals/area-weighted-avg wall_outer_pvc () temperature no
+(display "---- T_nf_out ----")(newline)
+/report/surface-integrals/mass-weighted-avg nf_outlet () temperature no
+(display "---- T_nf_in ----")(newline)
+/report/surface-integrals/mass-weighted-avg nf_inlet () temperature no
+(display "---- T_hw_out ----")(newline)
+/report/surface-integrals/mass-weighted-avg hw_outlet () temperature no
+(display "---- T_hw_in ----")(newline)
+/report/surface-integrals/mass-weighted-avg hw_inlet () temperature no
+(display "---- P_nf_in ----")(newline)
+/report/surface-integrals/area-weighted-avg nf_inlet () pressure no
+/report/surface-integrals/area-weighted-avg nf_outlet () pressure no
+(display "---- P_hw ----")(newline)
+/report/surface-integrals/area-weighted-avg hw_inlet () pressure no
+/report/surface-integrals/area-weighted-avg hw_outlet () pressure no
+(display "---- U_nf_in ----")(newline)
+/report/surface-integrals/area-weighted-avg nf_inlet () axial-velocity no
+(display "---- Q_wall_i ----")(newline)
+/report/fluxes/heat-transfer no wall_inner_tube () no
+(display "---- Q_zones ----")(newline)
+/report/fluxes/heat-transfer no wall_inner_tube wall_outer_tube wall_outer_pvc wall_end_left wall_end_right () no
+(display "---- mass flow balance ----")(newline)
+/report/fluxes/mass-flow no nf_inlet nf_outlet hw_inlet hw_outlet () no
+/file/export/ascii "H:/SDP2/CFD/campaign_v2/B0/B0_alh_CuO_p050_asp_Re800/pass1/field.txt" int_fluid_inner int_solid_copper int_fluid_annulus () no temperature axial-velocity radial-velocity pressure () no
+/file/export/ascii "H:/SDP2/CFD/campaign_v2/B0/B0_alh_CuO_p050_asp_Re800/pass1/wall_inner.txt" wall_inner_tube () no temperature heat-flux () yes
+/file/export/ascii "H:/SDP2/CFD/campaign_v2/B0/B0_alh_CuO_p050_asp_Re800/pass1/wall_outer.txt" wall_outer_tube () no temperature heat-flux () yes
+/file/export/ascii "H:/SDP2/CFD/campaign_v2/B0/B0_alh_CuO_p050_asp_Re800/pass1/axis.txt" axis () no temperature axial-velocity pressure () no
+/file/write-case-data "H:/SDP2/CFD/campaign_v2/B0/B0_alh_CuO_p050_asp_Re800/pass1/B0_alh_CuO_p050_asp_Re800_pass1.cas.h5"
+(display "==== CASE COMPLETE ====")(newline)
+/exit yes

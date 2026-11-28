@@ -1,0 +1,89 @@
+exponents from the split of the gap (each fluid, solved flows):
+   fluid  water_Re      a      b       c
+    TiO2       400 0.8477 0.2713 -0.0033
+    TiO2      1200 0.7568 0.3077 -0.0132
+    TiO2      2000 0.7266 0.3323 -0.0244
+palm ash       400 0.8477 0.2710 -0.0033
+palm ash      1200 0.7568 0.3076 -0.0132
+palm ash      2000 0.7266 0.3322 -0.0244
+  hybrid       400 0.8477 0.2712 -0.0033
+  hybrid      1200 0.7568 0.3077 -0.0132
+  hybrid      2000 0.7266 0.3323 -0.0244
+exponents used (TiO2 rows; 800 and 1600 linear between solved flows):
+               a       b       c
+water_Re                        
+400       0.8477  0.2713 -0.0033
+800       0.8022  0.2895 -0.0083
+1200      0.7568  0.3077 -0.0132
+1600      0.7417  0.3200 -0.0188
+2000      0.7266  0.3323 -0.0244
+
+test on solved cases (percentage points):
+                 case  water_Re  solved  linear   rule  err_linear  err_rule
+      TiO2 1 %, set B       400   1.980   1.979  1.986      -0.001     0.006
+      TiO2 1 %, set B       800   1.838   1.834  1.855      -0.004     0.017
+      TiO2 1 %, set B      1200   1.762   1.760  1.725      -0.002    -0.037
+      TiO2 1 %, set B      1600   1.717   1.714  1.670      -0.004    -0.048
+      TiO2 1 %, set B      2000   1.691   1.688  1.614      -0.003    -0.077
+      TiO2 2 %, set B       400   3.990   3.967  3.995      -0.023     0.005
+      TiO2 2 %, set B       800   3.701   3.670  3.729      -0.031     0.028
+      TiO2 2 %, set B      1200   3.544   3.522  3.464      -0.022    -0.080
+      TiO2 2 %, set B      1600   3.455   3.431  3.352      -0.024    -0.103
+      TiO2 2 %, set B      2000   3.401   3.379  3.240      -0.022    -0.162
+    TiO2 0.6 %, set A       400   1.048     NaN  1.065         NaN     0.018
+    TiO2 0.6 %, set A      1200   0.960     NaN  0.975         NaN     0.015
+    TiO2 0.6 %, set A      2000   0.894     NaN  0.909         NaN     0.015
+    TiO2 0.6 %, set B       400   1.184     NaN  1.189         NaN     0.005
+    TiO2 0.6 %, set B      1200   1.055     NaN  1.033         NaN    -0.022
+    TiO2 0.6 %, set B      2000   1.011     NaN  0.967         NaN    -0.044
+palm ash 0.6 %, set A       400   0.729     NaN  0.737         NaN     0.009
+palm ash 0.6 %, set A      1200   0.588     NaN  0.604         NaN     0.016
+palm ash 0.6 %, set A      2000   0.489     NaN  0.508         NaN     0.019
+palm ash 0.6 %, set B       400  -0.202     NaN -0.194         NaN     0.008
+palm ash 0.6 %, set B      1200  -0.225     NaN -0.224         NaN     0.001
+palm ash 0.6 %, set B      2000  -0.258     NaN -0.261         NaN    -0.003
+  hybrid 0.6 %, set A       400   0.889     NaN  0.902         NaN     0.013
+  hybrid 0.6 %, set A      1200   0.774     NaN  0.790         NaN     0.016
+  hybrid 0.6 %, set A      2000   0.688     NaN  0.709         NaN     0.022
+  hybrid 0.6 %, set B       400   0.491     NaN  0.498         NaN     0.007
+  hybrid 0.6 %, set B      1200   0.415     NaN  0.405         NaN    -0.010
+  hybrid 0.6 %, set B      2000   0.376     NaN  0.353         NaN    -0.023
+
+worst |error|: linear 0.031, rule 0.162 (TiO2 2 %); rule on all 0.6 % cells 0.044
+
+estimates at the new loadings (equal volumetric flow, bulk-mean h, %):
+   fluid  phi_pct set  water_Re    k_r  rhocp_r   mu_r  dh_rule  dh_linear
+palm ash      2.0   A       400 1.0275   1.0012 1.2508   2.2844     2.4389
+palm ash      2.0   A       800 1.0275   1.0012 1.2508   2.0479     2.1916
+palm ash      2.0   A      1200 1.0275   1.0012 1.2508   1.8119     1.9463
+palm ash      2.0   A      1600 1.0275   1.0012 1.2508   1.6441     1.7854
+palm ash      2.0   A      2000 1.0275   1.0012 1.2508   1.4767     1.6581
+palm ash      2.0   B       400 0.9965   0.9872 1.2266  -0.7149    -0.7026
+palm ash      2.0   B       800 0.9965   0.9872 1.2266  -0.8224    -0.7093
+palm ash      2.0   B      1200 0.9965   0.9872 1.2266  -0.9297    -0.7869
+palm ash      2.0   B      1600 0.9965   0.9872 1.2266  -1.0536    -0.8424
+palm ash      2.0   B      2000 0.9965   0.9872 1.2266  -1.1773    -0.9074
+  hybrid      2.0   A       400 1.0275   1.0242 1.2508   2.9164        NaN
+  hybrid      2.0   A       800 1.0275   1.0242 1.2508   2.7208        NaN
+  hybrid      2.0   A      1200 1.0275   1.0242 1.2508   2.5256        NaN
+  hybrid      2.0   A      1600 1.0275   1.0242 1.2508   2.3853        NaN
+  hybrid      2.0   A      2000 1.0275   1.0242 1.2508   2.2452        NaN
+  hybrid      2.0   B       400 1.0230   0.9906 1.1392   1.6407        NaN
+  hybrid      2.0   B       800 1.0230   0.9906 1.1392   1.4529        NaN
+  hybrid      2.0   B      1200 1.0230   0.9906 1.1392   1.2654        NaN
+  hybrid      2.0   B      1600 1.0230   0.9906 1.1392   1.1449        NaN
+  hybrid      2.0   B      2000 1.0230   0.9906 1.1392   1.0246        NaN
+    TiO2      2.0   A       400 1.0275   1.0472 1.2508   3.5378     3.4953
+    TiO2      2.0   A       800 1.0275   1.0472 1.2508   3.3828     3.3389
+    TiO2      2.0   A      1200 1.0275   1.0472 1.2508   3.2280     3.1872
+    TiO2      2.0   A      1600 1.0275   1.0472 1.2508   3.1148     3.0891
+    TiO2      2.0   A      2000 1.0275   1.0472 1.2508   3.0018     2.9971
+
+means of the five flows:
+              dh_rule  dh_linear
+fluid    set                    
+TiO2     A       3.25       3.22
+hybrid   A       2.56        NaN
+         B       1.31        NaN
+palm ash A       1.85       2.00
+         B      -0.94      -0.79

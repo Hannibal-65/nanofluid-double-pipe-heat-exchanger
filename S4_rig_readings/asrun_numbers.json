@@ -1,0 +1,7046 @@
+{
+ "input.sha256": {
+  "value": null,
+  "string": "4177b13671418cc626e9c536235afe10603b0cfa7cd708fc53f9138197e9d998",
+  "unit": "",
+  "note": ""
+ },
+ "geom.A_o": {
+  "value": 0.09047786842338605,
+  "string": "0.09048",
+  "unit": "m2",
+  "note": ""
+ },
+ "geom.A_o_team": {
+  "value": 0.08991238174573989,
+  "string": "0.08991",
+  "unit": "m2",
+  "note": ""
+ },
+ "geom.A_diff_pct": {
+  "value": -0.6249999999999978,
+  "string": "-0.62",
+  "unit": "%",
+  "note": ""
+ },
+ "fact.probe_check": {
+  "value": null,
+  "string": "ice and boiling water, T = (T_read - a) G; the file's temperatures are the corrected ones",
+  "unit": "",
+  "note": "team, 27 Nov"
+ },
+ "fact.run_days": {
+  "value": null,
+  "string": "17 to 23 November 2026, about 3 h each day",
+  "unit": "",
+  "note": "team"
+ },
+ "fact.run_night": {
+  "value": null,
+  "string": "24 to 25 November 2026, 22:00 to 05:00, about 10 h for each of the four members",
+  "unit": "",
+  "note": "team"
+ },
+ "fact.run_night_hours_each": {
+  "value": 10.0,
+  "string": "10",
+  "unit": "h",
+  "note": "about, for each of the four members"
+ },
+ "fact.run_days_hours_each_day": {
+  "value": 3.0,
+  "string": "3",
+  "unit": "h",
+  "note": "about, 17 to 23 November"
+ },
+ "fact.ultrasonic_bath": {
+  "value": null,
+  "string": "used to disperse the particles",
+  "unit": "",
+  "note": "team"
+ },
+ "probe_check.gain_T1": {
+  "value": 1.006036217303823,
+  "string": "1.00604",
+  "unit": "",
+  "note": ""
+ },
+ "probe_check.a_T1": {
+  "value": 0.2,
+  "string": "0.2",
+  "unit": "degC",
+  "note": ""
+ },
+ "probe_check.boil_T1": {
+  "value": 99.6,
+  "string": "99.6",
+  "unit": "degC",
+  "note": ""
+ },
+ "probe_check.gain_T2": {
+  "value": 1.0050251256281406,
+  "string": "1.00503",
+  "unit": "",
+  "note": ""
+ },
+ "probe_check.a_T2": {
+  "value": 0.3,
+  "string": "0.3",
+  "unit": "degC",
+  "note": ""
+ },
+ "probe_check.boil_T2": {
+  "value": 99.8,
+  "string": "99.8",
+  "unit": "degC",
+  "note": ""
+ },
+ "probe_check.gain_T3": {
+  "value": 1.0050251256281406,
+  "string": "1.00503",
+  "unit": "",
+  "note": ""
+ },
+ "probe_check.a_T3": {
+  "value": 0.2,
+  "string": "0.2",
+  "unit": "degC",
+  "note": ""
+ },
+ "probe_check.boil_T3": {
+  "value": 99.7,
+  "string": "99.7",
+  "unit": "degC",
+  "note": ""
+ },
+ "probe_check.gain_T4": {
+  "value": 1.0050251256281406,
+  "string": "1.00503",
+  "unit": "",
+  "note": ""
+ },
+ "probe_check.a_T4": {
+  "value": -0.1,
+  "string": "-0.1",
+  "unit": "degC",
+  "note": ""
+ },
+ "probe_check.boil_T4": {
+  "value": 99.4,
+  "string": "99.4",
+  "unit": "degC",
+  "note": ""
+ },
+ "fact.average_minutes": {
+  "value": 2.0,
+  "string": "2",
+  "unit": "min",
+  "note": "each row is the mean of readings logged over 2 min (team, 27 Nov)"
+ },
+ "fact.settle_minutes": {
+  "value": 15.0,
+  "string": "15",
+  "unit": "min",
+  "note": "the rig ran 15 min at each flow setting before the row was taken"
+ },
+ "fact.steady_band_C": {
+  "value": 0.2,
+  "string": "0.2",
+  "unit": "degC",
+  "note": "steady state: no change of more than 0.2 degC"
+ },
+ "fact.ambient_C": {
+  "value": null,
+  "string": "26 to 27",
+  "unit": "degC",
+  "note": "about, team"
+ },
+ "fact.flows_timed": {
+  "value": 0,
+  "string": "no",
+  "unit": "",
+  "note": "no flow was timed; both flows were read on the rotameters"
+ },
+ "fact.wall_thermocouple": {
+  "value": 0,
+  "string": "none on the rig",
+  "unit": "",
+  "note": ""
+ },
+ "fact.hot_meter_range": {
+  "value": null,
+  "string": "0.4 to 4",
+  "unit": "L/min",
+  "note": ""
+ },
+ "fact.tube_meter_range": {
+  "value": null,
+  "string": "0.2 to 1.8",
+  "unit": "L/min",
+  "note": ""
+ },
+ "fact.tube_loop_water_L": {
+  "value": 10.0,
+  "string": "10",
+  "unit": "L",
+  "note": "9.5 L tank + about 0.5 L in 6 m of half-inch tubing and fittings"
+ },
+ "fact.tube_tank_L": {
+  "value": 9.5,
+  "string": "9.5",
+  "unit": "L",
+  "note": ""
+ },
+ "fact.tube_pipes_L": {
+  "value": 0.5,
+  "string": "0.5",
+  "unit": "L",
+  "note": ""
+ },
+ "fact.hot_loop_L": {
+  "value": 14.0,
+  "string": "14",
+  "unit": "L",
+  "note": "0.5 L of it in pipes and fittings"
+ },
+ "fact.hot_pipes_L": {
+  "value": 0.5,
+  "string": "0.5",
+  "unit": "L",
+  "note": ""
+ },
+ "fact.tio2_added_g": {
+  "value": 850.0,
+  "string": "850",
+  "unit": "g",
+  "note": ""
+ },
+ "fact.ash_added_g": {
+  "value": 377.0,
+  "string": "377",
+  "unit": "g",
+  "note": "added after the TiO2, to the same loop"
+ },
+ "reading01.Qh": {
+  "value": 546.8131884345318,
+  "string": "546.8",
+  "unit": "W",
+  "note": ""
+ },
+ "reading01.Qc": {
+  "value": 525.5123155886555,
+  "string": "525.5",
+  "unit": "W",
+  "note": ""
+ },
+ "reading01.eps": {
+  "value": 3.97283712192966,
+  "string": "4.0",
+  "unit": "%",
+  "note": ""
+ },
+ "reading01.eps_2dp": {
+  "value": 3.97283712192966,
+  "string": "3.97",
+  "unit": "%",
+  "note": ""
+ },
+ "reading01.lmtd": {
+  "value": 19.149608348683405,
+  "string": "19.15",
+  "unit": "K",
+  "note": ""
+ },
+ "reading01.U": {
+  "value": 309.4527760721441,
+  "string": "309",
+  "unit": "W/m2K",
+  "note": ""
+ },
+ "reading01.U_1dp": {
+  "value": 309.4527760721441,
+  "string": "309.5",
+  "unit": "W/m2K",
+  "note": ""
+ },
+ "reading01.U_team_area": {
+  "value": 311.3990199468117,
+  "string": "311.4",
+  "unit": "W/m2K",
+  "note": ""
+ },
+ "reading01.Re_tube": {
+  "value": 2177.758902567889,
+  "string": "2178",
+  "unit": "",
+  "note": "water rows only: a suspension's viscosity was not measured"
+ },
+ "reading01.Re_annulus": {
+  "value": 469.2725363093023,
+  "string": "469",
+  "unit": "",
+  "note": ""
+ },
+ "reading01.team.Qh": {
+  "value": 545.9,
+  "string": "545.9",
+  "unit": "W",
+  "note": ""
+ },
+ "reading01.team.Qc": {
+  "value": 524.5,
+  "string": "524.5",
+  "unit": "W",
+  "note": ""
+ },
+ "reading01.team.eps": {
+  "value": 3.99,
+  "string": "3.99",
+  "unit": "%",
+  "note": ""
+ },
+ "reading01.team.U": {
+  "value": 311.0,
+  "string": "311",
+  "unit": "W/m2K",
+  "note": ""
+ },
+ "reading01.team.lmtd": {
+  "value": 19.15,
+  "string": "19.15",
+  "unit": "K",
+  "note": ""
+ },
+ "reading02.Qh": {
+  "value": 538.5572500476171,
+  "string": "538.6",
+  "unit": "W",
+  "note": ""
+ },
+ "reading02.Qc": {
+  "value": 550.4881610847852,
+  "string": "550.5",
+  "unit": "W",
+  "note": ""
+ },
+ "reading02.eps": {
+  "value": -2.191076866989821,
+  "string": "-2.2",
+  "unit": "%",
+  "note": ""
+ },
+ "reading02.eps_2dp": {
+  "value": -2.191076866989821,
+  "string": "-2.19",
+  "unit": "%",
+  "note": ""
+ },
+ "reading02.lmtd": {
+  "value": 18.749955555471416,
+  "string": "18.75",
+  "unit": "K",
+  "note": ""
+ },
+ "reading02.U": {
+  "value": 320.9766134890932,
+  "string": "321",
+  "unit": "W/m2K",
+  "note": ""
+ },
+ "reading02.U_1dp": {
+  "value": 320.9766134890932,
+  "string": "321.0",
+  "unit": "W/m2K",
+  "note": ""
+ },
+ "reading02.U_team_area": {
+  "value": 322.99533432864723,
+  "string": "323.0",
+  "unit": "W/m2K",
+  "note": ""
+ },
+ "reading02.Re_tube": {
+  "value": 2189.576843773969,
+  "string": "2190",
+  "unit": "",
+  "note": "water rows only: a suspension's viscosity was not measured"
+ },
+ "reading02.Re_annulus": {
+  "value": 468.066425001034,
+  "string": "468",
+  "unit": "",
+  "note": ""
+ },
+ "reading02.team.Qh": {
+  "value": 537.7,
+  "string": "537.7",
+  "unit": "W",
+  "note": ""
+ },
+ "reading02.team.Qc": {
+  "value": 549.5,
+  "string": "549.5",
+  "unit": "W",
+  "note": ""
+ },
+ "reading02.team.eps": {
+  "value": -2.17,
+  "string": "-2.17",
+  "unit": "%",
+  "note": ""
+ },
+ "reading02.team.U": {
+  "value": 323.0,
+  "string": "323",
+  "unit": "W/m2K",
+  "note": ""
+ },
+ "reading02.team.lmtd": {
+  "value": 18.75,
+  "string": "18.75",
+  "unit": "K",
+  "note": ""
+ },
+ "reading03.Qh": {
+  "value": 521.98625773846,
+  "string": "522.0",
+  "unit": "W",
+  "note": ""
+ },
+ "reading03.Qc": {
+  "value": 558.7993259210594,
+  "string": "558.8",
+  "unit": "W",
+  "note": ""
+ },
+ "reading03.eps": {
+  "value": -6.812279649021789,
+  "string": "-6.8",
+  "unit": "%",
+  "note": ""
+ },
+ "reading03.eps_2dp": {
+  "value": -6.812279649021789,
+  "string": "-6.81",
+  "unit": "%",
+  "note": ""
+ },
+ "reading03.lmtd": {
+  "value": 18.59928313201871,
+  "string": "18.60",
+  "unit": "K",
+  "note": ""
+ },
+ "reading03.U": {
+  "value": 321.1226812571639,
+  "string": "321",
+  "unit": "W/m2K",
+  "note": ""
+ },
+ "reading03.U_1dp": {
+  "value": 321.1226812571639,
+  "string": "321.1",
+  "unit": "W/m2K",
+  "note": ""
+ },
+ "reading03.U_team_area": {
+  "value": 323.142320761926,
+  "string": "323.1",
+  "unit": "W/m2K",
+  "note": ""
+ },
+ "reading03.Re_tube": {
+  "value": 2196.6800529482007,
+  "string": "2197",
+  "unit": "",
+  "note": "water rows only: a suspension's viscosity was not measured"
+ },
+ "reading03.Re_annulus": {
+  "value": 468.066425001034,
+  "string": "468",
+  "unit": "",
+  "note": ""
+ },
+ "reading03.team.Qh": {
+  "value": 521.1,
+  "string": "521.1",
+  "unit": "W",
+  "note": ""
+ },
+ "reading03.team.Qc": {
+  "value": 557.8,
+  "string": "557.8",
+  "unit": "W",
+  "note": ""
+ },
+ "reading03.team.eps": {
+  "value": -6.8,
+  "string": "-6.80",
+  "unit": "%",
+  "note": ""
+ },
+ "reading03.team.U": {
+  "value": 323.0,
+  "string": "323",
+  "unit": "W/m2K",
+  "note": ""
+ },
+ "reading03.team.lmtd": {
+  "value": 18.6,
+  "string": "18.60",
+  "unit": "K",
+  "note": ""
+ },
+ "reading04.Qh": {
+  "value": 472.20518526794484,
+  "string": "472.2",
+  "unit": "W",
+  "note": ""
+ },
+ "reading04.Qc": {
+  "value": 451.67005507696047,
+  "string": "451.7",
+  "unit": "W",
+  "note": ""
+ },
+ "reading04.eps": {
+  "value": 4.445433602770458,
+  "string": "4.4",
+  "unit": "%",
+  "note": ""
+ },
+ "reading04.eps_2dp": {
+  "value": 4.445433602770458,
+  "string": "4.45",
+  "unit": "%",
+  "note": ""
+ },
+ "reading04.lmtd": {
+  "value": 18.397101083898104,
+  "string": "18.40",
+  "unit": "K",
+  "note": ""
+ },
+ "reading04.U": {
+  "value": 277.5182687270242,
+  "string": "278",
+  "unit": "W/m2K",
+  "note": ""
+ },
+ "reading04.U_1dp": {
+  "value": 277.5182687270242,
+  "string": "277.5",
+  "unit": "W/m2K",
+  "note": ""
+ },
+ "reading04.U_team_area": {
+  "value": 279.2636666435464,
+  "string": "279.3",
+  "unit": "W/m2K",
+  "note": ""
+ },
+ "reading04.Re_tube": {
+  "value": 1854.321459513026,
+  "string": "1854",
+  "unit": "",
+  "note": "water rows only: a suspension's viscosity was not measured"
+ },
+ "reading04.Re_annulus": {
+  "value": 471.2848962036317,
+  "string": "471",
+  "unit": "",
+  "note": ""
+ },
+ "reading04.team.Qh": {
+  "value": 471.4,
+  "string": "471.4",
+  "unit": "W",
+  "note": ""
+ },
+ "reading04.team.Qc": {
+  "value": 450.8,
+  "string": "450.8",
+  "unit": "W",
+  "note": ""
+ },
+ "reading04.team.eps": {
+  "value": 4.46,
+  "string": "4.46",
+  "unit": "%",
+  "note": ""
+ },
+ "reading04.team.U": {
+  "value": 279.0,
+  "string": "279",
+  "unit": "W/m2K",
+  "note": ""
+ },
+ "reading04.team.lmtd": {
+  "value": 18.4,
+  "string": "18.40",
+  "unit": "K",
+  "note": ""
+ },
+ "reading05.Qh": {
+  "value": 455.63658227608687,
+  "string": "455.6",
+  "unit": "W",
+  "note": ""
+ },
+ "reading05.Qc": {
+  "value": 437.75708235748186,
+  "string": "437.8",
+  "unit": "W",
+  "note": ""
+ },
+ "reading05.eps": {
+  "value": 4.002602800175083,
+  "string": "4.0",
+  "unit": "%",
+  "note": ""
+ },
+ "reading05.eps_2dp": {
+  "value": 4.002602800175083,
+  "string": "4.00",
+  "unit": "%",
+  "note": ""
+ },
+ "reading05.lmtd": {
+  "value": 18.29708523879955,
+  "string": "18.30",
+  "unit": "K",
+  "note": ""
+ },
+ "reading05.U": {
+  "value": 269.82898580886257,
+  "string": "270",
+  "unit": "W/m2K",
+  "note": ""
+ },
+ "reading05.U_1dp": {
+  "value": 269.82898580886257,
+  "string": "269.8",
+  "unit": "W/m2K",
+  "note": ""
+ },
+ "reading05.U_team_area": {
+  "value": 271.52602345545915,
+  "string": "271.5",
+  "unit": "W/m2K",
+  "note": ""
+ },
+ "reading05.Re_tube": {
+  "value": 1858.2925698856423,
+  "string": "1858",
+  "unit": "",
+  "note": "water rows only: a suspension's viscosity was not measured"
+ },
+ "reading05.Re_annulus": {
+  "value": 471.2848962036317,
+  "string": "471",
+  "unit": "",
+  "note": ""
+ },
+ "reading05.team.Qh": {
+  "value": 454.9,
+  "string": "454.9",
+  "unit": "W",
+  "note": ""
+ },
+ "reading05.team.Qc": {
+  "value": 437.0,
+  "string": "437.0",
+  "unit": "W",
+  "note": ""
+ },
+ "reading05.team.eps": {
+  "value": 4.02,
+  "string": "4.02",
+  "unit": "%",
+  "note": ""
+ },
+ "reading05.team.U": {
+  "value": 271.0,
+  "string": "271",
+  "unit": "W/m2K",
+  "note": ""
+ },
+ "reading05.team.lmtd": {
+  "value": 18.3,
+  "string": "18.30",
+  "unit": "K",
+  "note": ""
+ },
+ "reading06.Qh": {
+  "value": 463.9292503756249,
+  "string": "463.9",
+  "unit": "W",
+  "note": ""
+ },
+ "reading06.Qc": {
+  "value": 430.8009639933218,
+  "string": "430.8",
+  "unit": "W",
+  "note": ""
+ },
+ "reading06.eps": {
+  "value": 7.405201221614837,
+  "string": "7.4",
+  "unit": "%",
+  "note": ""
+ },
+ "reading06.eps_2dp": {
+  "value": 7.405201221614837,
+  "string": "7.41",
+  "unit": "%",
+  "note": ""
+ },
+ "reading06.lmtd": {
+  "value": 18.198351528903277,
+  "string": "18.20",
+  "unit": "K",
+  "note": ""
+ },
+ "reading06.U": {
+  "value": 271.69878570137365,
+  "string": "272",
+  "unit": "W/m2K",
+  "note": ""
+ },
+ "reading06.U_1dp": {
+  "value": 271.69878570137365,
+  "string": "271.7",
+  "unit": "W/m2K",
+  "note": ""
+ },
+ "reading06.U_team_area": {
+  "value": 273.4075830957219,
+  "string": "273.4",
+  "unit": "W/m2K",
+  "note": ""
+ },
+ "reading06.Re_tube": {
+  "value": 1860.2794043143901,
+  "string": "1860",
+  "unit": "",
+  "note": "water rows only: a suspension's viscosity was not measured"
+ },
+ "reading06.Re_annulus": {
+  "value": 470.8822073529939,
+  "string": "471",
+  "unit": "",
+  "note": ""
+ },
+ "reading06.team.Qh": {
+  "value": 463.1,
+  "string": "463.1",
+  "unit": "W",
+  "note": ""
+ },
+ "reading06.team.Qc": {
+  "value": 430.0,
+  "string": "430.0",
+  "unit": "W",
+  "note": ""
+ },
+ "reading06.team.eps": {
+  "value": 7.42,
+  "string": "7.42",
+  "unit": "%",
+  "note": ""
+ },
+ "reading06.team.U": {
+  "value": 273.0,
+  "string": "273",
+  "unit": "W/m2K",
+  "note": ""
+ },
+ "reading06.team.lmtd": {
+  "value": 18.2,
+  "string": "18.20",
+  "unit": "K",
+  "note": ""
+ },
+ "reading07.Qh": {
+  "value": 496.9594007570106,
+  "string": "497.0",
+  "unit": "W",
+  "note": ""
+ },
+ "reading07.Qc": {
+  "value": 526.7308527676473,
+  "string": "526.7",
+  "unit": "W",
+  "note": ""
+ },
+ "reading07.eps": {
+  "value": -5.8164961340856625,
+  "string": "-5.8",
+  "unit": "%",
+  "note": ""
+ },
+ "reading07.eps_2dp": {
+  "value": -5.8164961340856625,
+  "string": "-5.82",
+  "unit": "%",
+  "note": ""
+ },
+ "reading07.lmtd": {
+  "value": 19.308763312327745,
+  "string": "19.31",
+  "unit": "K",
+  "note": ""
+ },
+ "reading07.U": {
+  "value": 292.98254913825224,
+  "string": "293",
+  "unit": "W/m2K",
+  "note": ""
+ },
+ "reading07.U_1dp": {
+  "value": 292.98254913825224,
+  "string": "293.0",
+  "unit": "W/m2K",
+  "note": ""
+ },
+ "reading07.U_team_area": {
+  "value": 294.8252066800023,
+  "string": "294.8",
+  "unit": "W/m2K",
+  "note": ""
+ },
+ "reading07.Re_tube": {
+  "value": 1313.0930726841582,
+  "string": "1313",
+  "unit": "",
+  "note": "water rows only: a suspension's viscosity was not measured"
+ },
+ "reading07.Re_annulus": {
+  "value": 475.7215876298918,
+  "string": "476",
+  "unit": "",
+  "note": ""
+ },
+ "reading07.team.Qh": {
+  "value": 496.1,
+  "string": "496.1",
+  "unit": "W",
+  "note": ""
+ },
+ "reading07.team.Qc": {
+  "value": 525.8,
+  "string": "525.8",
+  "unit": "W",
+  "note": ""
+ },
+ "reading07.team.eps": {
+  "value": -5.8,
+  "string": "-5.80",
+  "unit": "%",
+  "note": ""
+ },
+ "reading07.team.U": {
+  "value": 295.0,
+  "string": "295",
+  "unit": "W/m2K",
+  "note": ""
+ },
+ "reading07.team.lmtd": {
+  "value": 19.31,
+  "string": "19.31",
+  "unit": "K",
+  "note": ""
+ },
+ "reading08.Qh": {
+  "value": 505.26943664083365,
+  "string": "505.3",
+  "unit": "W",
+  "note": ""
+ },
+ "reading08.Qc": {
+  "value": 477.0056208734298,
+  "string": "477.0",
+  "unit": "W",
+  "note": ""
+ },
+ "reading08.eps": {
+  "value": 5.754766050749169,
+  "string": "5.8",
+  "unit": "%",
+  "note": ""
+ },
+ "reading08.eps_2dp": {
+  "value": 5.754766050749169,
+  "string": "5.75",
+  "unit": "%",
+  "note": ""
+ },
+ "reading08.lmtd": {
+  "value": 18.99629182143428,
+  "string": "19.00",
+  "unit": "K",
+  "note": ""
+ },
+ "reading08.U": {
+  "value": 285.75374288252635,
+  "string": "286",
+  "unit": "W/m2K",
+  "note": ""
+ },
+ "reading08.U_1dp": {
+  "value": 285.75374288252635,
+  "string": "285.8",
+  "unit": "W/m2K",
+  "note": ""
+ },
+ "reading08.U_team_area": {
+  "value": 287.5509362339888,
+  "string": "287.6",
+  "unit": "W/m2K",
+  "note": ""
+ },
+ "reading08.Re_tube": {
+  "value": 1318.7521767076996,
+  "string": "1319",
+  "unit": "",
+  "note": "water rows only: a suspension's viscosity was not measured"
+ },
+ "reading08.Re_annulus": {
+  "value": 474.5102917760471,
+  "string": "475",
+  "unit": "",
+  "note": ""
+ },
+ "reading08.team.Qh": {
+  "value": 504.4,
+  "string": "504.4",
+  "unit": "W",
+  "note": ""
+ },
+ "reading08.team.Qc": {
+  "value": 476.1,
+  "string": "476.1",
+  "unit": "W",
+  "note": ""
+ },
+ "reading08.team.eps": {
+  "value": 5.77,
+  "string": "5.77",
+  "unit": "%",
+  "note": ""
+ },
+ "reading08.team.U": {
+  "value": 287.0,
+  "string": "287",
+  "unit": "W/m2K",
+  "note": ""
+ },
+ "reading08.team.lmtd": {
+  "value": 19.0,
+  "string": "19.00",
+  "unit": "K",
+  "note": ""
+ },
+ "reading09.Qh": {
+  "value": 488.68557251226093,
+  "string": "488.7",
+  "unit": "W",
+  "note": ""
+ },
+ "reading09.Qc": {
+  "value": 467.06800377189984,
+  "string": "467.1",
+  "unit": "W",
+  "note": ""
+ },
+ "reading09.eps": {
+  "value": 4.523669966144881,
+  "string": "4.5",
+  "unit": "%",
+  "note": ""
+ },
+ "reading09.eps_2dp": {
+  "value": 4.523669966144881,
+  "string": "4.52",
+  "unit": "%",
+  "note": ""
+ },
+ "reading09.lmtd": {
+  "value": 19.0965735425647,
+  "string": "19.10",
+  "unit": "K",
+  "note": ""
+ },
+ "reading09.U": {
+  "value": 276.57831467691386,
+  "string": "277",
+  "unit": "W/m2K",
+  "note": ""
+ },
+ "reading09.U_1dp": {
+  "value": 276.57831467691386,
+  "string": "276.6",
+  "unit": "W/m2K",
+  "note": ""
+ },
+ "reading09.U_team_area": {
+  "value": 278.31780093274347,
+  "string": "278.3",
+  "unit": "W/m2K",
+  "note": ""
+ },
+ "reading09.Re_tube": {
+  "value": 1318.7521767076996,
+  "string": "1319",
+  "unit": "",
+  "note": "water rows only: a suspension's viscosity was not measured"
+ },
+ "reading09.Re_annulus": {
+  "value": 475.31771532434027,
+  "string": "475",
+  "unit": "",
+  "note": ""
+ },
+ "reading09.team.Qh": {
+  "value": 487.9,
+  "string": "487.9",
+  "unit": "W",
+  "note": ""
+ },
+ "reading09.team.Qc": {
+  "value": 466.2,
+  "string": "466.2",
+  "unit": "W",
+  "note": ""
+ },
+ "reading09.team.eps": {
+  "value": 4.54,
+  "string": "4.54",
+  "unit": "%",
+  "note": ""
+ },
+ "reading09.team.U": {
+  "value": 278.0,
+  "string": "278",
+  "unit": "W/m2K",
+  "note": ""
+ },
+ "reading09.team.lmtd": {
+  "value": 19.1,
+  "string": "19.10",
+  "unit": "K",
+  "note": ""
+ },
+ "reading10.Qh": {
+  "value": 496.9594007570106,
+  "string": "497.0",
+  "unit": "W",
+  "note": ""
+ },
+ "reading10.Qc": {
+  "value": 442.1849839203439,
+  "string": "442.2",
+  "unit": "W",
+  "note": ""
+ },
+ "reading10.eps": {
+  "value": 11.664748835288966,
+  "string": "11.7",
+  "unit": "%",
+  "note": ""
+ },
+ "reading10.eps_2dp": {
+  "value": 11.664748835288966,
+  "string": "11.66",
+  "unit": "%",
+  "note": ""
+ },
+ "reading10.lmtd": {
+  "value": 18.91295879087859,
+  "string": "18.91",
+  "unit": "K",
+  "note": ""
+ },
+ "reading10.U": {
+  "value": 274.4103790581718,
+  "string": "274",
+  "unit": "W/m2K",
+  "note": ""
+ },
+ "reading10.U_1dp": {
+  "value": 274.4103790581718,
+  "string": "274.4",
+  "unit": "W/m2K",
+  "note": ""
+ },
+ "reading10.U_team_area": {
+  "value": 276.13623049878925,
+  "string": "276.1",
+  "unit": "W/m2K",
+  "note": ""
+ },
+ "reading10.Re_tube": {
+  "value": 1325.8398435518134,
+  "string": "1326",
+  "unit": "",
+  "note": "water rows only: a suspension's viscosity was not measured"
+ },
+ "reading10.Re_annulus": {
+  "value": 475.7215876298918,
+  "string": "476",
+  "unit": "",
+  "note": ""
+ },
+ "reading10.team.Qh": {
+  "value": 496.1,
+  "string": "496.1",
+  "unit": "W",
+  "note": ""
+ },
+ "reading10.team.Qc": {
+  "value": 441.4,
+  "string": "441.4",
+  "unit": "W",
+  "note": ""
+ },
+ "reading10.team.eps": {
+  "value": 11.68,
+  "string": "11.68",
+  "unit": "%",
+  "note": ""
+ },
+ "reading10.team.U": {
+  "value": 276.0,
+  "string": "276",
+  "unit": "W/m2K",
+  "note": ""
+ },
+ "reading10.team.lmtd": {
+  "value": 18.91,
+  "string": "18.91",
+  "unit": "K",
+  "note": ""
+ },
+ "reading11.Qh": {
+  "value": 504.12656587094693,
+  "string": "504.1",
+  "unit": "W",
+  "note": ""
+ },
+ "reading11.Qc": {
+  "value": 462.8074354137962,
+  "string": "462.8",
+  "unit": "W",
+  "note": ""
+ },
+ "reading11.eps": {
+  "value": 8.546422072706292,
+  "string": "8.5",
+  "unit": "%",
+  "note": ""
+ },
+ "reading11.eps_2dp": {
+  "value": 8.546422072706292,
+  "string": "8.55",
+  "unit": "%",
+  "note": ""
+ },
+ "reading11.lmtd": {
+  "value": 23.259593363399123,
+  "string": "23.26",
+  "unit": "K",
+  "note": ""
+ },
+ "reading11.U": {
+  "value": 229.73245732974473,
+  "string": "230",
+  "unit": "W/m2K",
+  "note": ""
+ },
+ "reading11.U_1dp": {
+  "value": 229.73245732974473,
+  "string": "229.7",
+  "unit": "W/m2K",
+  "note": ""
+ },
+ "reading11.U_team_area": {
+  "value": 231.1773155519444,
+  "string": "231.2",
+  "unit": "W/m2K",
+  "note": ""
+ },
+ "reading11.Re_tube": {
+  "value": 892.0376164424001,
+  "string": "892",
+  "unit": "",
+  "note": "water rows only: a suspension's viscosity was not measured"
+ },
+ "reading11.Re_annulus": {
+  "value": 525.3431816386511,
+  "string": "525",
+  "unit": "",
+  "note": ""
+ },
+ "reading11.team.Qh": {
+  "value": 503.2,
+  "string": "503.2",
+  "unit": "W",
+  "note": ""
+ },
+ "reading11.team.Qc": {
+  "value": 462.0,
+  "string": "462.0",
+  "unit": "W",
+  "note": ""
+ },
+ "reading11.team.eps": {
+  "value": 8.55,
+  "string": "8.55",
+  "unit": "%",
+  "note": ""
+ },
+ "reading11.team.U": {
+  "value": 231.0,
+  "string": "231",
+  "unit": "W/m2K",
+  "note": ""
+ },
+ "reading11.team.lmtd": {
+  "value": 23.26,
+  "string": "23.26",
+  "unit": "K",
+  "note": ""
+ },
+ "reading12.Qh": {
+  "value": 512.3814610777341,
+  "string": "512.4",
+  "unit": "W",
+  "note": ""
+ },
+ "reading12.Qc": {
+  "value": 466.0520602195053,
+  "string": "466.1",
+  "unit": "W",
+  "note": ""
+ },
+ "reading12.eps": {
+  "value": 9.470117253710562,
+  "string": "9.5",
+  "unit": "%",
+  "note": ""
+ },
+ "reading12.eps_2dp": {
+  "value": 9.470117253710562,
+  "string": "9.47",
+  "unit": "%",
+  "note": ""
+ },
+ "reading12.lmtd": {
+  "value": 23.360628866741408,
+  "string": "23.36",
+  "unit": "K",
+  "note": ""
+ },
+ "reading12.U": {
+  "value": 231.4591944919644,
+  "string": "231",
+  "unit": "W/m2K",
+  "note": ""
+ },
+ "reading12.U_1dp": {
+  "value": 231.4591944919644,
+  "string": "231.5",
+  "unit": "W/m2K",
+  "note": ""
+ },
+ "reading12.U_team_area": {
+  "value": 232.9149126963164,
+  "string": "232.9",
+  "unit": "W/m2K",
+  "note": ""
+ },
+ "reading12.Re_tube": {
+  "value": 891.1011402229865,
+  "string": "891",
+  "unit": "",
+  "note": "water rows only: a suspension's viscosity was not measured"
+ },
+ "reading12.Re_annulus": {
+  "value": 525.759199706824,
+  "string": "526",
+  "unit": "",
+  "note": ""
+ },
+ "reading12.team.Qh": {
+  "value": 511.5,
+  "string": "511.5",
+  "unit": "W",
+  "note": ""
+ },
+ "reading12.team.Qc": {
+  "value": 465.2,
+  "string": "465.2",
+  "unit": "W",
+  "note": ""
+ },
+ "reading12.team.eps": {
+  "value": 9.48,
+  "string": "9.48",
+  "unit": "%",
+  "note": ""
+ },
+ "reading12.team.U": {
+  "value": 233.0,
+  "string": "233",
+  "unit": "W/m2K",
+  "note": ""
+ },
+ "reading12.team.lmtd": {
+  "value": 23.36,
+  "string": "23.36",
+  "unit": "K",
+  "note": ""
+ },
+ "reading13.Qh": {
+  "value": 520.6553057355684,
+  "string": "520.7",
+  "unit": "W",
+  "note": ""
+ },
+ "reading13.Qc": {
+  "value": 466.06847942648125,
+  "string": "466.1",
+  "unit": "W",
+  "note": ""
+ },
+ "reading13.eps": {
+  "value": 11.064256710934023,
+  "string": "11.1",
+  "unit": "%",
+  "note": ""
+ },
+ "reading13.eps_2dp": {
+  "value": 11.064256710934023,
+  "string": "11.06",
+  "unit": "%",
+  "note": ""
+ },
+ "reading13.lmtd": {
+  "value": 23.41697985796317,
+  "string": "23.42",
+  "unit": "K",
+  "note": ""
+ },
+ "reading13.U": {
+  "value": 232.85864103062661,
+  "string": "233",
+  "unit": "W/m2K",
+  "note": ""
+ },
+ "reading13.U_1dp": {
+  "value": 232.85864103062661,
+  "string": "232.9",
+  "unit": "W/m2K",
+  "note": ""
+ },
+ "reading13.U_team_area": {
+  "value": 234.3231607855362,
+  "string": "234.3",
+  "unit": "W/m2K",
+  "note": ""
+ },
+ "reading13.Re_tube": {
+  "value": 889.2293551215,
+  "string": "889",
+  "unit": "",
+  "note": "water rows only: a suspension's viscosity was not measured"
+ },
+ "reading13.Re_annulus": {
+  "value": 525.3431816386511,
+  "string": "525",
+  "unit": "",
+  "note": ""
+ },
+ "reading13.team.Qh": {
+  "value": 519.7,
+  "string": "519.7",
+  "unit": "W",
+  "note": ""
+ },
+ "reading13.team.Qc": {
+  "value": 465.2,
+  "string": "465.2",
+  "unit": "W",
+  "note": ""
+ },
+ "reading13.team.eps": {
+  "value": 11.07,
+  "string": "11.07",
+  "unit": "%",
+  "note": ""
+ },
+ "reading13.team.U": {
+  "value": 234.0,
+  "string": "234",
+  "unit": "W/m2K",
+  "note": ""
+ },
+ "reading13.team.lmtd": {
+  "value": 23.42,
+  "string": "23.42",
+  "unit": "K",
+  "note": ""
+ },
+ "reading14.Qh": {
+  "value": 520.6553057355684,
+  "string": "520.7",
+  "unit": "W",
+  "note": ""
+ },
+ "reading14.Qc": {
+  "value": 472.5250055003317,
+  "string": "472.5",
+  "unit": "W",
+  "note": ""
+ },
+ "reading14.eps": {
+  "value": 9.692157544956565,
+  "string": "9.7",
+  "unit": "%",
+  "note": ""
+ },
+ "reading14.eps_2dp": {
+  "value": 9.692157544956565,
+  "string": "9.69",
+  "unit": "%",
+  "note": ""
+ },
+ "reading14.lmtd": {
+  "value": 23.30417569276945,
+  "string": "23.30",
+  "unit": "K",
+  "note": ""
+ },
+ "reading14.U": {
+  "value": 235.5168584118819,
+  "string": "236",
+  "unit": "W/m2K",
+  "note": ""
+ },
+ "reading14.U_1dp": {
+  "value": 235.5168584118819,
+  "string": "235.5",
+  "unit": "W/m2K",
+  "note": ""
+ },
+ "reading14.U_team_area": {
+  "value": 236.99809651510128,
+  "string": "237.0",
+  "unit": "W/m2K",
+  "note": ""
+ },
+ "reading14.Re_tube": {
+  "value": 891.1011402229865,
+  "string": "891",
+  "unit": "",
+  "note": "water rows only: a suspension's viscosity was not measured"
+ },
+ "reading14.Re_annulus": {
+  "value": 525.3431816386511,
+  "string": "525",
+  "unit": "",
+  "note": ""
+ },
+ "reading14.team.Qh": {
+  "value": 519.7,
+  "string": "519.7",
+  "unit": "W",
+  "note": ""
+ },
+ "reading14.team.Qc": {
+  "value": 471.7,
+  "string": "471.7",
+  "unit": "W",
+  "note": ""
+ },
+ "reading14.team.eps": {
+  "value": 9.7,
+  "string": "9.70",
+  "unit": "%",
+  "note": ""
+ },
+ "reading14.team.U": {
+  "value": 237.0,
+  "string": "237",
+  "unit": "W/m2K",
+  "note": ""
+ },
+ "reading14.team.lmtd": {
+  "value": 23.3,
+  "string": "23.30",
+  "unit": "K",
+  "note": ""
+ },
+ "reading15.Qh": {
+  "value": 504.12656587094693,
+  "string": "504.1",
+  "unit": "W",
+  "note": ""
+ },
+ "reading15.Qc": {
+  "value": 472.5250055003317,
+  "string": "472.5",
+  "unit": "W",
+  "note": ""
+ },
+ "reading15.eps": {
+  "value": 6.471409312585184,
+  "string": "6.5",
+  "unit": "%",
+  "note": ""
+ },
+ "reading15.eps_2dp": {
+  "value": 6.471409312585184,
+  "string": "6.47",
+  "unit": "%",
+  "note": ""
+ },
+ "reading15.lmtd": {
+  "value": 23.292079192768583,
+  "string": "23.29",
+  "unit": "K",
+  "note": ""
+ },
+ "reading15.U": {
+  "value": 231.71760924689602,
+  "string": "232",
+  "unit": "W/m2K",
+  "note": ""
+ },
+ "reading15.U_1dp": {
+  "value": 231.71760924689602,
+  "string": "231.7",
+  "unit": "W/m2K",
+  "note": ""
+ },
+ "reading15.U_team_area": {
+  "value": 233.174952701279,
+  "string": "233.2",
+  "unit": "W/m2K",
+  "note": ""
+ },
+ "reading15.Re_tube": {
+  "value": 891.1011402229865,
+  "string": "891",
+  "unit": "",
+  "note": "water rows only: a suspension's viscosity was not measured"
+ },
+ "reading15.Re_annulus": {
+  "value": 525.3431816386511,
+  "string": "525",
+  "unit": "",
+  "note": ""
+ },
+ "reading15.team.Qh": {
+  "value": 503.2,
+  "string": "503.2",
+  "unit": "W",
+  "note": ""
+ },
+ "reading15.team.Qc": {
+  "value": 471.7,
+  "string": "471.7",
+  "unit": "W",
+  "note": ""
+ },
+ "reading15.team.eps": {
+  "value": 6.48,
+  "string": "6.48",
+  "unit": "%",
+  "note": ""
+ },
+ "reading15.team.U": {
+  "value": 233.0,
+  "string": "233",
+  "unit": "W/m2K",
+  "note": ""
+ },
+ "reading15.team.lmtd": {
+  "value": 23.29,
+  "string": "23.29",
+  "unit": "K",
+  "note": ""
+ },
+ "reading16.Qh": {
+  "value": 668.5536781520028,
+  "string": "668.6",
+  "unit": "W",
+  "note": ""
+ },
+ "reading16.Qc": {
+  "value": 597.0015837609994,
+  "string": "597.0",
+  "unit": "W",
+  "note": ""
+ },
+ "reading16.eps": {
+  "value": 11.307620701263707,
+  "string": "11.3",
+  "unit": "%",
+  "note": ""
+ },
+ "reading16.eps_2dp": {
+  "value": 11.307620701263707,
+  "string": "11.31",
+  "unit": "%",
+  "note": ""
+ },
+ "reading16.lmtd": {
+  "value": 29.563477463551738,
+  "string": "29.56",
+  "unit": "K",
+  "note": ""
+ },
+ "reading16.U": {
+  "value": 236.5664976717128,
+  "string": "237",
+  "unit": "W/m2K",
+  "note": ""
+ },
+ "reading16.U_1dp": {
+  "value": 236.5664976717128,
+  "string": "236.6",
+  "unit": "W/m2K",
+  "note": ""
+ },
+ "reading16.U_team_area": {
+  "value": 238.054337279711,
+  "string": "238.1",
+  "unit": "W/m2K",
+  "note": ""
+ },
+ "reading16.Re_tube": {
+  "value": null,
+  "string": "n/a",
+  "unit": "",
+  "note": "water rows only: a suspension's viscosity was not measured"
+ },
+ "reading16.Re_annulus": {
+  "value": 415.6938064326642,
+  "string": "416",
+  "unit": "",
+  "note": ""
+ },
+ "reading16.team.Qh": {
+  "value": 667.3,
+  "string": "667.3",
+  "unit": "W",
+  "note": ""
+ },
+ "reading16.team.Qc": {
+  "value": 575.3,
+  "string": "575.3",
+  "unit": "W",
+  "note": ""
+ },
+ "reading16.team.eps": {
+  "value": 14.8,
+  "string": "14.80",
+  "unit": "%",
+  "note": ""
+ },
+ "reading16.team.U": {
+  "value": 234.0,
+  "string": "234",
+  "unit": "W/m2K",
+  "note": ""
+ },
+ "reading16.team.lmtd": {
+  "value": 29.56,
+  "string": "29.56",
+  "unit": "K",
+  "note": ""
+ },
+ "reading17.Qh": {
+  "value": 637.6619948458415,
+  "string": "637.7",
+  "unit": "W",
+  "note": ""
+ },
+ "reading17.Qc": {
+  "value": 580.458595103599,
+  "string": "580.5",
+  "unit": "W",
+  "note": ""
+ },
+ "reading17.eps": {
+  "value": 9.39207500705932,
+  "string": "9.4",
+  "unit": "%",
+  "note": ""
+ },
+ "reading17.eps_2dp": {
+  "value": 9.39207500705932,
+  "string": "9.39",
+  "unit": "%",
+  "note": ""
+ },
+ "reading17.lmtd": {
+  "value": 29.51926376479052,
+  "string": "29.52",
+  "unit": "K",
+  "note": ""
+ },
+ "reading17.U": {
+  "value": 228.04072151035817,
+  "string": "228",
+  "unit": "W/m2K",
+  "note": ""
+ },
+ "reading17.U_1dp": {
+  "value": 228.04072151035817,
+  "string": "228.0",
+  "unit": "W/m2K",
+  "note": ""
+ },
+ "reading17.U_team_area": {
+  "value": 229.47493988463714,
+  "string": "229.5",
+  "unit": "W/m2K",
+  "note": ""
+ },
+ "reading17.Re_tube": {
+  "value": null,
+  "string": "n/a",
+  "unit": "",
+  "note": "water rows only: a suspension's viscosity was not measured"
+ },
+ "reading17.Re_annulus": {
+  "value": 414.11188549974776,
+  "string": "414",
+  "unit": "",
+  "note": ""
+ },
+ "reading17.team.Qh": {
+  "value": 636.5,
+  "string": "636.5",
+  "unit": "W",
+  "note": ""
+ },
+ "reading17.team.Qc": {
+  "value": 559.4,
+  "string": "559.4",
+  "unit": "W",
+  "note": ""
+ },
+ "reading17.team.eps": {
+  "value": 12.89,
+  "string": "12.89",
+  "unit": "%",
+  "note": ""
+ },
+ "reading17.team.U": {
+  "value": 226.0,
+  "string": "226",
+  "unit": "W/m2K",
+  "note": ""
+ },
+ "reading17.team.lmtd": {
+  "value": 29.52,
+  "string": "29.52",
+  "unit": "K",
+  "note": ""
+ },
+ "reading18.Qh": {
+  "value": 612.8984222304691,
+  "string": "612.9",
+  "unit": "W",
+  "note": ""
+ },
+ "reading18.Qc": {
+  "value": 555.5721328374366,
+  "string": "555.6",
+  "unit": "W",
+  "note": ""
+ },
+ "reading18.eps": {
+  "value": 9.812192381638752,
+  "string": "9.8",
+  "unit": "%",
+  "note": ""
+ },
+ "reading18.eps_2dp": {
+  "value": 9.812192381638752,
+  "string": "9.81",
+  "unit": "%",
+  "note": ""
+ },
+ "reading18.lmtd": {
+  "value": 29.47105071989248,
+  "string": "29.47",
+  "unit": "K",
+  "note": ""
+ },
+ "reading18.U": {
+  "value": 219.10374304441132,
+  "string": "219",
+  "unit": "W/m2K",
+  "note": ""
+ },
+ "reading18.U_1dp": {
+  "value": 219.10374304441132,
+  "string": "219.1",
+  "unit": "W/m2K",
+  "note": ""
+ },
+ "reading18.U_team_area": {
+  "value": 220.48175400695476,
+  "string": "220.5",
+  "unit": "W/m2K",
+  "note": ""
+ },
+ "reading18.Re_tube": {
+  "value": null,
+  "string": "n/a",
+  "unit": "",
+  "note": "water rows only: a suspension's viscosity was not measured"
+ },
+ "reading18.Re_annulus": {
+  "value": 414.11188549974776,
+  "string": "414",
+  "unit": "",
+  "note": ""
+ },
+ "reading18.team.Qh": {
+  "value": 611.8,
+  "string": "611.8",
+  "unit": "W",
+  "note": ""
+ },
+ "reading18.team.Qc": {
+  "value": 535.4,
+  "string": "535.4",
+  "unit": "W",
+  "note": ""
+ },
+ "reading18.team.eps": {
+  "value": 13.31,
+  "string": "13.31",
+  "unit": "%",
+  "note": ""
+ },
+ "reading18.team.U": {
+  "value": 217.0,
+  "string": "217",
+  "unit": "W/m2K",
+  "note": ""
+ },
+ "reading18.team.lmtd": {
+  "value": 29.47,
+  "string": "29.47",
+  "unit": "K",
+  "note": ""
+ },
+ "reading19.Qh": {
+  "value": 260.37573770826856,
+  "string": "260.4",
+  "unit": "W",
+  "note": ""
+ },
+ "reading19.Qc": {
+  "value": 322.8605539867551,
+  "string": "322.9",
+  "unit": "W",
+  "note": ""
+ },
+ "reading19.eps": {
+  "value": -21.426930103025924,
+  "string": "-21.4",
+  "unit": "%",
+  "note": ""
+ },
+ "reading19.eps_2dp": {
+  "value": -21.426930103025924,
+  "string": "-21.43",
+  "unit": "%",
+  "note": ""
+ },
+ "reading19.lmtd": {
+  "value": 21.595759214396963,
+  "string": "21.60",
+  "unit": "K",
+  "note": ""
+ },
+ "reading19.U": {
+  "value": 149.2463460654799,
+  "string": "149",
+  "unit": "W/m2K",
+  "note": ""
+ },
+ "reading19.U_1dp": {
+  "value": 149.2463460654799,
+  "string": "149.2",
+  "unit": "W/m2K",
+  "note": ""
+ },
+ "reading19.U_team_area": {
+  "value": 150.18500233004266,
+  "string": "150.2",
+  "unit": "W/m2K",
+  "note": ""
+ },
+ "reading19.Re_tube": {
+  "value": null,
+  "string": "n/a",
+  "unit": "",
+  "note": "water rows only: a suspension's viscosity was not measured"
+ },
+ "reading19.Re_annulus": {
+  "value": 608.0527791503015,
+  "string": "608",
+  "unit": "",
+  "note": ""
+ },
+ "reading19.team.Qh": {
+  "value": 259.9,
+  "string": "259.9",
+  "unit": "W",
+  "note": ""
+ },
+ "reading19.team.Qc": {
+  "value": 307.5,
+  "string": "307.5",
+  "unit": "W",
+  "note": ""
+ },
+ "reading19.team.eps": {
+  "value": -16.78,
+  "string": "-16.78",
+  "unit": "%",
+  "note": ""
+ },
+ "reading19.team.U": {
+  "value": 146.0,
+  "string": "146",
+  "unit": "W/m2K",
+  "note": ""
+ },
+ "reading19.team.lmtd": {
+  "value": 21.6,
+  "string": "21.60",
+  "unit": "K",
+  "note": ""
+ },
+ "reading20.Qh": {
+  "value": 260.3661283732365,
+  "string": "260.4",
+  "unit": "W",
+  "note": ""
+ },
+ "reading20.Qc": {
+  "value": 302.4419739438861,
+  "string": "302.4",
+  "unit": "W",
+  "note": ""
+ },
+ "reading20.eps": {
+  "value": -14.952110816251668,
+  "string": "-15.0",
+  "unit": "%",
+  "note": ""
+ },
+ "reading20.eps_2dp": {
+  "value": -14.952110816251668,
+  "string": "-14.95",
+  "unit": "%",
+  "note": ""
+ },
+ "reading20.lmtd": {
+  "value": 21.865877265668093,
+  "string": "21.87",
+  "unit": "K",
+  "note": ""
+ },
+ "reading20.U": {
+  "value": 142.23978226888443,
+  "string": "142",
+  "unit": "W/m2K",
+  "note": ""
+ },
+ "reading20.U_1dp": {
+  "value": 142.23978226888443,
+  "string": "142.2",
+  "unit": "W/m2K",
+  "note": ""
+ },
+ "reading20.U_team_area": {
+  "value": 143.13437209447488,
+  "string": "143.1",
+  "unit": "W/m2K",
+  "note": ""
+ },
+ "reading20.Re_tube": {
+  "value": null,
+  "string": "n/a",
+  "unit": "",
+  "note": "water rows only: a suspension's viscosity was not measured"
+ },
+ "reading20.Re_annulus": {
+  "value": 609.0214310042574,
+  "string": "609",
+  "unit": "",
+  "note": ""
+ },
+ "reading20.team.Qh": {
+  "value": 259.9,
+  "string": "259.9",
+  "unit": "W",
+  "note": ""
+ },
+ "reading20.team.Qc": {
+  "value": 288.1,
+  "string": "288.1",
+  "unit": "W",
+  "note": ""
+ },
+ "reading20.team.eps": {
+  "value": -10.28,
+  "string": "-10.28",
+  "unit": "%",
+  "note": ""
+ },
+ "reading20.team.U": {
+  "value": 140.0,
+  "string": "140",
+  "unit": "W/m2K",
+  "note": ""
+ },
+ "reading20.team.lmtd": {
+  "value": 21.87,
+  "string": "21.87",
+  "unit": "K",
+  "note": ""
+ },
+ "flow1p2.n": {
+  "value": 3.0,
+  "string": "3",
+  "unit": "",
+  "note": ""
+ },
+ "flow1p2.Tin_diff": {
+  "value": 25.333333333333332,
+  "string": "25.3",
+  "unit": "K",
+  "note": ""
+ },
+ "flow1p2.eps_mean": {
+  "value": -1.676839798027317,
+  "string": "-1.7",
+  "unit": "%",
+  "note": ""
+ },
+ "flow1p2.eps_range": {
+  "value": 10.785116770951449,
+  "string": "10.8",
+  "unit": "points",
+  "note": ""
+ },
+ "flow1p2.eps_sd": {
+  "value": 5.4109163515144,
+  "string": "5.4",
+  "unit": "points",
+  "note": ""
+ },
+ "flow1p2.U_mean": {
+  "value": 317.18402360613374,
+  "string": "317",
+  "unit": "W/m2K",
+  "note": ""
+ },
+ "flow1p2.U_range": {
+  "value": 11.669905185019786,
+  "string": "12",
+  "unit": "W/m2K",
+  "note": ""
+ },
+ "flow1p2.U_sd": {
+  "value": 6.69585508147263,
+  "string": "6.7",
+  "unit": "W/m2K",
+  "note": ""
+ },
+ "flow1p2.U_range_pct": {
+  "value": 3.679222254747295,
+  "string": "4",
+  "unit": "%",
+  "note": ""
+ },
+ "flow1.n": {
+  "value": 3.0,
+  "string": "3",
+  "unit": "",
+  "note": ""
+ },
+ "flow1.Tin_diff": {
+  "value": 24.26666666666667,
+  "string": "24.3",
+  "unit": "K",
+  "note": ""
+ },
+ "flow1.eps_mean": {
+  "value": 5.284412541520126,
+  "string": "5.3",
+  "unit": "%",
+  "note": ""
+ },
+ "flow1.eps_range": {
+  "value": 3.4025984214397536,
+  "string": "3.4",
+  "unit": "points",
+  "note": ""
+ },
+ "flow1.eps_sd": {
+  "value": 1.8499549316524484,
+  "string": "1.8",
+  "unit": "points",
+  "note": ""
+ },
+ "flow1.U_mean": {
+  "value": 273.01534674575345,
+  "string": "273",
+  "unit": "W/m2K",
+  "note": ""
+ },
+ "flow1.U_range": {
+  "value": 7.689282918161609,
+  "string": "8",
+  "unit": "W/m2K",
+  "note": ""
+ },
+ "flow1.U_sd": {
+  "value": 4.010145594185682,
+  "string": "4.0",
+  "unit": "W/m2K",
+  "note": ""
+ },
+ "flow1.U_range_pct": {
+  "value": 2.8164288234398347,
+  "string": "3",
+  "unit": "%",
+  "note": ""
+ },
+ "flow0p715.n": {
+  "value": 4.0,
+  "string": "4",
+  "unit": "",
+  "note": ""
+ },
+ "flow0p715.Tin_diff": {
+  "value": 26.95,
+  "string": "26.9",
+  "unit": "K",
+  "note": ""
+ },
+ "flow0p715.eps_mean": {
+  "value": 4.031672179524339,
+  "string": "4.0",
+  "unit": "%",
+  "note": ""
+ },
+ "flow0p715.eps_range": {
+  "value": 17.48124496937463,
+  "string": "17.5",
+  "unit": "points",
+  "note": ""
+ },
+ "flow0p715.eps_sd": {
+  "value": 7.267768861603105,
+  "string": "7.3",
+  "unit": "points",
+  "note": ""
+ },
+ "flow0p715.U_mean": {
+  "value": 282.43124643896607,
+  "string": "282",
+  "unit": "W/m2K",
+  "note": ""
+ },
+ "flow0p715.U_range": {
+  "value": 18.57217008008041,
+  "string": "19",
+  "unit": "W/m2K",
+  "note": ""
+ },
+ "flow0p715.U_sd": {
+  "value": 8.582153867589863,
+  "string": "8.6",
+  "unit": "W/m2K",
+  "note": ""
+ },
+ "flow0p715.U_range_pct": {
+  "value": 6.575819890414955,
+  "string": "7",
+  "unit": "%",
+  "note": ""
+ },
+ "flow0p466.n": {
+  "value": 5.0,
+  "string": "5",
+  "unit": "",
+  "note": ""
+ },
+ "flow0p466.Tin_diff": {
+  "value": 33.9,
+  "string": "33.9",
+  "unit": "K",
+  "note": ""
+ },
+ "flow0p466.eps_mean": {
+  "value": 9.048872578978525,
+  "string": "9.0",
+  "unit": "%",
+  "note": ""
+ },
+ "flow0p466.eps_range": {
+  "value": 4.592847398348839,
+  "string": "4.6",
+  "unit": "points",
+  "note": ""
+ },
+ "flow0p466.eps_sd": {
+  "value": 1.6991769495583544,
+  "string": "1.7",
+  "unit": "points",
+  "note": ""
+ },
+ "flow0p466.U_mean": {
+  "value": 232.25695210222275,
+  "string": "232",
+  "unit": "W/m2K",
+  "note": ""
+ },
+ "flow0p466.U_range": {
+  "value": 5.78440108213718,
+  "string": "6",
+  "unit": "W/m2K",
+  "note": ""
+ },
+ "flow0p466.U_sd": {
+  "value": 2.138305432515742,
+  "string": "2.1",
+  "unit": "W/m2K",
+  "note": ""
+ },
+ "flow0p466.U_range_pct": {
+  "value": 2.4905179499605694,
+  "string": "2",
+  "unit": "%",
+  "note": ""
+ },
+ "water.n": {
+  "value": 15.0,
+  "string": "15",
+  "unit": "",
+  "note": ""
+ },
+ "water.inside10": {
+  "value": 13.0,
+  "string": "13",
+  "unit": "",
+  "note": "readings inside ±10 %"
+ },
+ "water.eps_min": {
+  "value": -6.812279649021789,
+  "string": "-6.8",
+  "unit": "%",
+  "note": ""
+ },
+ "water.eps_max": {
+  "value": 11.664748835288966,
+  "string": "11.7",
+  "unit": "%",
+  "note": ""
+ },
+ "flow1p2.flowerr_tube_pct_main": {
+  "value": 6.000000000000001,
+  "string": "6.0",
+  "unit": "%",
+  "note": ""
+ },
+ "flow1p2.flowerr_tube_pct_team": {
+  "value": 13.333333333333334,
+  "string": "13.3",
+  "unit": "%",
+  "note": ""
+ },
+ "flow1p2.flowerr_hot_pct": {
+  "value": 13.333333333333334,
+  "string": "13.3",
+  "unit": "%",
+  "note": ""
+ },
+ "flow1.flowerr_tube_pct_main": {
+  "value": 7.200000000000001,
+  "string": "7.2",
+  "unit": "%",
+  "note": ""
+ },
+ "flow1.flowerr_tube_pct_team": {
+  "value": 16.0,
+  "string": "16.0",
+  "unit": "%",
+  "note": ""
+ },
+ "flow1.flowerr_hot_pct": {
+  "value": 13.333333333333334,
+  "string": "13.3",
+  "unit": "%",
+  "note": ""
+ },
+ "flow0p715.flowerr_tube_pct_main": {
+  "value": 10.069930069930072,
+  "string": "10.1",
+  "unit": "%",
+  "note": ""
+ },
+ "flow0p715.flowerr_tube_pct_team": {
+  "value": 22.37762237762238,
+  "string": "22.4",
+  "unit": "%",
+  "note": ""
+ },
+ "flow0p715.flowerr_hot_pct": {
+  "value": 13.333333333333334,
+  "string": "13.3",
+  "unit": "%",
+  "note": ""
+ },
+ "flow0p466.flowerr_tube_pct_main": {
+  "value": 15.450643776824036,
+  "string": "15.5",
+  "unit": "%",
+  "note": ""
+ },
+ "flow0p466.flowerr_tube_pct_team": {
+  "value": 34.33476394849785,
+  "string": "34.3",
+  "unit": "%",
+  "note": ""
+ },
+ "flow0p466.flowerr_hot_pct": {
+  "value": 13.333333333333334,
+  "string": "13.3",
+  "unit": "%",
+  "note": ""
+ },
+ "reading01.uA.Qh": {
+  "value": 93.52937817892202,
+  "string": "94",
+  "unit": "W",
+  "note": ""
+ },
+ "reading01.uA.Qc": {
+  "value": 66.88194064712299,
+  "string": "67",
+  "unit": "W",
+  "note": ""
+ },
+ "reading01.uA.Qh_pct": {
+  "value": 17.104448129110917,
+  "string": "17.1",
+  "unit": "%",
+  "note": ""
+ },
+ "reading01.uA.Qc_pct": {
+  "value": 12.726997762593788,
+  "string": "12.7",
+  "unit": "%",
+  "note": ""
+ },
+ "reading01.uA.eps": {
+  "value": 21.311601234159948,
+  "string": "21.3",
+  "unit": "points",
+  "note": ""
+ },
+ "reading01.uA.U": {
+  "value": 34.15148413996615,
+  "string": "34",
+  "unit": "W/m2K",
+  "note": ""
+ },
+ "reading01.uA.U_pct": {
+  "value": 11.036089116228922,
+  "string": "11",
+  "unit": "%",
+  "note": ""
+ },
+ "reading01.uA.U_pct_1dp": {
+  "value": 11.036089116228922,
+  "string": "11.0",
+  "unit": "%",
+  "note": ""
+ },
+ "reading01.uC.Qh": {
+  "value": 76.58182182928964,
+  "string": "77",
+  "unit": "W",
+  "note": ""
+ },
+ "reading01.uC.Qc": {
+  "value": 39.38056037836739,
+  "string": "39",
+  "unit": "W",
+  "note": ""
+ },
+ "reading01.uC.Qh_pct": {
+  "value": 14.005116088830134,
+  "string": "14.0",
+  "unit": "%",
+  "note": ""
+ },
+ "reading01.uC.Qc_pct": {
+  "value": 7.493746428046133,
+  "string": "7.5",
+  "unit": "%",
+  "note": ""
+ },
+ "reading01.uC.eps": {
+  "value": 15.877696141253924,
+  "string": "15.9",
+  "unit": "points",
+  "note": ""
+ },
+ "reading01.uC.U": {
+  "value": 25.060160594682824,
+  "string": "25",
+  "unit": "W/m2K",
+  "note": ""
+ },
+ "reading01.uC.U_pct": {
+  "value": 8.098218058590122,
+  "string": "8",
+  "unit": "%",
+  "note": ""
+ },
+ "reading01.uC.U_pct_1dp": {
+  "value": 8.098218058590122,
+  "string": "8.1",
+  "unit": "%",
+  "note": ""
+ },
+ "reading01.uT.Qh": {
+  "value": 93.52937817892202,
+  "string": "94",
+  "unit": "W",
+  "note": ""
+ },
+ "reading01.uT.Qc": {
+  "value": 91.58916080696828,
+  "string": "92",
+  "unit": "W",
+  "note": ""
+ },
+ "reading01.uT.Qh_pct": {
+  "value": 17.104448129110917,
+  "string": "17.1",
+  "unit": "%",
+  "note": ""
+ },
+ "reading01.uT.Qc_pct": {
+  "value": 17.428546979793268,
+  "string": "17.4",
+  "unit": "%",
+  "note": ""
+ },
+ "reading01.uT.eps": {
+  "value": 24.41004563796324,
+  "string": "24.4",
+  "unit": "points",
+  "note": ""
+ },
+ "reading01.uT.U": {
+  "value": 38.63150046412519,
+  "string": "39",
+  "unit": "W/m2K",
+  "note": ""
+ },
+ "reading01.uT.U_pct": {
+  "value": 12.483811247218817,
+  "string": "12",
+  "unit": "%",
+  "note": ""
+ },
+ "reading01.uT.U_pct_1dp": {
+  "value": 12.483811247218817,
+  "string": "12.5",
+  "unit": "%",
+  "note": ""
+ },
+ "reading01.team.eps_uncert": {
+  "value": 24.4,
+  "string": "24.4",
+  "unit": "points",
+  "note": ""
+ },
+ "reading02.uA.Qh": {
+  "value": 92.67585033966168,
+  "string": "93",
+  "unit": "W",
+  "note": ""
+ },
+ "reading02.uA.Qc": {
+  "value": 67.59679945522363,
+  "string": "68",
+  "unit": "W",
+  "note": ""
+ },
+ "reading02.uA.Qh_pct": {
+  "value": 17.208170594949312,
+  "string": "17.2",
+  "unit": "%",
+  "note": ""
+ },
+ "reading02.uA.Qc_pct": {
+  "value": 12.279428375356558,
+  "string": "12.3",
+  "unit": "%",
+  "note": ""
+ },
+ "reading02.uA.eps": {
+  "value": 21.137702136348626,
+  "string": "21.1",
+  "unit": "points",
+  "note": ""
+ },
+ "reading02.uA.U": {
+  "value": 34.875152368902086,
+  "string": "35",
+  "unit": "W/m2K",
+  "note": ""
+ },
+ "reading02.uA.U_pct": {
+  "value": 10.865325043404493,
+  "string": "11",
+  "unit": "%",
+  "note": ""
+ },
+ "reading02.uA.U_pct_1dp": {
+  "value": 10.865325043404493,
+  "string": "10.9",
+  "unit": "%",
+  "note": ""
+ },
+ "reading02.uC.Qh": {
+  "value": 75.53497554576808,
+  "string": "76",
+  "unit": "W",
+  "note": ""
+ },
+ "reading02.uC.Qc": {
+  "value": 40.58912301478996,
+  "string": "41",
+  "unit": "W",
+  "note": ""
+ },
+ "reading02.uC.Qh_pct": {
+  "value": 14.025431008326333,
+  "string": "14.0",
+  "unit": "%",
+  "note": ""
+ },
+ "reading02.uC.Qc_pct": {
+  "value": 7.3732962639569815,
+  "string": "7.4",
+  "unit": "%",
+  "note": ""
+ },
+ "reading02.uC.eps": {
+  "value": 15.843570042932667,
+  "string": "15.8",
+  "unit": "points",
+  "note": ""
+ },
+ "reading02.uC.U": {
+  "value": 25.504053376171893,
+  "string": "26",
+  "unit": "W/m2K",
+  "note": ""
+ },
+ "reading02.uC.U_pct": {
+  "value": 7.945766857883096,
+  "string": "8",
+  "unit": "%",
+  "note": ""
+ },
+ "reading02.uC.U_pct_1dp": {
+  "value": 7.945766857883096,
+  "string": "7.9",
+  "unit": "%",
+  "note": ""
+ },
+ "reading02.uT.Qh": {
+  "value": 92.67585033966168,
+  "string": "93",
+  "unit": "W",
+  "note": ""
+ },
+ "reading02.uT.Qc": {
+  "value": 94.15796087568714,
+  "string": "94",
+  "unit": "W",
+  "note": ""
+ },
+ "reading02.uT.Qh_pct": {
+  "value": 17.208170594949312,
+  "string": "17.2",
+  "unit": "%",
+  "note": ""
+ },
+ "reading02.uT.Qc_pct": {
+  "value": 17.104447930386115,
+  "string": "17.1",
+  "unit": "%",
+  "note": ""
+ },
+ "reading02.uT.eps": {
+  "value": 24.259972617340544,
+  "string": "24.3",
+  "unit": "points",
+  "note": ""
+ },
+ "reading02.uT.U": {
+  "value": 39.86842257525293,
+  "string": "40",
+  "unit": "W/m2K",
+  "note": ""
+ },
+ "reading02.uT.U_pct": {
+  "value": 12.420974270328783,
+  "string": "12",
+  "unit": "%",
+  "note": ""
+ },
+ "reading02.uT.U_pct_1dp": {
+  "value": 12.420974270328783,
+  "string": "12.4",
+  "unit": "%",
+  "note": ""
+ },
+ "reading02.team.eps_uncert": {
+  "value": 24.3,
+  "string": "24.3",
+  "unit": "points",
+  "note": ""
+ },
+ "reading03.uA.Qh": {
+  "value": 90.97462114339925,
+  "string": "91",
+  "unit": "W",
+  "note": ""
+ },
+ "reading03.uA.Qc": {
+  "value": 67.83914427533159,
+  "string": "68",
+  "unit": "W",
+  "note": ""
+ },
+ "reading03.uA.Qh_pct": {
+  "value": 17.42854716856969,
+  "string": "17.4",
+  "unit": "%",
+  "note": ""
+ },
+ "reading03.uA.Qc_pct": {
+  "value": 12.14016215275734,
+  "string": "12.1",
+  "unit": "%",
+  "note": ""
+ },
+ "reading03.uA.eps": {
+  "value": 21.21546726890106,
+  "string": "21.2",
+  "unit": "points",
+  "note": ""
+ },
+ "reading03.uA.U": {
+  "value": 34.80590699118271,
+  "string": "35",
+  "unit": "W/m2K",
+  "note": ""
+ },
+ "reading03.uA.U_pct": {
+  "value": 10.838819249677721,
+  "string": "11",
+  "unit": "%",
+  "note": ""
+ },
+ "reading03.uA.U_pct_1dp": {
+  "value": 10.838819249677721,
+  "string": "10.8",
+  "unit": "%",
+  "note": ""
+ },
+ "reading03.uC.Qh": {
+  "value": 73.43773707172572,
+  "string": "73",
+  "unit": "W",
+  "note": ""
+ },
+ "reading03.uC.Qc": {
+  "value": 40.995220938429625,
+  "string": "41",
+  "unit": "W",
+  "note": ""
+ },
+ "reading03.uC.Qh_pct": {
+  "value": 14.068902386415223,
+  "string": "14.1",
+  "unit": "%",
+  "note": ""
+ },
+ "reading03.uC.Qc_pct": {
+  "value": 7.336304651201557,
+  "string": "7.3",
+  "unit": "%",
+  "note": ""
+ },
+ "reading03.uC.eps": {
+  "value": 15.848418045352776,
+  "string": "15.8",
+  "unit": "points",
+  "note": ""
+ },
+ "reading03.uC.U": {
+  "value": 25.226833607712184,
+  "string": "25",
+  "unit": "W/m2K",
+  "note": ""
+ },
+ "reading03.uC.U_pct": {
+  "value": 7.855824293989947,
+  "string": "8",
+  "unit": "%",
+  "note": ""
+ },
+ "reading03.uC.U_pct_1dp": {
+  "value": 7.855824293989947,
+  "string": "7.9",
+  "unit": "%",
+  "note": ""
+ },
+ "reading03.uT.Qh": {
+  "value": 90.97462114339925,
+  "string": "91",
+  "unit": "W",
+  "note": ""
+ },
+ "reading03.uT.Qc": {
+  "value": 95.02239424975653,
+  "string": "95",
+  "unit": "W",
+  "note": ""
+ },
+ "reading03.uT.Qh_pct": {
+  "value": 17.42854716856969,
+  "string": "17.4",
+  "unit": "%",
+  "note": ""
+ },
+ "reading03.uT.Qc_pct": {
+  "value": 17.00474389319148,
+  "string": "17.0",
+  "unit": "%",
+  "note": ""
+ },
+ "reading03.uT.eps": {
+  "value": 24.321700609058375,
+  "string": "24.3",
+  "unit": "points",
+  "note": ""
+ },
+ "reading03.uT.U": {
+  "value": 40.02844698766513,
+  "string": "40",
+  "unit": "W/m2K",
+  "note": ""
+ },
+ "reading03.uT.U_pct": {
+  "value": 12.46515718882194,
+  "string": "12",
+  "unit": "%",
+  "note": ""
+ },
+ "reading03.uT.U_pct_1dp": {
+  "value": 12.46515718882194,
+  "string": "12.5",
+  "unit": "%",
+  "note": ""
+ },
+ "reading03.team.eps_uncert": {
+  "value": 24.3,
+  "string": "24.3",
+  "unit": "points",
+  "note": ""
+ },
+ "reading04.uA.Qh": {
+  "value": 85.99729557447867,
+  "string": "86",
+  "unit": "W",
+  "note": ""
+ },
+ "reading04.uA.Qc": {
+  "value": 58.922319345461965,
+  "string": "59",
+  "unit": "W",
+  "note": ""
+ },
+ "reading04.uA.Qh_pct": {
+  "value": 18.211849055761842,
+  "string": "18.2",
+  "unit": "%",
+  "note": ""
+ },
+ "reading04.uA.Qc_pct": {
+  "value": 13.045434091357272,
+  "string": "13.0",
+  "unit": "%",
+  "note": ""
+ },
+ "reading04.uA.eps": {
+  "value": 22.39120040277689,
+  "string": "22.4",
+  "unit": "points",
+  "note": ""
+ },
+ "reading04.uA.U": {
+  "value": 32.20357053500815,
+  "string": "32",
+  "unit": "W/m2K",
+  "note": ""
+ },
+ "reading04.uA.U_pct": {
+  "value": 11.604126345528844,
+  "string": "12",
+  "unit": "%",
+  "note": ""
+ },
+ "reading04.uA.U_pct_1dp": {
+  "value": 11.604126345528844,
+  "string": "11.6",
+  "unit": "%",
+  "note": ""
+ },
+ "reading04.uC.Qh": {
+  "value": 67.17950913651083,
+  "string": "67",
+  "unit": "W",
+  "note": ""
+ },
+ "reading04.uC.Qc": {
+  "value": 37.99802652103575,
+  "string": "38",
+  "unit": "W",
+  "note": ""
+ },
+ "reading04.uC.Qh_pct": {
+  "value": 14.226762270386963,
+  "string": "14.2",
+  "unit": "%",
+  "note": ""
+ },
+ "reading04.uC.Qc_pct": {
+  "value": 8.412784087393447,
+  "string": "8.4",
+  "unit": "%",
+  "note": ""
+ },
+ "reading04.uC.eps": {
+  "value": 16.519898108431946,
+  "string": "16.5",
+  "unit": "points",
+  "note": ""
+ },
+ "reading04.uC.U": {
+  "value": 23.378201670547515,
+  "string": "23",
+  "unit": "W/m2K",
+  "note": ""
+ },
+ "reading04.uC.U_pct": {
+  "value": 8.424022597785466,
+  "string": "8",
+  "unit": "%",
+  "note": ""
+ },
+ "reading04.uC.U_pct_1dp": {
+  "value": 8.424022597785466,
+  "string": "8.4",
+  "unit": "%",
+  "note": ""
+ },
+ "reading04.uT.Qh": {
+  "value": 85.99729557447867,
+  "string": "86",
+  "unit": "W",
+  "note": ""
+ },
+ "reading04.uT.Qc": {
+  "value": 87.3889175982388,
+  "string": "87",
+  "unit": "W",
+  "note": ""
+ },
+ "reading04.uT.Qh_pct": {
+  "value": 18.211849055761842,
+  "string": "18.2",
+  "unit": "%",
+  "note": ""
+ },
+ "reading04.uT.Qc_pct": {
+  "value": 19.347954688594207,
+  "string": "19.3",
+  "unit": "%",
+  "note": ""
+ },
+ "reading04.uT.eps": {
+  "value": 26.55794181662247,
+  "string": "26.6",
+  "unit": "points",
+  "note": ""
+ },
+ "reading04.uT.U": {
+  "value": 37.588311806499384,
+  "string": "38",
+  "unit": "W/m2K",
+  "note": ""
+ },
+ "reading04.uT.U_pct": {
+  "value": 13.54444591302652,
+  "string": "14",
+  "unit": "%",
+  "note": ""
+ },
+ "reading04.uT.U_pct_1dp": {
+  "value": 13.54444591302652,
+  "string": "13.5",
+  "unit": "%",
+  "note": ""
+ },
+ "reading04.team.eps_uncert": {
+  "value": 26.6,
+  "string": "26.6",
+  "unit": "points",
+  "note": ""
+ },
+ "reading05.uA.Qh": {
+  "value": 84.39334140605605,
+  "string": "84",
+  "unit": "W",
+  "note": ""
+ },
+ "reading05.uA.Qc": {
+  "value": 58.37396260361631,
+  "string": "58",
+  "unit": "W",
+  "note": ""
+ },
+ "reading05.uA.Qh_pct": {
+  "value": 18.5220732243398,
+  "string": "18.5",
+  "unit": "%",
+  "note": ""
+ },
+ "reading05.uA.Qc_pct": {
+  "value": 13.33478428018827,
+  "string": "13.3",
+  "unit": "%",
+  "note": ""
+ },
+ "reading05.uA.eps": {
+  "value": 22.813906057581054,
+  "string": "22.8",
+  "unit": "points",
+  "note": ""
+ },
+ "reading05.uA.U": {
+  "value": 31.85129621258912,
+  "string": "32",
+  "unit": "W/m2K",
+  "note": ""
+ },
+ "reading05.uA.U_pct": {
+  "value": 11.804253022375981,
+  "string": "12",
+  "unit": "%",
+  "note": ""
+ },
+ "reading05.uA.U_pct_1dp": {
+  "value": 11.804253022375981,
+  "string": "11.8",
+  "unit": "%",
+  "note": ""
+ },
+ "reading05.uC.Qh": {
+  "value": 65.11365360202674,
+  "string": "65",
+  "unit": "W",
+  "note": ""
+ },
+ "reading05.uC.Qc": {
+  "value": 37.14394910194786,
+  "string": "37",
+  "unit": "W",
+  "note": ""
+ },
+ "reading05.uC.Qh_pct": {
+  "value": 14.290699240337116,
+  "string": "14.3",
+  "unit": "%",
+  "note": ""
+ },
+ "reading05.uC.Qc_pct": {
+  "value": 8.485059545333709,
+  "string": "8.5",
+  "unit": "%",
+  "note": ""
+ },
+ "reading05.uC.eps": {
+  "value": 16.613261218231038,
+  "string": "16.6",
+  "unit": "points",
+  "note": ""
+ },
+ "reading05.uC.U": {
+  "value": 22.830797077979252,
+  "string": "23",
+  "unit": "W/m2K",
+  "note": ""
+ },
+ "reading05.uC.U_pct": {
+  "value": 8.461209980662266,
+  "string": "8",
+  "unit": "%",
+  "note": ""
+ },
+ "reading05.uC.U_pct_1dp": {
+  "value": 8.461209980662266,
+  "string": "8.5",
+  "unit": "%",
+  "note": ""
+ },
+ "reading05.uT.Qh": {
+  "value": 84.39334140605605,
+  "string": "84",
+  "unit": "W",
+  "note": ""
+ },
+ "reading05.uT.Qc": {
+  "value": 85.55620011783279,
+  "string": "86",
+  "unit": "W",
+  "note": ""
+ },
+ "reading05.uT.Qh_pct": {
+  "value": 18.5220732243398,
+  "string": "18.5",
+  "unit": "%",
+  "note": ""
+ },
+ "reading05.uT.Qc_pct": {
+  "value": 19.544218372683176,
+  "string": "19.5",
+  "unit": "%",
+  "note": ""
+ },
+ "reading05.uT.eps": {
+  "value": 26.915997096283263,
+  "string": "26.9",
+  "unit": "points",
+  "note": ""
+ },
+ "reading05.uT.U": {
+  "value": 37.03228626945206,
+  "string": "37",
+  "unit": "W/m2K",
+  "note": ""
+ },
+ "reading05.uT.U_pct": {
+  "value": 13.724354393743463,
+  "string": "14",
+  "unit": "%",
+  "note": ""
+ },
+ "reading05.uT.U_pct_1dp": {
+  "value": 13.724354393743463,
+  "string": "13.7",
+  "unit": "%",
+  "note": ""
+ },
+ "reading05.team.eps_uncert": {
+  "value": 26.9,
+  "string": "26.9",
+  "unit": "points",
+  "note": ""
+ },
+ "reading06.uA.Qh": {
+  "value": 85.19346896806746,
+  "string": "85",
+  "unit": "W",
+  "note": ""
+ },
+ "reading06.uA.Qc": {
+  "value": 58.10433429841442,
+  "string": "58",
+  "unit": "W",
+  "note": ""
+ },
+ "reading06.uA.Qh_pct": {
+  "value": 18.363461432770134,
+  "string": "18.4",
+  "unit": "%",
+  "note": ""
+ },
+ "reading06.uA.Qc_pct": {
+  "value": 13.487512599743196,
+  "string": "13.5",
+  "unit": "%",
+  "note": ""
+ },
+ "reading06.uA.eps": {
+  "value": 22.753349029641218,
+  "string": "22.8",
+  "unit": "points",
+  "note": ""
+ },
+ "reading06.uA.U": {
+  "value": 32.187315590979246,
+  "string": "32",
+  "unit": "W/m2K",
+  "note": ""
+ },
+ "reading06.uA.U_pct": {
+  "value": 11.846690999332102,
+  "string": "12",
+  "unit": "%",
+  "note": ""
+ },
+ "reading06.uA.U_pct_1dp": {
+  "value": 11.846690999332102,
+  "string": "11.8",
+  "unit": "%",
+  "note": ""
+ },
+ "reading06.uC.Qh": {
+  "value": 66.1466166566736,
+  "string": "66",
+  "unit": "W",
+  "note": ""
+ },
+ "reading06.uC.Qc": {
+  "value": 36.71973136176423,
+  "string": "37",
+  "unit": "W",
+  "note": ""
+ },
+ "reading06.uC.Qh_pct": {
+  "value": 14.257910360926228,
+  "string": "14.3",
+  "unit": "%",
+  "note": ""
+ },
+ "reading06.uC.Qc_pct": {
+  "value": 8.523595449134941,
+  "string": "8.5",
+  "unit": "%",
+  "note": ""
+ },
+ "reading06.uC.eps": {
+  "value": 16.588698973327382,
+  "string": "16.6",
+  "unit": "points",
+  "note": ""
+ },
+ "reading06.uC.U": {
+  "value": 23.16610051547461,
+  "string": "23",
+  "unit": "W/m2K",
+  "note": ""
+ },
+ "reading06.uC.U_pct": {
+  "value": 8.526390891174854,
+  "string": "9",
+  "unit": "%",
+  "note": ""
+ },
+ "reading06.uC.U_pct_1dp": {
+  "value": 8.526390891174854,
+  "string": "8.5",
+  "unit": "%",
+  "note": ""
+ },
+ "reading06.uT.Qh": {
+  "value": 85.19346896806746,
+  "string": "85",
+  "unit": "W",
+  "note": ""
+ },
+ "reading06.uT.Qc": {
+  "value": 84.64696270731397,
+  "string": "85",
+  "unit": "W",
+  "note": ""
+ },
+ "reading06.uT.Qh_pct": {
+  "value": 18.363461432770134,
+  "string": "18.4",
+  "unit": "%",
+  "note": ""
+ },
+ "reading06.uT.Qc_pct": {
+  "value": 19.648740319120122,
+  "string": "19.6",
+  "unit": "%",
+  "note": ""
+ },
+ "reading06.uT.eps": {
+  "value": 26.857319189063503,
+  "string": "26.9",
+  "unit": "points",
+  "note": ""
+ },
+ "reading06.uT.U": {
+  "value": 37.22119116805109,
+  "string": "37",
+  "unit": "W/m2K",
+  "note": ""
+ },
+ "reading06.uT.U_pct": {
+  "value": 13.699432285634579,
+  "string": "14",
+  "unit": "%",
+  "note": ""
+ },
+ "reading06.uT.U_pct_1dp": {
+  "value": 13.699432285634579,
+  "string": "13.7",
+  "unit": "%",
+  "note": ""
+ },
+ "reading06.team.eps_uncert": {
+  "value": 26.9,
+  "string": "26.9",
+  "unit": "points",
+  "note": ""
+ },
+ "reading07.uA.Qh": {
+  "value": 88.43459627784156,
+  "string": "88",
+  "unit": "W",
+  "note": ""
+ },
+ "reading07.uA.Qc": {
+  "value": 63.62408746840978,
+  "string": "64",
+  "unit": "W",
+  "note": ""
+ },
+ "reading07.uA.Qh_pct": {
+  "value": 17.795135003610053,
+  "string": "17.8",
+  "unit": "%",
+  "note": ""
+ },
+ "reading07.uA.Qc_pct": {
+  "value": 12.079050834805718,
+  "string": "12.1",
+  "unit": "%",
+  "note": ""
+ },
+ "reading07.uA.eps": {
+  "value": 21.489361307668197,
+  "string": "21.5",
+  "unit": "points",
+  "note": ""
+ },
+ "reading07.uA.U": {
+  "value": 32.01441129301281,
+  "string": "32",
+  "unit": "W/m2K",
+  "note": ""
+ },
+ "reading07.uA.U_pct": {
+  "value": 10.927071044735122,
+  "string": "11",
+  "unit": "%",
+  "note": ""
+ },
+ "reading07.uA.U_pct_1dp": {
+  "value": 10.927071044735122,
+  "string": "10.9",
+  "unit": "%",
+  "note": ""
+ },
+ "reading07.uC.Qh": {
+  "value": 70.2806770358996,
+  "string": "70",
+  "unit": "W",
+  "note": ""
+ },
+ "reading07.uC.Qc": {
+  "value": 54.87197972601719,
+  "string": "55",
+  "unit": "W",
+  "note": ""
+ },
+ "reading07.uC.Qh_pct": {
+  "value": 14.142136546535214,
+  "string": "14.1",
+  "unit": "%",
+  "note": ""
+ },
+ "reading07.uC.Qc_pct": {
+  "value": 10.417460727371221,
+  "string": "10.4",
+  "unit": "%",
+  "note": ""
+ },
+ "reading07.uC.eps": {
+  "value": 17.550005033348214,
+  "string": "17.6",
+  "unit": "points",
+  "note": ""
+ },
+ "reading07.uC.U": {
+  "value": 25.68387867525846,
+  "string": "26",
+  "unit": "W/m2K",
+  "note": ""
+ },
+ "reading07.uC.U_pct": {
+  "value": 8.766351016742224,
+  "string": "9",
+  "unit": "%",
+  "note": ""
+ },
+ "reading07.uC.U_pct_1dp": {
+  "value": 8.766351016742224,
+  "string": "8.8",
+  "unit": "%",
+  "note": ""
+ },
+ "reading07.uT.Qh": {
+  "value": 88.43459627784156,
+  "string": "88",
+  "unit": "W",
+  "note": ""
+ },
+ "reading07.uT.Qc": {
+  "value": 122.9956536839649,
+  "string": "123",
+  "unit": "W",
+  "note": ""
+ },
+ "reading07.uT.Qh_pct": {
+  "value": 17.795135003610053,
+  "string": "17.8",
+  "unit": "%",
+  "note": ""
+ },
+ "reading07.uT.Qc_pct": {
+  "value": 23.35075931810302,
+  "string": "23.4",
+  "unit": "%",
+  "note": ""
+ },
+ "reading07.uT.eps": {
+  "value": 29.33380468408156,
+  "string": "29.3",
+  "unit": "points",
+  "note": ""
+ },
+ "reading07.uT.U": {
+  "value": 43.96017962118751,
+  "string": "44",
+  "unit": "W/m2K",
+  "note": ""
+ },
+ "reading07.uT.U_pct": {
+  "value": 15.004367922419718,
+  "string": "15",
+  "unit": "%",
+  "note": ""
+ },
+ "reading07.uT.U_pct_1dp": {
+  "value": 15.004367922419718,
+  "string": "15.0",
+  "unit": "%",
+  "note": ""
+ },
+ "reading07.team.eps_uncert": {
+  "value": 29.3,
+  "string": "29.3",
+  "unit": "points",
+  "note": ""
+ },
+ "reading08.uA.Qh": {
+  "value": 89.26988834652091,
+  "string": "89",
+  "unit": "W",
+  "note": ""
+ },
+ "reading08.uA.Qc": {
+  "value": 59.512472115124936,
+  "string": "60",
+  "unit": "W",
+  "note": ""
+ },
+ "reading08.uA.Qh_pct": {
+  "value": 17.667779183322665,
+  "string": "17.7",
+  "unit": "%",
+  "note": ""
+ },
+ "reading08.uA.Qc_pct": {
+  "value": 12.476262230653289,
+  "string": "12.5",
+  "unit": "%",
+  "note": ""
+ },
+ "reading08.uA.eps": {
+  "value": 21.61106148546085,
+  "string": "21.6",
+  "unit": "points",
+  "note": ""
+ },
+ "reading08.uA.U": {
+  "value": 32.043857924074224,
+  "string": "32",
+  "unit": "W/m2K",
+  "note": ""
+ },
+ "reading08.uA.U_pct": {
+  "value": 11.213801646422349,
+  "string": "11",
+  "unit": "%",
+  "note": ""
+ },
+ "reading08.uA.U_pct_1dp": {
+  "value": 11.213801646422349,
+  "string": "11.2",
+  "unit": "%",
+  "note": ""
+ },
+ "reading08.uC.Qh": {
+  "value": 71.32668725618852,
+  "string": "71",
+  "unit": "W",
+  "note": ""
+ },
+ "reading08.uC.Qc": {
+  "value": 50.04788620388391,
+  "string": "50",
+  "unit": "W",
+  "note": ""
+ },
+ "reading08.uC.Qh_pct": {
+  "value": 14.116564764017276,
+  "string": "14.1",
+  "unit": "%",
+  "note": ""
+ },
+ "reading08.uC.Qc_pct": {
+  "value": 10.492095693179216,
+  "string": "10.5",
+  "unit": "%",
+  "note": ""
+ },
+ "reading08.uC.eps": {
+  "value": 17.574137292465384,
+  "string": "17.6",
+  "unit": "points",
+  "note": ""
+ },
+ "reading08.uC.U": {
+  "value": 25.51374279530008,
+  "string": "26",
+  "unit": "W/m2K",
+  "note": ""
+ },
+ "reading08.uC.U_pct": {
+  "value": 8.928576941086229,
+  "string": "9",
+  "unit": "%",
+  "note": ""
+ },
+ "reading08.uC.U_pct_1dp": {
+  "value": 8.928576941086229,
+  "string": "8.9",
+  "unit": "%",
+  "note": ""
+ },
+ "reading08.uT.Qh": {
+  "value": 89.26988834652091,
+  "string": "89",
+  "unit": "W",
+  "note": ""
+ },
+ "reading08.uT.Qc": {
+  "value": 112.37624881727845,
+  "string": "112",
+  "unit": "W",
+  "note": ""
+ },
+ "reading08.uT.Qh_pct": {
+  "value": 17.667779183322665,
+  "string": "17.7",
+  "unit": "%",
+  "note": ""
+ },
+ "reading08.uT.Qc_pct": {
+  "value": 23.558684405334652,
+  "string": "23.6",
+  "unit": "%",
+  "note": ""
+ },
+ "reading08.uT.eps": {
+  "value": 29.423318205244826,
+  "string": "29.4",
+  "unit": "points",
+  "note": ""
+ },
+ "reading08.uT.U": {
+  "value": 42.37691886066305,
+  "string": "42",
+  "unit": "W/m2K",
+  "note": ""
+ },
+ "reading08.uT.U_pct": {
+  "value": 14.829873594371165,
+  "string": "15",
+  "unit": "%",
+  "note": ""
+ },
+ "reading08.uT.U_pct_1dp": {
+  "value": 14.829873594371165,
+  "string": "14.8",
+  "unit": "%",
+  "note": ""
+ },
+ "reading08.team.eps_uncert": {
+  "value": 29.4,
+  "string": "29.4",
+  "unit": "points",
+  "note": ""
+ },
+ "reading09.uA.Qh": {
+  "value": 87.61177333953144,
+  "string": "88",
+  "unit": "W",
+  "note": ""
+ },
+ "reading09.uA.Qc": {
+  "value": 58.70774255406265,
+  "string": "59",
+  "unit": "W",
+  "note": ""
+ },
+ "reading09.uA.Qh_pct": {
+  "value": 17.9280458166858,
+  "string": "17.9",
+  "unit": "%",
+  "note": ""
+ },
+ "reading09.uA.Qc_pct": {
+  "value": 12.569420743865281,
+  "string": "12.6",
+  "unit": "%",
+  "note": ""
+ },
+ "reading09.uA.eps": {
+  "value": 21.88424378599381,
+  "string": "21.9",
+  "unit": "points",
+  "note": ""
+ },
+ "reading09.uA.U": {
+  "value": 31.30672773044688,
+  "string": "31",
+  "unit": "W/m2K",
+  "note": ""
+ },
+ "reading09.uA.U_pct": {
+  "value": 11.319299478347741,
+  "string": "11",
+  "unit": "%",
+  "note": ""
+ },
+ "reading09.uA.U_pct_1dp": {
+  "value": 11.319299478347741,
+  "string": "11.3",
+  "unit": "%",
+  "note": ""
+ },
+ "reading09.uC.Qh": {
+  "value": 69.24171126017652,
+  "string": "69",
+  "unit": "W",
+  "note": ""
+ },
+ "reading09.uC.Qc": {
+  "value": 49.08824436146501,
+  "string": "49",
+  "unit": "W",
+  "note": ""
+ },
+ "reading09.uC.Qh_pct": {
+  "value": 14.168969815133895,
+  "string": "14.2",
+  "unit": "%",
+  "note": ""
+ },
+ "reading09.uC.Qc_pct": {
+  "value": 10.5098709320791,
+  "string": "10.5",
+  "unit": "%",
+  "note": ""
+ },
+ "reading09.uC.eps": {
+  "value": 17.632348633757996,
+  "string": "17.6",
+  "unit": "points",
+  "note": ""
+ },
+ "reading09.uC.U": {
+  "value": 24.719950247132868,
+  "string": "25",
+  "unit": "W/m2K",
+  "note": ""
+ },
+ "reading09.uC.U_pct": {
+  "value": 8.937776006050795,
+  "string": "9",
+  "unit": "%",
+  "note": ""
+ },
+ "reading09.uC.U_pct_1dp": {
+  "value": 8.937776006050795,
+  "string": "8.9",
+  "unit": "%",
+  "note": ""
+ },
+ "reading09.uT.Qh": {
+  "value": 87.61177333953144,
+  "string": "88",
+  "unit": "W",
+  "note": ""
+ },
+ "reading09.uT.Qc": {
+  "value": 110.26612315042719,
+  "string": "110",
+  "unit": "W",
+  "note": ""
+ },
+ "reading09.uT.Qh_pct": {
+  "value": 17.9280458166858,
+  "string": "17.9",
+  "unit": "%",
+  "note": ""
+ },
+ "reading09.uT.Qc_pct": {
+  "value": 23.608151759476428,
+  "string": "23.6",
+  "unit": "%",
+  "note": ""
+ },
+ "reading09.uT.eps": {
+  "value": 29.628808641099695,
+  "string": "29.6",
+  "unit": "points",
+  "note": ""
+ },
+ "reading09.uT.U": {
+  "value": 41.34821478523575,
+  "string": "41",
+  "unit": "W/m2K",
+  "note": ""
+ },
+ "reading09.uT.U_pct": {
+  "value": 14.949912046986347,
+  "string": "15",
+  "unit": "%",
+  "note": ""
+ },
+ "reading09.uT.U_pct_1dp": {
+  "value": 14.949912046986347,
+  "string": "14.9",
+  "unit": "%",
+  "note": ""
+ },
+ "reading09.team.eps_uncert": {
+  "value": 29.6,
+  "string": "29.6",
+  "unit": "points",
+  "note": ""
+ },
+ "reading10.uA.Qh": {
+  "value": 88.43459627784156,
+  "string": "88",
+  "unit": "W",
+  "note": ""
+ },
+ "reading10.uA.Qc": {
+  "value": 56.718216568485865,
+  "string": "57",
+  "unit": "W",
+  "note": ""
+ },
+ "reading10.uA.Qh_pct": {
+  "value": 17.795135003610053,
+  "string": "17.8",
+  "unit": "%",
+  "note": ""
+ },
+ "reading10.uA.Qc_pct": {
+  "value": 12.826807474471636,
+  "string": "12.8",
+  "unit": "%",
+  "note": ""
+ },
+ "reading10.uA.eps": {
+  "value": 21.86163444783878,
+  "string": "21.9",
+  "unit": "points",
+  "note": ""
+ },
+ "reading10.uA.U": {
+  "value": 31.492140647028446,
+  "string": "31",
+  "unit": "W/m2K",
+  "note": ""
+ },
+ "reading10.uA.U_pct": {
+  "value": 11.476293555336868,
+  "string": "11",
+  "unit": "%",
+  "note": ""
+ },
+ "reading10.uA.U_pct_1dp": {
+  "value": 11.476293555336868,
+  "string": "11.5",
+  "unit": "%",
+  "note": ""
+ },
+ "reading10.uC.Qh": {
+  "value": 70.2806770358996,
+  "string": "70",
+  "unit": "W",
+  "note": ""
+ },
+ "reading10.uC.Qc": {
+  "value": 46.692567577350474,
+  "string": "47",
+  "unit": "W",
+  "note": ""
+ },
+ "reading10.uC.Qh_pct": {
+  "value": 14.142136546535214,
+  "string": "14.1",
+  "unit": "%",
+  "note": ""
+ },
+ "reading10.uC.Qc_pct": {
+  "value": 10.559509995880315,
+  "string": "10.6",
+  "unit": "%",
+  "note": ""
+ },
+ "reading10.uC.eps": {
+  "value": 17.589445943528705,
+  "string": "17.6",
+  "unit": "points",
+  "note": ""
+ },
+ "reading10.uC.U": {
+  "value": 24.814227001497304,
+  "string": "25",
+  "unit": "W/m2K",
+  "note": ""
+ },
+ "reading10.uC.U_pct": {
+  "value": 9.042743604183054,
+  "string": "9",
+  "unit": "%",
+  "note": ""
+ },
+ "reading10.uC.U_pct_1dp": {
+  "value": 9.042743604183054,
+  "string": "9.0",
+  "unit": "%",
+  "note": ""
+ },
+ "reading10.uT.Qh": {
+  "value": 88.43459627784156,
+  "string": "88",
+  "unit": "W",
+  "note": ""
+ },
+ "reading10.uT.Qc": {
+  "value": 105.00208104541974,
+  "string": "105",
+  "unit": "W",
+  "note": ""
+ },
+ "reading10.uT.Qh_pct": {
+  "value": 17.795135003610053,
+  "string": "17.8",
+  "unit": "%",
+  "note": ""
+ },
+ "reading10.uT.Qc_pct": {
+  "value": 23.746188781556416,
+  "string": "23.7",
+  "unit": "%",
+  "note": ""
+ },
+ "reading10.uT.eps": {
+  "value": 29.573187410061777,
+  "string": "29.6",
+  "unit": "points",
+  "note": ""
+ },
+ "reading10.uT.U": {
+  "value": 40.7236123982498,
+  "string": "41",
+  "unit": "W/m2K",
+  "note": ""
+ },
+ "reading10.uT.U_pct": {
+  "value": 14.840405285696887,
+  "string": "15",
+  "unit": "%",
+  "note": ""
+ },
+ "reading10.uT.U_pct_1dp": {
+  "value": 14.840405285696887,
+  "string": "14.8",
+  "unit": "%",
+  "note": ""
+ },
+ "reading10.team.eps_uncert": {
+  "value": 29.6,
+  "string": "29.6",
+  "unit": "points",
+  "note": ""
+ },
+ "reading11.uA.Qh": {
+  "value": 89.0679695759635,
+  "string": "89",
+  "unit": "W",
+  "note": ""
+ },
+ "reading11.uA.Qc": {
+  "value": 75.07952324397121,
+  "string": "75",
+  "unit": "W",
+  "note": ""
+ },
+ "reading11.uA.Qh_pct": {
+  "value": 17.667779404183257,
+  "string": "17.7",
+  "unit": "%",
+  "note": ""
+ },
+ "reading11.uA.Qc_pct": {
+  "value": 16.222626841948333,
+  "string": "16.2",
+  "unit": "%",
+  "note": ""
+ },
+ "reading11.uA.eps": {
+  "value": 23.94223919647863,
+  "string": "23.9",
+  "unit": "points",
+  "note": ""
+ },
+ "reading11.uA.U": {
+  "value": 28.005067632666588,
+  "string": "28",
+  "unit": "W/m2K",
+  "note": ""
+ },
+ "reading11.uA.U_pct": {
+  "value": 12.190296468413136,
+  "string": "12",
+  "unit": "%",
+  "note": ""
+ },
+ "reading11.uA.U_pct_1dp": {
+  "value": 12.190296468413136,
+  "string": "12.2",
+  "unit": "%",
+  "note": ""
+ },
+ "reading11.uC.Qh": {
+  "value": 71.16535338674484,
+  "string": "71",
+  "unit": "W",
+  "note": ""
+ },
+ "reading11.uC.Qc": {
+  "value": 72.0902753588354,
+  "string": "72",
+  "unit": "W",
+  "note": ""
+ },
+ "reading11.uC.Qh_pct": {
+  "value": 14.11656480824355,
+  "string": "14.1",
+  "unit": "%",
+  "note": ""
+ },
+ "reading11.uC.Qc_pct": {
+  "value": 15.576732317271322,
+  "string": "15.6",
+  "unit": "%",
+  "note": ""
+ },
+ "reading11.uC.eps": {
+  "value": 20.983343415205496,
+  "string": "21.0",
+  "unit": "points",
+  "note": ""
+ },
+ "reading11.uC.U": {
+  "value": 24.128195281557307,
+  "string": "24",
+  "unit": "W/m2K",
+  "note": ""
+ },
+ "reading11.uC.U_pct": {
+  "value": 10.502736775642061,
+  "string": "11",
+  "unit": "%",
+  "note": ""
+ },
+ "reading11.uC.U_pct_1dp": {
+  "value": 10.502736775642061,
+  "string": "10.5",
+  "unit": "%",
+  "note": ""
+ },
+ "reading11.uT.Qh": {
+  "value": 89.0679695759635,
+  "string": "89",
+  "unit": "W",
+  "note": ""
+ },
+ "reading11.uT.Qc": {
+  "value": 160.54330615462533,
+  "string": "161",
+  "unit": "W",
+  "note": ""
+ },
+ "reading11.uT.Qh_pct": {
+  "value": 17.667779404183257,
+  "string": "17.7",
+  "unit": "%",
+  "note": ""
+ },
+ "reading11.uT.Qc_pct": {
+  "value": 34.689007537461784,
+  "string": "34.7",
+  "unit": "%",
+  "note": ""
+ },
+ "reading11.uT.eps": {
+  "value": 38.858133003230805,
+  "string": "38.9",
+  "unit": "points",
+  "note": ""
+ },
+ "reading11.uT.U": {
+  "value": 43.82916881197238,
+  "string": "44",
+  "unit": "W/m2K",
+  "note": ""
+ },
+ "reading11.uT.U_pct": {
+  "value": 19.078352846355756,
+  "string": "19",
+  "unit": "%",
+  "note": ""
+ },
+ "reading11.uT.U_pct_1dp": {
+  "value": 19.078352846355756,
+  "string": "19.1",
+  "unit": "%",
+  "note": ""
+ },
+ "reading11.team.eps_uncert": {
+  "value": 38.9,
+  "string": "38.9",
+  "unit": "points",
+  "note": ""
+ },
+ "reading12.uA.Qh": {
+  "value": 89.90079734261818,
+  "string": "90",
+  "unit": "W",
+  "note": ""
+ },
+ "reading12.uA.Qc": {
+  "value": 75.55725958502187,
+  "string": "76",
+  "unit": "W",
+  "note": ""
+ },
+ "reading12.uA.Qh_pct": {
+  "value": 17.545677229133627,
+  "string": "17.5",
+  "unit": "%",
+  "note": ""
+ },
+ "reading12.uA.Qc_pct": {
+  "value": 16.212193021834352,
+  "string": "16.2",
+  "unit": "%",
+  "note": ""
+ },
+ "reading12.uA.eps": {
+  "value": 23.835592660558518,
+  "string": "23.8",
+  "unit": "points",
+  "note": ""
+ },
+ "reading12.uA.U": {
+  "value": 28.111078884772564,
+  "string": "28",
+  "unit": "W/m2K",
+  "note": ""
+ },
+ "reading12.uA.U_pct": {
+  "value": 12.145155411291514,
+  "string": "12",
+  "unit": "%",
+  "note": ""
+ },
+ "reading12.uA.U_pct_1dp": {
+  "value": 12.145155411291514,
+  "string": "12.1",
+  "unit": "%",
+  "note": ""
+ },
+ "reading12.uC.Qh": {
+  "value": 72.20570369058494,
+  "string": "72",
+  "unit": "W",
+  "note": ""
+ },
+ "reading12.uC.Qc": {
+  "value": 72.5875810940848,
+  "string": "73",
+  "unit": "W",
+  "note": ""
+ },
+ "reading12.uC.Qh_pct": {
+  "value": 14.092177249877219,
+  "string": "14.1",
+  "unit": "%",
+  "note": ""
+ },
+ "reading12.uC.Qc_pct": {
+  "value": 15.574994145481702,
+  "string": "15.6",
+  "unit": "%",
+  "note": ""
+ },
+ "reading12.uC.eps": {
+  "value": 20.956977914632507,
+  "string": "21.0",
+  "unit": "points",
+  "note": ""
+ },
+ "reading12.uC.U": {
+  "value": 24.281149188472444,
+  "string": "24",
+  "unit": "W/m2K",
+  "note": ""
+ },
+ "reading12.uC.U_pct": {
+  "value": 10.49046646937822,
+  "string": "10",
+  "unit": "%",
+  "note": ""
+ },
+ "reading12.uC.U_pct_1dp": {
+  "value": 10.49046646937822,
+  "string": "10.5",
+  "unit": "%",
+  "note": ""
+ },
+ "reading12.uT.Qh": {
+  "value": 89.90079734261818,
+  "string": "90",
+  "unit": "W",
+  "note": ""
+ },
+ "reading12.uT.Qc": {
+  "value": 161.64609914222535,
+  "string": "162",
+  "unit": "W",
+  "note": ""
+ },
+ "reading12.uT.Qh_pct": {
+  "value": 17.545677229133627,
+  "string": "17.5",
+  "unit": "%",
+  "note": ""
+ },
+ "reading12.uT.Qc_pct": {
+  "value": 34.68412929364412,
+  "string": "34.7",
+  "unit": "%",
+  "note": ""
+ },
+ "reading12.uT.eps": {
+  "value": 38.78245034795686,
+  "string": "38.8",
+  "unit": "points",
+  "note": ""
+ },
+ "reading12.uT.U": {
+  "value": 43.96578015040562,
+  "string": "44",
+  "unit": "W/m2K",
+  "note": ""
+ },
+ "reading12.uT.U_pct": {
+  "value": 18.9950458640916,
+  "string": "19",
+  "unit": "%",
+  "note": ""
+ },
+ "reading12.uT.U_pct_1dp": {
+  "value": 18.9950458640916,
+  "string": "19.0",
+  "unit": "%",
+  "note": ""
+ },
+ "reading12.team.eps_uncert": {
+  "value": 38.8,
+  "string": "38.8",
+  "unit": "points",
+  "note": ""
+ },
+ "reading13.uA.Qh": {
+  "value": 90.74265683235906,
+  "string": "91",
+  "unit": "W",
+  "note": ""
+ },
+ "reading13.uA.Qc": {
+  "value": 75.5599215001306,
+  "string": "76",
+  "unit": "W",
+  "note": ""
+ },
+ "reading13.uA.Qh_pct": {
+  "value": 17.428547415676515,
+  "string": "17.4",
+  "unit": "%",
+  "note": ""
+ },
+ "reading13.uA.Qc_pct": {
+  "value": 16.2121930221736,
+  "string": "16.2",
+  "unit": "%",
+  "note": ""
+ },
+ "reading13.uA.eps": {
+  "value": 23.730405139761338,
+  "string": "23.7",
+  "unit": "points",
+  "note": ""
+ },
+ "reading13.uA.U": {
+  "value": 28.200530641007965,
+  "string": "28",
+  "unit": "W/m2K",
+  "note": ""
+ },
+ "reading13.uA.U_pct": {
+  "value": 12.110579412553948,
+  "string": "12",
+  "unit": "%",
+  "note": ""
+ },
+ "reading13.uA.U_pct_1dp": {
+  "value": 12.110579412553948,
+  "string": "12.1",
+  "unit": "%",
+  "note": ""
+ },
+ "reading13.uC.Qh": {
+  "value": 73.25048698863851,
+  "string": "73",
+  "unit": "W",
+  "note": ""
+ },
+ "reading13.uC.Qc": {
+  "value": 72.59013838487466,
+  "string": "73",
+  "unit": "W",
+  "note": ""
+ },
+ "reading13.uC.Qh_pct": {
+  "value": 14.068902435393818,
+  "string": "14.1",
+  "unit": "%",
+  "note": ""
+ },
+ "reading13.uC.Qc_pct": {
+  "value": 15.57499414553848,
+  "string": "15.6",
+  "unit": "%",
+  "note": ""
+ },
+ "reading13.uC.eps": {
+  "value": 20.92422704628882,
+  "string": "20.9",
+  "unit": "points",
+  "note": ""
+ },
+ "reading13.uC.U": {
+  "value": 24.39834733556242,
+  "string": "24",
+  "unit": "W/m2K",
+  "note": ""
+ },
+ "reading13.uC.U_pct": {
+  "value": 10.47775046164314,
+  "string": "10",
+  "unit": "%",
+  "note": ""
+ },
+ "reading13.uC.U_pct_1dp": {
+  "value": 10.47775046164314,
+  "string": "10.5",
+  "unit": "%",
+  "note": ""
+ },
+ "reading13.uT.Qh": {
+  "value": 90.74265683235906,
+  "string": "91",
+  "unit": "W",
+  "note": ""
+ },
+ "reading13.uT.Qc": {
+  "value": 161.65179400194367,
+  "string": "162",
+  "unit": "W",
+  "note": ""
+ },
+ "reading13.uT.Qh_pct": {
+  "value": 17.428547415676515,
+  "string": "17.4",
+  "unit": "%",
+  "note": ""
+ },
+ "reading13.uT.Qc_pct": {
+  "value": 34.684129293803274,
+  "string": "34.7",
+  "unit": "%",
+  "note": ""
+ },
+ "reading13.uT.eps": {
+  "value": 38.69806710025377,
+  "string": "38.7",
+  "unit": "points",
+  "note": ""
+ },
+ "reading13.uT.U": {
+  "value": 43.9615041901973,
+  "string": "44",
+  "unit": "W/m2K",
+  "note": ""
+ },
+ "reading13.uT.U_pct": {
+  "value": 18.87905211317251,
+  "string": "19",
+  "unit": "%",
+  "note": ""
+ },
+ "reading13.uT.U_pct_1dp": {
+  "value": 18.87905211317251,
+  "string": "18.9",
+  "unit": "%",
+  "note": ""
+ },
+ "reading13.team.eps_uncert": {
+  "value": 38.7,
+  "string": "38.7",
+  "unit": "points",
+  "note": ""
+ },
+ "reading14.uA.Qh": {
+  "value": 90.74265683235906,
+  "string": "91",
+  "unit": "W",
+  "note": ""
+ },
+ "reading14.uA.Qc": {
+  "value": 76.51099247853422,
+  "string": "77",
+  "unit": "W",
+  "note": ""
+ },
+ "reading14.uA.Qh_pct": {
+  "value": 17.428547415676515,
+  "string": "17.4",
+  "unit": "%",
+  "note": ""
+ },
+ "reading14.uA.Qc_pct": {
+  "value": 16.191945735764985,
+  "string": "16.2",
+  "unit": "%",
+  "note": ""
+ },
+ "reading14.uA.eps": {
+  "value": 23.733598281376867,
+  "string": "23.7",
+  "unit": "points",
+  "note": ""
+ },
+ "reading14.uA.U": {
+  "value": 28.48640119061013,
+  "string": "28",
+  "unit": "W/m2K",
+  "note": ""
+ },
+ "reading14.uA.U_pct": {
+  "value": 12.095270539313963,
+  "string": "12",
+  "unit": "%",
+  "note": ""
+ },
+ "reading14.uA.U_pct_1dp": {
+  "value": 12.095270539313963,
+  "string": "12.1",
+  "unit": "%",
+  "note": ""
+ },
+ "reading14.uC.Qh": {
+  "value": 73.25048698863851,
+  "string": "73",
+  "unit": "W",
+  "note": ""
+ },
+ "reading14.uC.Qc": {
+  "value": 73.57981614526767,
+  "string": "74",
+  "unit": "W",
+  "note": ""
+ },
+ "reading14.uC.Qh_pct": {
+  "value": 14.068902435393818,
+  "string": "14.1",
+  "unit": "%",
+  "note": ""
+ },
+ "reading14.uC.Qc_pct": {
+  "value": 15.571623784726038,
+  "string": "15.6",
+  "unit": "%",
+  "note": ""
+ },
+ "reading14.uC.eps": {
+  "value": 20.93667543958994,
+  "string": "20.9",
+  "unit": "points",
+  "note": ""
+ },
+ "reading14.uC.U": {
+  "value": 24.68294161459646,
+  "string": "25",
+  "unit": "W/m2K",
+  "note": ""
+ },
+ "reading14.uC.U_pct": {
+  "value": 10.480329001089968,
+  "string": "10",
+  "unit": "%",
+  "note": ""
+ },
+ "reading14.uC.U_pct_1dp": {
+  "value": 10.480329001089968,
+  "string": "10.5",
+  "unit": "%",
+  "note": ""
+ },
+ "reading14.uT.Qh": {
+  "value": 90.74265683235906,
+  "string": "91",
+  "unit": "W",
+  "note": ""
+ },
+ "reading14.uT.Qc": {
+  "value": 163.84648560125413,
+  "string": "164",
+  "unit": "W",
+  "note": ""
+ },
+ "reading14.uT.Qh_pct": {
+  "value": 17.428547415676515,
+  "string": "17.4",
+  "unit": "%",
+  "note": ""
+ },
+ "reading14.uT.Qc_pct": {
+  "value": 34.67466984689324,
+  "string": "34.7",
+  "unit": "%",
+  "note": ""
+ },
+ "reading14.uT.eps": {
+  "value": 38.717271530170486,
+  "string": "38.7",
+  "unit": "points",
+  "note": ""
+ },
+ "reading14.uT.U": {
+  "value": 44.6306409052094,
+  "string": "45",
+  "unit": "W/m2K",
+  "note": ""
+ },
+ "reading14.uT.U_pct": {
+  "value": 18.950083321490908,
+  "string": "19",
+  "unit": "%",
+  "note": ""
+ },
+ "reading14.uT.U_pct_1dp": {
+  "value": 18.950083321490908,
+  "string": "19.0",
+  "unit": "%",
+  "note": ""
+ },
+ "reading14.team.eps_uncert": {
+  "value": 38.7,
+  "string": "38.7",
+  "unit": "points",
+  "note": ""
+ },
+ "reading15.uA.Qh": {
+  "value": 89.0679695759635,
+  "string": "89",
+  "unit": "W",
+  "note": ""
+ },
+ "reading15.uA.Qc": {
+  "value": 76.51099247853422,
+  "string": "77",
+  "unit": "W",
+  "note": ""
+ },
+ "reading15.uA.Qh_pct": {
+  "value": 17.667779404183257,
+  "string": "17.7",
+  "unit": "%",
+  "note": ""
+ },
+ "reading15.uA.Qc_pct": {
+  "value": 16.191945735764985,
+  "string": "16.2",
+  "unit": "%",
+  "note": ""
+ },
+ "reading15.uA.eps": {
+  "value": 23.940204838242078,
+  "string": "23.9",
+  "unit": "points",
+  "note": ""
+ },
+ "reading15.uA.U": {
+  "value": 28.18687948128043,
+  "string": "28",
+  "unit": "W/m2K",
+  "note": ""
+ },
+ "reading15.uA.U_pct": {
+  "value": 12.164323450811716,
+  "string": "12",
+  "unit": "%",
+  "note": ""
+ },
+ "reading15.uA.U_pct_1dp": {
+  "value": 12.164323450811716,
+  "string": "12.2",
+  "unit": "%",
+  "note": ""
+ },
+ "reading15.uC.Qh": {
+  "value": 71.16535338674484,
+  "string": "71",
+  "unit": "W",
+  "note": ""
+ },
+ "reading15.uC.Qc": {
+  "value": 73.57981614526767,
+  "string": "74",
+  "unit": "W",
+  "note": ""
+ },
+ "reading15.uC.Qh_pct": {
+  "value": 14.11656480824355,
+  "string": "14.1",
+  "unit": "%",
+  "note": ""
+ },
+ "reading15.uC.Qc_pct": {
+  "value": 15.571623784726038,
+  "string": "15.6",
+  "unit": "%",
+  "note": ""
+ },
+ "reading15.uC.eps": {
+  "value": 20.995938971905193,
+  "string": "21.0",
+  "unit": "points",
+  "note": ""
+ },
+ "reading15.uC.U": {
+  "value": 24.347302304295944,
+  "string": "24",
+  "unit": "W/m2K",
+  "note": ""
+ },
+ "reading15.uC.U_pct": {
+  "value": 10.507316376785935,
+  "string": "11",
+  "unit": "%",
+  "note": ""
+ },
+ "reading15.uC.U_pct_1dp": {
+  "value": 10.507316376785935,
+  "string": "10.5",
+  "unit": "%",
+  "note": ""
+ },
+ "reading15.uT.Qh": {
+  "value": 89.0679695759635,
+  "string": "89",
+  "unit": "W",
+  "note": ""
+ },
+ "reading15.uT.Qc": {
+  "value": 163.84648560125413,
+  "string": "164",
+  "unit": "W",
+  "note": ""
+ },
+ "reading15.uT.Qh_pct": {
+  "value": 17.667779404183257,
+  "string": "17.7",
+  "unit": "%",
+  "note": ""
+ },
+ "reading15.uT.Qc_pct": {
+  "value": 34.67466984689324,
+  "string": "34.7",
+  "unit": "%",
+  "note": ""
+ },
+ "reading15.uT.eps": {
+  "value": 38.87569753175352,
+  "string": "38.9",
+  "unit": "points",
+  "note": ""
+ },
+ "reading15.uT.U": {
+  "value": 44.45385950506745,
+  "string": "44",
+  "unit": "W/m2K",
+  "note": ""
+ },
+ "reading15.uT.U_pct": {
+  "value": 19.184497738236928,
+  "string": "19",
+  "unit": "%",
+  "note": ""
+ },
+ "reading15.uT.U_pct_1dp": {
+  "value": 19.184497738236928,
+  "string": "19.2",
+  "unit": "%",
+  "note": ""
+ },
+ "reading15.team.eps_uncert": {
+  "value": 38.9,
+  "string": "38.9",
+  "unit": "points",
+  "note": ""
+ },
+ "reading16.uA.Qh": {
+  "value": 126.65810751753116,
+  "string": "127",
+  "unit": "W",
+  "note": ""
+ },
+ "reading16.uA.Qc": {
+  "value": 66.30252041890465,
+  "string": "66",
+  "unit": "W",
+  "note": ""
+ },
+ "reading16.uA.Qh_pct": {
+  "value": 18.945091719132552,
+  "string": "18.9",
+  "unit": "%",
+  "note": ""
+ },
+ "reading16.uA.Qc_pct": {
+  "value": 11.508725757920764,
+  "string": "11.5",
+  "unit": "%",
+  "note": ""
+ },
+ "reading16.uA.eps": {
+  "value": 22.044550537587064,
+  "string": "22.0",
+  "unit": "points",
+  "note": ""
+ },
+ "reading16.uA.U": {
+  "value": 27.003235646301984,
+  "string": "27",
+  "unit": "W/m2K",
+  "note": ""
+ },
+ "reading16.uA.U_pct": {
+  "value": 11.606275497794206,
+  "string": "12",
+  "unit": "%",
+  "note": ""
+ },
+ "reading16.uA.U_pct_1dp": {
+  "value": 11.606275497794206,
+  "string": "11.6",
+  "unit": "%",
+  "note": ""
+ },
+ "reading16.uC.Qh": {
+  "value": 120.136718895539,
+  "string": "120",
+  "unit": "W",
+  "note": ""
+ },
+ "reading16.uC.Qc": {
+  "value": 41.31616680843796,
+  "string": "41",
+  "unit": "W",
+  "note": ""
+ },
+ "reading16.uC.Qh_pct": {
+  "value": 17.969644446144926,
+  "string": "18.0",
+  "unit": "%",
+  "note": ""
+ },
+ "reading16.uC.Qc_pct": {
+  "value": 7.171619271222214,
+  "string": "7.2",
+  "unit": "%",
+  "note": ""
+ },
+ "reading16.uC.eps": {
+  "value": 19.241147064088068,
+  "string": "19.2",
+  "unit": "points",
+  "note": ""
+ },
+ "reading16.uC.U": {
+  "value": 23.798285452682567,
+  "string": "24",
+  "unit": "W/m2K",
+  "note": ""
+ },
+ "reading16.uC.U_pct": {
+  "value": 10.228754100318644,
+  "string": "10",
+  "unit": "%",
+  "note": ""
+ },
+ "reading16.uC.U_pct_1dp": {
+  "value": 10.228754100318644,
+  "string": "10.2",
+  "unit": "%",
+  "note": ""
+ },
+ "reading16.uT.Qh": {
+  "value": 126.65810751753116,
+  "string": "127",
+  "unit": "W",
+  "note": ""
+ },
+ "reading16.uT.Qc": {
+  "value": 95.4023620288867,
+  "string": "95",
+  "unit": "W",
+  "note": ""
+ },
+ "reading16.uT.Qh_pct": {
+  "value": 18.945091719132552,
+  "string": "18.9",
+  "unit": "%",
+  "note": ""
+ },
+ "reading16.uT.Qc_pct": {
+  "value": 16.559847413210434,
+  "string": "16.6",
+  "unit": "%",
+  "note": ""
+ },
+ "reading16.uT.eps": {
+  "value": 25.02358983896875,
+  "string": "25.0",
+  "unit": "points",
+  "note": ""
+ },
+ "reading16.uT.U": {
+  "value": 29.893076290531962,
+  "string": "30",
+  "unit": "W/m2K",
+  "note": ""
+ },
+ "reading16.uT.U_pct": {
+  "value": 12.848359487319717,
+  "string": "13",
+  "unit": "%",
+  "note": ""
+ },
+ "reading16.uT.U_pct_1dp": {
+  "value": 12.848359487319717,
+  "string": "12.8",
+  "unit": "%",
+  "note": ""
+ },
+ "reading16.team.eps_uncert": {
+  "value": 25.0,
+  "string": "25.0",
+  "unit": "points",
+  "note": ""
+ },
+ "reading17.uA.Qh": {
+  "value": 121.52093699214528,
+  "string": "122",
+  "unit": "W",
+  "note": ""
+ },
+ "reading17.uA.Qc": {
+  "value": 65.81161633724282,
+  "string": "66",
+  "unit": "W",
+  "note": ""
+ },
+ "reading17.uA.Qh_pct": {
+  "value": 19.057265130176635,
+  "string": "19.1",
+  "unit": "%",
+  "note": ""
+ },
+ "reading17.uA.Qc_pct": {
+  "value": 11.749083694834649,
+  "string": "11.7",
+  "unit": "%",
+  "note": ""
+ },
+ "reading17.uA.eps": {
+  "value": 22.294218851922185,
+  "string": "22.3",
+  "unit": "points",
+  "note": ""
+ },
+ "reading17.uA.U": {
+  "value": 26.140910638539104,
+  "string": "26",
+  "unit": "W/m2K",
+  "note": ""
+ },
+ "reading17.uA.U_pct": {
+  "value": 11.657693577360321,
+  "string": "12",
+  "unit": "%",
+  "note": ""
+ },
+ "reading17.uA.U_pct_1dp": {
+  "value": 11.657693577360321,
+  "string": "11.7",
+  "unit": "%",
+  "note": ""
+ },
+ "reading17.uC.Qh": {
+  "value": 114.70654504407712,
+  "string": "115",
+  "unit": "W",
+  "note": ""
+ },
+ "reading17.uC.Qc": {
+  "value": 40.51908509561133,
+  "string": "41",
+  "unit": "W",
+  "note": ""
+ },
+ "reading17.uC.Qh_pct": {
+  "value": 17.988612457891286,
+  "string": "18.0",
+  "unit": "%",
+  "note": ""
+ },
+ "reading17.uC.Qc_pct": {
+  "value": 7.233709617264953,
+  "string": "7.2",
+  "unit": "%",
+  "note": ""
+ },
+ "reading17.uC.eps": {
+  "value": 19.30737619372791,
+  "string": "19.3",
+  "unit": "points",
+  "note": ""
+ },
+ "reading17.uC.U": {
+  "value": 22.823412911461315,
+  "string": "23",
+  "unit": "W/m2K",
+  "note": ""
+ },
+ "reading17.uC.U_pct": {
+  "value": 10.178235861421182,
+  "string": "10",
+  "unit": "%",
+  "note": ""
+ },
+ "reading17.uC.U_pct_1dp": {
+  "value": 10.178235861421182,
+  "string": "10.2",
+  "unit": "%",
+  "note": ""
+ },
+ "reading17.uT.Qh": {
+  "value": 121.52093699214528,
+  "string": "122",
+  "unit": "W",
+  "note": ""
+ },
+ "reading17.uT.Qc": {
+  "value": 93.69943287175099,
+  "string": "94",
+  "unit": "W",
+  "note": ""
+ },
+ "reading17.uT.Qh_pct": {
+  "value": 19.057265130176635,
+  "string": "19.1",
+  "unit": "%",
+  "note": ""
+ },
+ "reading17.uT.Qc_pct": {
+  "value": 16.72778363818658,
+  "string": "16.7",
+  "unit": "%",
+  "note": ""
+ },
+ "reading17.uT.eps": {
+  "value": 25.251235078503356,
+  "string": "25.3",
+  "unit": "points",
+  "note": ""
+ },
+ "reading17.uT.U": {
+  "value": 28.96978485329776,
+  "string": "29",
+  "unit": "W/m2K",
+  "note": ""
+ },
+ "reading17.uT.U_pct": {
+  "value": 12.919246750490146,
+  "string": "13",
+  "unit": "%",
+  "note": ""
+ },
+ "reading17.uT.U_pct_1dp": {
+  "value": 12.919246750490146,
+  "string": "12.9",
+  "unit": "%",
+  "note": ""
+ },
+ "reading17.team.eps_uncert": {
+  "value": 25.3,
+  "string": "25.3",
+  "unit": "points",
+  "note": ""
+ },
+ "reading18.uA.Qh": {
+  "value": 117.42480568870035,
+  "string": "117",
+  "unit": "W",
+  "note": ""
+ },
+ "reading18.uA.Qc": {
+  "value": 65.08669935880769,
+  "string": "65",
+  "unit": "W",
+  "note": ""
+ },
+ "reading18.uA.Qh_pct": {
+  "value": 19.158934242539935,
+  "string": "19.2",
+  "unit": "%",
+  "note": ""
+ },
+ "reading18.uA.Qc_pct": {
+  "value": 12.140161981133932,
+  "string": "12.1",
+  "unit": "%",
+  "note": ""
+ },
+ "reading18.uA.eps": {
+  "value": 22.58024336058768,
+  "string": "22.6",
+  "unit": "points",
+  "note": ""
+ },
+ "reading18.uA.U": {
+  "value": 25.43123726749795,
+  "string": "25",
+  "unit": "W/m2K",
+  "note": ""
+ },
+ "reading18.uA.U_pct": {
+  "value": 11.803363643316157,
+  "string": "12",
+  "unit": "%",
+  "note": ""
+ },
+ "reading18.uA.U_pct_1dp": {
+  "value": 11.803363643316157,
+  "string": "11.8",
+  "unit": "%",
+  "note": ""
+ },
+ "reading18.uC.Qh": {
+  "value": 110.35777633550724,
+  "string": "110",
+  "unit": "W",
+  "note": ""
+ },
+ "reading18.uC.Qc": {
+  "value": 39.331917730737096,
+  "string": "39",
+  "unit": "W",
+  "note": ""
+ },
+ "reading18.uC.Qh_pct": {
+  "value": 18.00588357429467,
+  "string": "18.0",
+  "unit": "%",
+  "note": ""
+ },
+ "reading18.uC.Qc_pct": {
+  "value": 7.336304605760688,
+  "string": "7.3",
+  "unit": "%",
+  "note": ""
+ },
+ "reading18.uC.eps": {
+  "value": 19.35629176907268,
+  "string": "19.4",
+  "unit": "points",
+  "note": ""
+ },
+ "reading18.uC.U": {
+  "value": 22.015739601976282,
+  "string": "22",
+  "unit": "W/m2K",
+  "note": ""
+ },
+ "reading18.uC.U_pct": {
+  "value": 10.218133615181706,
+  "string": "10",
+  "unit": "%",
+  "note": ""
+ },
+ "reading18.uC.U_pct_1dp": {
+  "value": 10.218133615181706,
+  "string": "10.2",
+  "unit": "%",
+  "note": ""
+ },
+ "reading18.uT.Qh": {
+  "value": 117.42480568870035,
+  "string": "117",
+  "unit": "W",
+  "note": ""
+ },
+ "reading18.uT.Qc": {
+  "value": 91.16704103246201,
+  "string": "91",
+  "unit": "W",
+  "note": ""
+ },
+ "reading18.uT.Qh_pct": {
+  "value": 19.158934242539935,
+  "string": "19.2",
+  "unit": "%",
+  "note": ""
+ },
+ "reading18.uT.Qc_pct": {
+  "value": 17.004743770664103,
+  "string": "17.0",
+  "unit": "%",
+  "note": ""
+ },
+ "reading18.uT.eps": {
+  "value": 25.502592429633957,
+  "string": "25.5",
+  "unit": "points",
+  "note": ""
+ },
+ "reading18.uT.U": {
+  "value": 28.107563834662898,
+  "string": "28",
+  "unit": "W/m2K",
+  "note": ""
+ },
+ "reading18.uT.U_pct": {
+  "value": 13.045523250740708,
+  "string": "13",
+  "unit": "%",
+  "note": ""
+ },
+ "reading18.uT.U_pct_1dp": {
+  "value": 13.045523250740708,
+  "string": "13.0",
+  "unit": "%",
+  "note": ""
+ },
+ "reading18.team.eps_uncert": {
+  "value": 25.5,
+  "string": "25.5",
+  "unit": "points",
+  "note": ""
+ },
+ "reading19.uA.Qh": {
+  "value": 74.4002186624958,
+  "string": "74",
+  "unit": "W",
+  "note": ""
+ },
+ "reading19.uA.Qc": {
+  "value": 46.01377843678934,
+  "string": "46",
+  "unit": "W",
+  "note": ""
+ },
+ "reading19.uA.Qh_pct": {
+  "value": 28.574174889465183,
+  "string": "28.6",
+  "unit": "%",
+  "note": ""
+ },
+ "reading19.uA.Qc_pct": {
+  "value": 14.970488120070318,
+  "string": "15.0",
+  "unit": "%",
+  "note": ""
+ },
+ "reading19.uA.eps": {
+  "value": 32.03911469464349,
+  "string": "32.0",
+  "unit": "points",
+  "note": ""
+ },
+ "reading19.uA.U": {
+  "value": 22.552509706197903,
+  "string": "23",
+  "unit": "W/m2K",
+  "note": ""
+ },
+ "reading19.uA.U_pct": {
+  "value": 15.523405207686304,
+  "string": "16",
+  "unit": "%",
+  "note": ""
+ },
+ "reading19.uA.U_pct_1dp": {
+  "value": 15.523405207686304,
+  "string": "15.5",
+  "unit": "%",
+  "note": ""
+ },
+ "reading19.uC.Qh": {
+  "value": 40.36677549159498,
+  "string": "40",
+  "unit": "W",
+  "note": ""
+ },
+ "reading19.uC.Qc": {
+  "value": 38.490234697647786,
+  "string": "38",
+  "unit": "W",
+  "note": ""
+ },
+ "reading19.uC.Qh_pct": {
+  "value": 15.503278395632591,
+  "string": "15.5",
+  "unit": "%",
+  "note": ""
+ },
+ "reading19.uC.Qc_pct": {
+  "value": 12.522718647663849,
+  "string": "12.5",
+  "unit": "%",
+  "note": ""
+ },
+ "reading19.uC.eps": {
+  "value": 19.793077927195895,
+  "string": "19.8",
+  "unit": "points",
+  "note": ""
+ },
+ "reading19.uC.U": {
+  "value": 14.314764872617815,
+  "string": "14",
+  "unit": "W/m2K",
+  "note": ""
+ },
+ "reading19.uC.U_pct": {
+  "value": 9.853178136947275,
+  "string": "10",
+  "unit": "%",
+  "note": ""
+ },
+ "reading19.uC.U_pct_1dp": {
+  "value": 9.853178136947275,
+  "string": "9.9",
+  "unit": "%",
+  "note": ""
+ },
+ "reading19.uT.Qh": {
+  "value": 74.4002186624958,
+  "string": "74",
+  "unit": "W",
+  "note": ""
+ },
+ "reading19.uT.Qc": {
+  "value": 86.45744213442063,
+  "string": "86",
+  "unit": "W",
+  "note": ""
+ },
+ "reading19.uT.Qh_pct": {
+  "value": 28.574174889465183,
+  "string": "28.6",
+  "unit": "%",
+  "note": ""
+ },
+ "reading19.uT.Qc_pct": {
+  "value": 28.128750872807547,
+  "string": "28.1",
+  "unit": "%",
+  "note": ""
+ },
+ "reading19.uT.eps": {
+  "value": 39.823032390268594,
+  "string": "39.8",
+  "unit": "points",
+  "note": ""
+ },
+ "reading19.uT.U": {
+  "value": 29.316216603021186,
+  "string": "29",
+  "unit": "W/m2K",
+  "note": ""
+ },
+ "reading19.uT.U_pct": {
+  "value": 20.17901845132257,
+  "string": "20",
+  "unit": "%",
+  "note": ""
+ },
+ "reading19.uT.U_pct_1dp": {
+  "value": 20.17901845132257,
+  "string": "20.2",
+  "unit": "%",
+  "note": ""
+ },
+ "reading19.team.eps_uncert": {
+  "value": 39.8,
+  "string": "39.8",
+  "unit": "points",
+  "note": ""
+ },
+ "reading20.uA.Qh": {
+  "value": 74.39747288069591,
+  "string": "74",
+  "unit": "W",
+  "note": ""
+ },
+ "reading20.uA.Qc": {
+  "value": 44.16691404558255,
+  "string": "44",
+  "unit": "W",
+  "note": ""
+ },
+ "reading20.uA.Qh_pct": {
+  "value": 28.574174891922446,
+  "string": "28.6",
+  "unit": "%",
+  "note": ""
+ },
+ "reading20.uA.Qc_pct": {
+  "value": 15.339741593995587,
+  "string": "15.3",
+  "unit": "%",
+  "note": ""
+ },
+ "reading20.uA.eps": {
+  "value": 32.3512858512357,
+  "string": "32.4",
+  "unit": "points",
+  "note": ""
+ },
+ "reading20.uA.U": {
+  "value": 22.02272135452262,
+  "string": "22",
+  "unit": "W/m2K",
+  "note": ""
+ },
+ "reading20.uA.U_pct": {
+  "value": 15.892756079507716,
+  "string": "16",
+  "unit": "%",
+  "note": ""
+ },
+ "reading20.uA.U_pct_1dp": {
+  "value": 15.892756079507716,
+  "string": "15.9",
+  "unit": "%",
+  "note": ""
+ },
+ "reading20.uC.Qh": {
+  "value": 40.365285731520295,
+  "string": "40",
+  "unit": "W",
+  "note": ""
+ },
+ "reading20.uC.Qc": {
+  "value": 36.2612889308263,
+  "string": "36",
+  "unit": "W",
+  "note": ""
+ },
+ "reading20.uC.Qh_pct": {
+  "value": 15.503278396357455,
+  "string": "15.5",
+  "unit": "%",
+  "note": ""
+ },
+ "reading20.uC.Qc_pct": {
+  "value": 12.59401554498511,
+  "string": "12.6",
+  "unit": "%",
+  "note": ""
+ },
+ "reading20.uC.eps": {
+  "value": 19.924037186848484,
+  "string": "19.9",
+  "unit": "points",
+  "note": ""
+ },
+ "reading20.uC.U": {
+  "value": 13.753433091482627,
+  "string": "14",
+  "unit": "W/m2K",
+  "note": ""
+ },
+ "reading20.uC.U_pct": {
+  "value": 9.92520197027672,
+  "string": "10",
+  "unit": "%",
+  "note": ""
+ },
+ "reading20.uC.U_pct_1dp": {
+  "value": 9.92520197027672,
+  "string": "9.9",
+  "unit": "%",
+  "note": ""
+ },
+ "reading20.uT.Qh": {
+  "value": 74.39747288069591,
+  "string": "74",
+  "unit": "W",
+  "note": ""
+ },
+ "reading20.uT.Qc": {
+  "value": 81.56043913141669,
+  "string": "82",
+  "unit": "W",
+  "note": ""
+ },
+ "reading20.uT.Qh_pct": {
+  "value": 28.574174891922446,
+  "string": "28.6",
+  "unit": "%",
+  "note": ""
+ },
+ "reading20.uT.Qc_pct": {
+  "value": 28.326997427928085,
+  "string": "28.3",
+  "unit": "%",
+  "note": ""
+ },
+ "reading20.uT.eps": {
+  "value": 40.13546184802377,
+  "string": "40.1",
+  "unit": "points",
+  "note": ""
+ },
+ "reading20.uT.U": {
+  "value": 28.023114538153987,
+  "string": "28",
+  "unit": "W/m2K",
+  "note": ""
+ },
+ "reading20.uT.U_pct": {
+  "value": 20.222955954148105,
+  "string": "20",
+  "unit": "%",
+  "note": ""
+ },
+ "reading20.uT.U_pct_1dp": {
+  "value": 20.222955954148105,
+  "string": "20.2",
+  "unit": "%",
+  "note": ""
+ },
+ "reading20.team.eps_uncert": {
+  "value": 40.1,
+  "string": "40.1",
+  "unit": "points",
+  "note": ""
+ },
+ "unc.eps_main_water_min": {
+  "value": 21.137702136348626,
+  "string": "21.1",
+  "unit": "points",
+  "note": ""
+ },
+ "unc.eps_main_water_max": {
+  "value": 23.94223919647863,
+  "string": "23.9",
+  "unit": "points",
+  "note": ""
+ },
+ "unc.U_pct_main_water_min": {
+  "value": 10.838819249677721,
+  "string": "10.8",
+  "unit": "%",
+  "note": ""
+ },
+ "unc.U_pct_main_water_max": {
+  "value": 12.190296468413136,
+  "string": "12.2",
+  "unit": "%",
+  "note": ""
+ },
+ "unc.eps_vs_team_maxdiff": {
+  "value": 0.048764921496644575,
+  "string": "0.05",
+  "unit": "points",
+  "note": ""
+ },
+ "flow1p2.uU_pct_A": {
+  "value": 10.913411136437047,
+  "string": "11",
+  "unit": "%",
+  "note": ""
+ },
+ "flow1p2.uU_pct_A_1dp": {
+  "value": 10.913411136437047,
+  "string": "10.9",
+  "unit": "%",
+  "note": ""
+ },
+ "flow1p2.uU_pct_C": {
+  "value": 7.966603070154388,
+  "string": "8",
+  "unit": "%",
+  "note": ""
+ },
+ "flow1p2.uU_pct_C_1dp": {
+  "value": 7.966603070154388,
+  "string": "8.0",
+  "unit": "%",
+  "note": ""
+ },
+ "flow1p2.uU_pct_T": {
+  "value": 12.456647568789847,
+  "string": "12",
+  "unit": "%",
+  "note": ""
+ },
+ "flow1p2.uU_pct_T_1dp": {
+  "value": 12.456647568789847,
+  "string": "12.5",
+  "unit": "%",
+  "note": ""
+ },
+ "flow1.uU_pct_A": {
+  "value": 11.751690122412308,
+  "string": "12",
+  "unit": "%",
+  "note": ""
+ },
+ "flow1.uU_pct_A_1dp": {
+  "value": 11.751690122412308,
+  "string": "11.8",
+  "unit": "%",
+  "note": ""
+ },
+ "flow1.uU_pct_C": {
+  "value": 8.470541156540863,
+  "string": "8",
+  "unit": "%",
+  "note": ""
+ },
+ "flow1.uU_pct_C_1dp": {
+  "value": 8.470541156540863,
+  "string": "8.5",
+  "unit": "%",
+  "note": ""
+ },
+ "flow1.uU_pct_T": {
+  "value": 13.65607753080152,
+  "string": "14",
+  "unit": "%",
+  "note": ""
+ },
+ "flow1.uU_pct_T_1dp": {
+  "value": 13.65607753080152,
+  "string": "13.7",
+  "unit": "%",
+  "note": ""
+ },
+ "flow0p715.uU_pct_A": {
+  "value": 11.23411643121052,
+  "string": "11",
+  "unit": "%",
+  "note": ""
+ },
+ "flow0p715.uU_pct_A_1dp": {
+  "value": 11.23411643121052,
+  "string": "11.2",
+  "unit": "%",
+  "note": ""
+ },
+ "flow0p715.uU_pct_C": {
+  "value": 8.918861892015576,
+  "string": "9",
+  "unit": "%",
+  "note": ""
+ },
+ "flow0p715.uU_pct_C_1dp": {
+  "value": 8.918861892015576,
+  "string": "8.9",
+  "unit": "%",
+  "note": ""
+ },
+ "flow0p715.uU_pct_T": {
+  "value": 14.906139712368528,
+  "string": "15",
+  "unit": "%",
+  "note": ""
+ },
+ "flow0p715.uU_pct_T_1dp": {
+  "value": 14.906139712368528,
+  "string": "14.9",
+  "unit": "%",
+  "note": ""
+ },
+ "flow0p466.uU_pct_A": {
+  "value": 12.141125056476856,
+  "string": "12",
+  "unit": "%",
+  "note": ""
+ },
+ "flow0p466.uU_pct_A_1dp": {
+  "value": 12.141125056476856,
+  "string": "12.1",
+  "unit": "%",
+  "note": ""
+ },
+ "flow0p466.uU_pct_C": {
+  "value": 10.491719816907864,
+  "string": "10",
+  "unit": "%",
+  "note": ""
+ },
+ "flow0p466.uU_pct_C_1dp": {
+  "value": 10.491719816907864,
+  "string": "10.5",
+  "unit": "%",
+  "note": ""
+ },
+ "flow0p466.uU_pct_T": {
+  "value": 19.01740637666954,
+  "string": "19",
+  "unit": "%",
+  "note": ""
+ },
+ "flow0p466.uU_pct_T_1dp": {
+  "value": 19.01740637666954,
+  "string": "19.0",
+  "unit": "%",
+  "note": ""
+ },
+ "unc.U_pct_highest_flow_A": {
+  "value": 10.913411136437047,
+  "string": "11",
+  "unit": "%",
+  "note": ""
+ },
+ "unc.U_pct_lowest_flow_A": {
+  "value": 12.141125056476856,
+  "string": "12",
+  "unit": "%",
+  "note": ""
+ },
+ "unc.U_pct_highest_flow_A_1dp": {
+  "value": 10.913411136437047,
+  "string": "10.9",
+  "unit": "%",
+  "note": ""
+ },
+ "unc.U_pct_lowest_flow_A_1dp": {
+  "value": 12.141125056476856,
+  "string": "12.1",
+  "unit": "%",
+  "note": ""
+ },
+ "model0p219.U_nogravity": {
+  "value": 87.33136179984305,
+  "string": "87.3",
+  "unit": "W/m2K",
+  "note": ""
+ },
+ "model0p219.U_mixed": {
+  "value": 152.1774962480519,
+  "string": "152.2",
+  "unit": "W/m2K",
+  "note": ""
+ },
+ "model0p219.U_limit": {
+  "value": 203.58589201475,
+  "string": "203.6",
+  "unit": "W/m2K",
+  "note": ""
+ },
+ "model0p219.estimate_ratio": {
+  "value": 1.4837273914097064,
+  "string": "1.48",
+  "unit": "",
+  "note": ""
+ },
+ "model0p466.U_nogravity": {
+  "value": 90.94591242401029,
+  "string": "90.9",
+  "unit": "W/m2K",
+  "note": ""
+ },
+ "model0p466.U_mixed": {
+  "value": 174.9857446232874,
+  "string": "175.0",
+  "unit": "W/m2K",
+  "note": ""
+ },
+ "model0p466.U_limit": {
+  "value": 249.706239110125,
+  "string": "249.7",
+  "unit": "W/m2K",
+  "note": ""
+ },
+ "model0p466.estimate_ratio": {
+  "value": 1.7228845568556586,
+  "string": "1.72",
+  "unit": "",
+  "note": ""
+ },
+ "model0p715.U_nogravity": {
+  "value": 93.74818520918537,
+  "string": "93.7",
+  "unit": "W/m2K",
+  "note": ""
+ },
+ "model0p715.U_mixed": {
+  "value": 192.72177995701205,
+  "string": "192.7",
+  "unit": "W/m2K",
+  "note": ""
+ },
+ "model0p715.U_limit": {
+  "value": 283.679488316875,
+  "string": "283.7",
+  "unit": "W/m2K",
+  "note": ""
+ },
+ "model0p715.estimate_ratio": {
+  "value": 1.8731273843081373,
+  "string": "1.87",
+  "unit": "",
+  "note": ""
+ },
+ "model0p965.U_nogravity": {
+  "value": 95.85482342855828,
+  "string": "95.9",
+  "unit": "W/m2K",
+  "note": ""
+ },
+ "model0p965.U_mixed": {
+  "value": 207.0623757878287,
+  "string": "207.1",
+  "unit": "W/m2K",
+  "note": ""
+ },
+ "model0p965.U_limit": {
+  "value": 312.043226194875,
+  "string": "312.0",
+  "unit": "W/m2K",
+  "note": ""
+ },
+ "model0p965.estimate_ratio": {
+  "value": 1.9852243447201432,
+  "string": "1.99",
+  "unit": "",
+  "note": ""
+ },
+ "model1p216.U_nogravity": {
+  "value": 97.52533521058986,
+  "string": "97.5",
+  "unit": "W/m2K",
+  "note": ""
+ },
+ "model1p216.U_mixed": {
+  "value": 219.1825154895141,
+  "string": "219.2",
+  "unit": "W/m2K",
+  "note": ""
+ },
+ "model1p216.U_limit": {
+  "value": 336.92160542424995,
+  "string": "336.9",
+  "unit": "W/m2K",
+  "note": ""
+ },
+ "model1p216.estimate_ratio": {
+  "value": 2.0754710125094857,
+  "string": "2.08",
+  "unit": "",
+  "note": ""
+ },
+ "cmp1p2.U_over_nogravity": {
+  "value": 3.255907359911923,
+  "string": "3.26",
+  "unit": "",
+  "note": ""
+ },
+ "cmp1p2.U_over_mixed": {
+  "value": 1.452282188978518,
+  "string": "1.45",
+  "unit": "",
+  "note": ""
+ },
+ "cmp1p2.U_over_limit": {
+  "value": 0.9459051611914849,
+  "string": "0.95",
+  "unit": "",
+  "note": ""
+ },
+ "cmp1p2.duty_over_nogravity": {
+  "value": 2.6316809204932015,
+  "string": "2.63",
+  "unit": "",
+  "note": ""
+ },
+ "cmp1p2.duty_over_mixed": {
+  "value": 1.291919486535485,
+  "string": "1.29",
+  "unit": "",
+  "note": ""
+ },
+ "cmp1p2.estimate_ratio": {
+  "value": 2.069673073883205,
+  "string": "2.07",
+  "unit": "",
+  "note": ""
+ },
+ "cmp1p2.duty_over_nogravity_coldside": {
+  "value": 2.7383697981625588,
+  "string": "2.74",
+  "unit": "",
+  "note": ""
+ },
+ "cmp1p2.U_nogravity": {
+  "value": 97.41801241381573,
+  "string": "97",
+  "unit": "W/m2K",
+  "note": ""
+ },
+ "cmp1p2.U_mixed": {
+  "value": 218.40385154708076,
+  "string": "218",
+  "unit": "W/m2K",
+  "note": ""
+ },
+ "cmp1p2.U_limit": {
+  "value": 335.32328252295514,
+  "string": "335",
+  "unit": "W/m2K",
+  "note": ""
+ },
+ "cmp1.U_over_nogravity": {
+  "value": 2.841369873313205,
+  "string": "2.84",
+  "unit": "",
+  "note": ""
+ },
+ "cmp1.U_over_mixed": {
+  "value": 1.3079311511079905,
+  "string": "1.31",
+  "unit": "",
+  "note": ""
+ },
+ "cmp1.U_over_limit": {
+  "value": 0.8653875176800533,
+  "string": "0.87",
+  "unit": "",
+  "note": ""
+ },
+ "cmp1.duty_over_nogravity": {
+  "value": 2.34935726436191,
+  "string": "2.35",
+  "unit": "",
+  "note": ""
+ },
+ "cmp1.duty_over_mixed": {
+  "value": 1.194547012785393,
+  "string": "1.19",
+  "unit": "",
+  "note": ""
+ },
+ "cmp1.estimate_ratio": {
+  "value": 1.9977034150800992,
+  "string": "2.00",
+  "unit": "",
+  "note": ""
+ },
+ "cmp1.duty_over_nogravity_coldside": {
+  "value": 2.3613172369103888,
+  "string": "2.36",
+  "unit": "",
+  "note": ""
+ },
+ "cmp1.U_nogravity": {
+  "value": 96.08581737632117,
+  "string": "96",
+  "unit": "W/m2K",
+  "note": ""
+ },
+ "cmp1.U_mixed": {
+  "value": 208.73831662658495,
+  "string": "209",
+  "unit": "W/m2K",
+  "note": ""
+ },
+ "cmp1.U_limit": {
+  "value": 315.48334262742543,
+  "string": "315",
+  "unit": "W/m2K",
+  "note": ""
+ },
+ "cmp0p715.U_over_nogravity": {
+  "value": 3.0126582803577695,
+  "string": "3.01",
+  "unit": "",
+  "note": ""
+ },
+ "cmp0p715.U_over_mixed": {
+  "value": 1.4654869133211843,
+  "string": "1.47",
+  "unit": "",
+  "note": ""
+ },
+ "cmp0p715.U_over_limit": {
+  "value": 0.995599816238689,
+  "string": "1.00",
+  "unit": "",
+  "note": ""
+ },
+ "cmp0p715.duty_over_nogravity": {
+  "value": 2.3840610986542856,
+  "string": "2.38",
+  "unit": "",
+  "note": ""
+ },
+ "cmp0p715.duty_over_mixed": {
+  "value": 1.2925016944788978,
+  "string": "1.29",
+  "unit": "",
+  "note": ""
+ },
+ "cmp0p715.estimate_ratio": {
+  "value": 1.8731273843081373,
+  "string": "1.87",
+  "unit": "",
+  "note": ""
+ },
+ "cmp0p715.duty_over_nogravity_coldside": {
+  "value": 2.4161149574295093,
+  "string": "2.42",
+  "unit": "",
+  "note": ""
+ },
+ "cmp0p715.U_nogravity": {
+  "value": 93.74818520918537,
+  "string": "94",
+  "unit": "W/m2K",
+  "note": ""
+ },
+ "cmp0p715.U_mixed": {
+  "value": 192.72177995701205,
+  "string": "193",
+  "unit": "W/m2K",
+  "note": ""
+ },
+ "cmp0p715.U_limit": {
+  "value": 283.679488316875,
+  "string": "284",
+  "unit": "W/m2K",
+  "note": ""
+ },
+ "cmp0p466.U_over_nogravity": {
+  "value": 2.553792093693982,
+  "string": "2.55",
+  "unit": "",
+  "note": ""
+ },
+ "cmp0p466.U_over_mixed": {
+  "value": 1.3272907036069133,
+  "string": "1.33",
+  "unit": "",
+  "note": ""
+ },
+ "cmp0p466.U_over_limit": {
+  "value": 0.9301207407949195,
+  "string": "0.93",
+  "unit": "",
+  "note": ""
+ },
+ "cmp0p466.duty_over_nogravity": {
+  "value": 2.0365056344122308,
+  "string": "2.04",
+  "unit": "",
+  "note": ""
+ },
+ "cmp0p466.duty_over_mixed": {
+  "value": 1.1996479676817726,
+  "string": "1.20",
+  "unit": "",
+  "note": ""
+ },
+ "cmp0p466.estimate_ratio": {
+  "value": 1.7228845568556586,
+  "string": "1.72",
+  "unit": "",
+  "note": ""
+ },
+ "cmp0p466.duty_over_nogravity_coldside": {
+  "value": 2.014823349280045,
+  "string": "2.01",
+  "unit": "",
+  "note": ""
+ },
+ "cmp0p466.U_nogravity": {
+  "value": 90.94591242401029,
+  "string": "91",
+  "unit": "W/m2K",
+  "note": ""
+ },
+ "cmp0p466.U_mixed": {
+  "value": 174.9857446232874,
+  "string": "175",
+  "unit": "W/m2K",
+  "note": ""
+ },
+ "cmp0p466.U_limit": {
+  "value": 249.706239110125,
+  "string": "250",
+  "unit": "W/m2K",
+  "note": ""
+ },
+ "cmp.duty_over_nogravity_min": {
+  "value": 2.0365056344122308,
+  "string": "2.0",
+  "unit": "",
+  "note": ""
+ },
+ "cmp.duty_over_nogravity_max": {
+  "value": 2.6316809204932015,
+  "string": "2.6",
+  "unit": "",
+  "note": ""
+ },
+ "cmp.estimate_ratio_min": {
+  "value": 1.7228845568556586,
+  "string": "1.72",
+  "unit": "",
+  "note": ""
+ },
+ "cmp.estimate_ratio_max": {
+  "value": 2.069673073883205,
+  "string": "2.07",
+  "unit": "",
+  "note": ""
+ },
+ "reading16.rho_nf": {
+  "value": 1063.0380816499999,
+  "string": "1063",
+  "unit": "kg/m3",
+  "note": ""
+ },
+ "reading16.rhocp": {
+  "value": 4.145844331673608,
+  "string": "4.146",
+  "unit": "MJ/m3K",
+  "note": ""
+ },
+ "reading16.Qc_as_read": {
+  "value": 597.0015837609994,
+  "string": "597.0",
+  "unit": "W",
+  "note": ""
+ },
+ "reading16.Qc_corrected": {
+  "value": 576.1065283293644,
+  "string": "576.1",
+  "unit": "W",
+  "note": ""
+ },
+ "reading16.eps_corrected": {
+  "value": 14.855002086711657,
+  "string": "14.9",
+  "unit": "%",
+  "note": ""
+ },
+ "reading16.U_corrected": {
+  "value": 232.66064683225895,
+  "string": "233",
+  "unit": "W/m2K",
+  "note": ""
+ },
+ "reading16.dens_corr": {
+  "value": 0.965,
+  "string": "0.965",
+  "unit": "",
+  "note": ""
+ },
+ "reading17.rho_nf": {
+  "value": 1063.09690125,
+  "string": "1063",
+  "unit": "kg/m3",
+  "note": ""
+ },
+ "reading17.rhocp": {
+  "value": 4.146132822168565,
+  "string": "4.146",
+  "unit": "MJ/m3K",
+  "note": ""
+ },
+ "reading17.Qc_as_read": {
+  "value": 580.458595103599,
+  "string": "580.5",
+  "unit": "W",
+  "note": ""
+ },
+ "reading17.Qc_corrected": {
+  "value": 560.1425442749731,
+  "string": "560.1",
+  "unit": "W",
+  "note": ""
+ },
+ "reading17.eps_corrected": {
+  "value": 12.943589381914917,
+  "string": "12.9",
+  "unit": "%",
+  "note": ""
+ },
+ "reading17.U_corrected": {
+  "value": 224.23741424552225,
+  "string": "224",
+  "unit": "W/m2K",
+  "note": ""
+ },
+ "reading17.dens_corr": {
+  "value": 0.965,
+  "string": "0.965",
+  "unit": "",
+  "note": ""
+ },
+ "reading18.rho_nf": {
+  "value": 1063.0822183999999,
+  "string": "1063",
+  "unit": "kg/m3",
+  "note": ""
+ },
+ "reading18.rhocp": {
+  "value": 4.146060692816691,
+  "string": "4.146",
+  "unit": "MJ/m3K",
+  "note": ""
+ },
+ "reading18.Qc_as_read": {
+  "value": 555.5721328374366,
+  "string": "555.6",
+  "unit": "W",
+  "note": ""
+ },
+ "reading18.Qc_corrected": {
+  "value": 536.1271081881263,
+  "string": "536.1",
+  "unit": "W",
+  "note": ""
+ },
+ "reading18.eps_corrected": {
+  "value": 13.362856091522127,
+  "string": "13.4",
+  "unit": "%",
+  "note": ""
+ },
+ "reading18.U_corrected": {
+  "value": 215.45754274798435,
+  "string": "215",
+  "unit": "W/m2K",
+  "note": ""
+ },
+ "reading18.dens_corr": {
+  "value": 0.965,
+  "string": "0.965",
+  "unit": "",
+  "note": ""
+ },
+ "reading19.rho_nf": {
+  "value": 1079.6129312,
+  "string": "1080",
+  "unit": "kg/m3",
+  "note": ""
+ },
+ "reading19.rhocp": {
+  "value": 4.086842455528545,
+  "string": "4.087",
+  "unit": "MJ/m3K",
+  "note": ""
+ },
+ "reading19.Qc_as_read": {
+  "value": 322.8605539867551,
+  "string": "322.9",
+  "unit": "W",
+  "note": ""
+ },
+ "reading19.Qc_corrected": {
+  "value": 307.3632473953909,
+  "string": "307.4",
+  "unit": "W",
+  "note": ""
+ },
+ "reading19.eps_corrected": {
+  "value": -16.55250420350937,
+  "string": "-16.6",
+  "unit": "%",
+  "note": ""
+ },
+ "reading19.U_corrected": {
+  "value": 145.2806868368751,
+  "string": "145",
+  "unit": "W/m2K",
+  "note": ""
+ },
+ "reading19.dens_corr": {
+  "value": 0.952,
+  "string": "0.952",
+  "unit": "",
+  "note": ""
+ },
+ "reading20.rho_nf": {
+  "value": 1079.6595799999998,
+  "string": "1080",
+  "unit": "kg/m3",
+  "note": ""
+ },
+ "reading20.rhocp": {
+  "value": 4.087053701944408,
+  "string": "4.087",
+  "unit": "MJ/m3K",
+  "note": ""
+ },
+ "reading20.Qc_as_read": {
+  "value": 302.4419739438861,
+  "string": "302.4",
+  "unit": "W",
+  "note": ""
+ },
+ "reading20.Qc_corrected": {
+  "value": 287.92475919457956,
+  "string": "287.9",
+  "unit": "W",
+  "note": ""
+ },
+ "reading20.eps_corrected": {
+  "value": -10.05255839417336,
+  "string": "-10.1",
+  "unit": "%",
+  "note": ""
+ },
+ "reading20.U_corrected": {
+  "value": 138.57081329599555,
+  "string": "139",
+  "unit": "W/m2K",
+  "note": ""
+ },
+ "reading20.dens_corr": {
+  "value": 0.952,
+  "string": "0.952",
+  "unit": "",
+  "note": ""
+ },
+ "susp.Qc_diff_as_read_max": {
+  "value": 4.995302109513866,
+  "string": "5.0",
+  "unit": "%",
+  "note": ""
+ },
+ "susp.Qc_diff_corrected_max": {
+  "value": 0.14019265241864698,
+  "string": "0.1",
+  "unit": "%",
+  "note": ""
+ },
+ "dose.tio2_g_rule": {
+  "value": 850.0000000000001,
+  "string": "850.0",
+  "unit": "g",
+  "note": ""
+ },
+ "dose.ash_g_rule": {
+  "value": 377.20000000000005,
+  "string": "377.2",
+  "unit": "g",
+  "note": ""
+ },
+ "dose.tio2_diff_pct": {
+  "value": -1.1102230246251565e-14,
+  "string": "-0.00",
+  "unit": "%",
+  "note": ""
+ },
+ "dose.ash_diff_pct": {
+  "value": -0.05302226935314236,
+  "string": "-0.05",
+  "unit": "%",
+  "note": ""
+ },
+ "dose.tio2_vol_L": {
+  "value": 0.19999999999999998,
+  "string": "0.200",
+  "unit": "L",
+  "note": ""
+ },
+ "dose.ash_vol_L": {
+  "value": 0.19989395546129374,
+  "string": "0.200",
+  "unit": "L",
+  "note": ""
+ },
+ "dose.mixture_vol_L": {
+  "value": 10.399893955461293,
+  "string": "10.40",
+  "unit": "L",
+  "note": ""
+ },
+ "dose.tio2_only_phi_pct": {
+  "value": 1.9607843137254901,
+  "string": "1.96",
+  "unit": "%",
+  "note": ""
+ },
+ "dose.hybrid_tio2_phi_pct": {
+  "value": 1.9230965321042917,
+  "string": "1.92",
+  "unit": "%",
+  "note": ""
+ },
+ "dose.hybrid_ash_phi_pct": {
+  "value": 1.9220768626811189,
+  "string": "1.92",
+  "unit": "%",
+  "note": ""
+ },
+ "dose.hybrid_phi_total_pct": {
+  "value": 3.84517339478541,
+  "string": "3.85",
+  "unit": "%",
+  "note": ""
+ },
+ "dose.reading16.Qc_change_pct": {
+  "value": 0.011875377538284049,
+  "string": "0.01",
+  "unit": "%",
+  "note": ""
+ },
+ "dose.reading16.eps_actual_phi": {
+  "value": 14.84319287209831,
+  "string": "14.8",
+  "unit": "%",
+  "note": ""
+ },
+ "dose.reading16.U_actual_phi": {
+  "value": 232.67343541296188,
+  "string": "233",
+  "unit": "W/m2K",
+  "note": ""
+ },
+ "dose.reading17.Qc_change_pct": {
+  "value": 0.011877335580723347,
+  "string": "0.01",
+  "unit": "%",
+  "note": ""
+ },
+ "dose.reading17.eps_actual_phi": {
+  "value": 12.931762450423554,
+  "string": "12.9",
+  "unit": "%",
+  "note": ""
+ },
+ "dose.reading17.U_actual_phi": {
+  "value": 224.24986913015553,
+  "string": "224",
+  "unit": "W/m2K",
+  "note": ""
+ },
+ "dose.reading18.Qc_change_pct": {
+  "value": 0.011876846049996281,
+  "string": "0.01",
+  "unit": "%",
+  "note": ""
+ },
+ "dose.reading18.eps_actual_phi": {
+  "value": 13.351032920670471,
+  "string": "13.4",
+  "unit": "%",
+  "note": ""
+ },
+ "dose.reading18.U_actual_phi": {
+  "value": 215.46948265427082,
+  "string": "215",
+  "unit": "W/m2K",
+  "note": ""
+ },
+ "dose.reading19.Qc_change_pct": {
+  "value": 0.0743430981735349,
+  "string": "0.07",
+  "unit": "%",
+  "note": ""
+ },
+ "dose.reading19.eps_actual_phi": {
+  "value": -16.626308373931035,
+  "string": "-16.6",
+  "unit": "%",
+  "note": ""
+ },
+ "dose.reading19.U_actual_phi": {
+  "value": 145.3391593498905,
+  "string": "145",
+  "unit": "W/m2K",
+  "note": ""
+ },
+ "dose.reading20.Qc_change_pct": {
+  "value": 0.0743475915389924,
+  "string": "0.07",
+  "unit": "%",
+  "note": ""
+ },
+ "dose.reading20.eps_actual_phi": {
+  "value": -10.126689215460155,
+  "string": "-10.1",
+  "unit": "%",
+  "note": ""
+ },
+ "dose.reading20.U_actual_phi": {
+  "value": 138.62491446563104,
+  "string": "139",
+  "unit": "W/m2K",
+  "note": ""
+ },
+ "float.factor_tio2": {
+  "value": 0.9644796012035124,
+  "string": "0.9645",
+  "unit": "",
+  "note": ""
+ },
+ "float.factor_hybrid_ash2200": {
+  "value": 0.9521336512094883,
+  "string": "0.9521",
+  "unit": "",
+  "note": ""
+ },
+ "float.factor_hybrid_ash1886": {
+  "value": 0.9553255571034996,
+  "string": "0.9553",
+  "unit": "",
+  "note": ""
+ },
+ "float.rho_ash_reproducing_0952": {
+  "value": 2213.2042120389824,
+  "string": "2213",
+  "unit": "kg/m3",
+  "note": ""
+ },
+ "float.rho_ash_range_lo": {
+  "value": 2163.829512546994,
+  "string": "2164",
+  "unit": "kg/m3",
+  "note": ""
+ },
+ "float.rho_ash_range_hi": {
+  "value": 2262.6426299168825,
+  "string": "2263",
+  "unit": "kg/m3",
+  "note": ""
+ },
+ "float.diff_1886_vs_2200_pct": {
+  "value": 0.3352371686429434,
+  "string": "0.34",
+  "unit": "%",
+  "note": ""
+ },
+ "float.diff_1886_vs_team_pct": {
+  "value": 0.34932322515752734,
+  "string": "0.35",
+  "unit": "%",
+  "note": ""
+ },
+ "float.team_factor_tio2": {
+  "value": 0.965,
+  "string": "0.965",
+  "unit": "",
+  "note": ""
+ },
+ "float.team_factor_hybrid": {
+  "value": 0.952,
+  "string": "0.952",
+  "unit": "",
+  "note": ""
+ },
+ "file.cold_should_read_ratio_min": {
+  "value": 0.9341666666666667,
+  "string": "0.93",
+  "unit": "",
+  "note": ""
+ },
+ "file.cold_should_read_ratio_max": {
+  "value": 1.1244755244755247,
+  "string": "1.12",
+  "unit": "",
+  "note": ""
+ },
+ "file.hot_should_read_ratio_min": {
+  "value": 0.8900000000000001,
+  "string": "0.89",
+  "unit": "",
+  "note": ""
+ },
+ "file.hot_should_read_ratio_max": {
+  "value": 1.07,
+  "string": "1.07",
+  "unit": "",
+  "note": ""
+ },
+ "check.Qh_maxdiff": {
+  "value": 0.18413471203237997,
+  "string": "0.18",
+  "unit": "%",
+  "note": ""
+ },
+ "check.Qc_maxdiff": {
+  "value": 0.1930058319648209,
+  "string": "0.19",
+  "unit": "%",
+  "note": ""
+ },
+ "check.lmtd_maxdiff": {
+  "value": 0.01951672929326742,
+  "string": "0.02",
+  "unit": "%",
+  "note": ""
+ },
+ "check.U_maxdiff": {
+  "value": 0.6838816480500887,
+  "string": "0.68",
+  "unit": "%",
+  "note": ""
+ },
+ "check.eps_maxdiff": {
+  "value": 0.02107686698982114,
+  "string": "0.02",
+  "unit": "points",
+  "note": ""
+ },
+ "check.U_team_area_maxdiff": {
+  "value": 0.19410459611037822,
+  "string": "0.19",
+  "unit": "%",
+  "note": ""
+ },
+ "worked.r01.Thm": {
+  "value": 47.099999999999994,
+  "string": "47.10",
+  "unit": "degC",
+  "note": ""
+ },
+ "worked.r01.Tcm": {
+  "value": 27.950000000000003,
+  "string": "27.95",
+  "unit": "degC",
+  "note": ""
+ },
+ "worked.r01.rho_h": {
+  "value": 991.0770625,
+  "string": "991.1",
+  "unit": "kg/m3",
+  "note": ""
+ },
+ "worked.r01.cp_h": {
+  "value": 4179.820431276562,
+  "string": "4179.8",
+  "unit": "J/kgK",
+  "note": ""
+ },
+ "worked.r01.rho_c": {
+  "value": 997.9528699999998,
+  "string": "998.0",
+  "unit": "kg/m3",
+  "note": ""
+ },
+ "worked.r01.cp_c": {
+  "value": 4179.2882096747,
+  "string": "4179.3",
+  "unit": "J/kgK",
+  "note": ""
+ },
+ "worked.r01.mh_gs": {
+  "value": 19.82154125,
+  "string": "19.82",
+  "unit": "g/s",
+  "note": ""
+ },
+ "worked.r01.mc_gs": {
+  "value": 19.959057399999995,
+  "string": "19.96",
+  "unit": "g/s",
+  "note": ""
+ },
+ "worked.r01.dTh": {
+  "value": 6.600000000000001,
+  "string": "6.6",
+  "unit": "K",
+  "note": ""
+ },
+ "worked.r01.dTc": {
+  "value": 6.300000000000001,
+  "string": "6.3",
+  "unit": "K",
+  "note": ""
+ },
+ "worked.r01.dT1": {
+  "value": 19.299999999999997,
+  "string": "19.3",
+  "unit": "K",
+  "note": ""
+ },
+ "worked.r01.dT2": {
+  "value": 18.999999999999996,
+  "string": "19.0",
+  "unit": "K",
+  "note": ""
+ },
+ "worked.r01.Qm": {
+  "value": 536.1627520115936,
+  "string": "536.2",
+  "unit": "W",
+  "note": ""
+ },
+ "worked.r01.uU_flow": {
+  "value": 22.923263033260408,
+  "string": "23",
+  "unit": "W/m2K",
+  "note": ""
+ },
+ "worked.r01.uU_temp": {
+  "value": 25.31497345189831,
+  "string": "25",
+  "unit": "W/m2K",
+  "note": ""
+ },
+ "worked.r01.uU_flow_pct": {
+  "value": 7.407677295457904,
+  "string": "7.4",
+  "unit": "%",
+  "note": ""
+ },
+ "worked.r01.uU_temp_pct": {
+  "value": 8.180561109588018,
+  "string": "8.2",
+  "unit": "%",
+  "note": ""
+ },
+ "worked.r01.uU_total_pct": {
+  "value": 11.036089116228922,
+  "string": "11.0",
+  "unit": "%",
+  "note": ""
+ },
+ "worked.r01.uflow_hot_W": {
+  "value": 21.039986896907223,
+  "string": "21",
+  "unit": "W/m2K",
+  "note": ""
+ },
+ "worked.r01.uflow_cold_W": {
+  "value": 9.09917246072496,
+  "string": "9",
+  "unit": "W/m2K",
+  "note": ""
+ },
+ "worked.flow_reading_pct_1p2": {
+  "value": 6.0,
+  "string": "6.0",
+  "unit": "%",
+  "note": ""
+ },
+ "worked.flow_reading_pct_0p466": {
+  "value": 15.450643776824034,
+  "string": "15.5",
+  "unit": "%",
+  "note": ""
+ },
+ "worked.flow_abs_Lmin": {
+  "value": 0.07200000000000001,
+  "string": "0.07",
+  "unit": "L/min",
+  "note": ""
+ },
+ "worked.flow_abs_tube_Lmin": {
+  "value": 0.07200000000000001,
+  "string": "0.072",
+  "unit": "L/min",
+  "note": ""
+ },
+ "worked.flow_abs_hot_Lmin": {
+  "value": 0.16,
+  "string": "0.16",
+  "unit": "L/min",
+  "note": ""
+ },
+ "worked.dTh.r01": {
+  "value": 6.600000000000001,
+  "string": "6.6",
+  "unit": "K",
+  "note": ""
+ },
+ "worked.dTh.r02": {
+  "value": 6.5,
+  "string": "6.5",
+  "unit": "K",
+  "note": ""
+ },
+ "worked.dTh.r03": {
+  "value": 6.300000000000004,
+  "string": "6.3",
+  "unit": "K",
+  "note": ""
+ },
+ "worked.dTh.r04": {
+  "value": 5.700000000000003,
+  "string": "5.7",
+  "unit": "K",
+  "note": ""
+ },
+ "worked.dTh.r05": {
+  "value": 5.5,
+  "string": "5.5",
+  "unit": "K",
+  "note": ""
+ },
+ "worked.dTh.r06": {
+  "value": 5.600000000000001,
+  "string": "5.6",
+  "unit": "K",
+  "note": ""
+ },
+ "worked.dTh.r07": {
+  "value": 6.0,
+  "string": "6.0",
+  "unit": "K",
+  "note": ""
+ },
+ "worked.dTh.r08": {
+  "value": 6.099999999999994,
+  "string": "6.1",
+  "unit": "K",
+  "note": ""
+ },
+ "worked.dTh.r09": {
+  "value": 5.899999999999999,
+  "string": "5.9",
+  "unit": "K",
+  "note": ""
+ },
+ "worked.dTh.r10": {
+  "value": 6.0,
+  "string": "6.0",
+  "unit": "K",
+  "note": ""
+ },
+ "worked.dTh.r11": {
+  "value": 6.100000000000001,
+  "string": "6.1",
+  "unit": "K",
+  "note": ""
+ },
+ "worked.dTh.r12": {
+  "value": 6.200000000000003,
+  "string": "6.2",
+  "unit": "K",
+  "note": ""
+ },
+ "worked.dTh.r13": {
+  "value": 6.300000000000004,
+  "string": "6.3",
+  "unit": "K",
+  "note": ""
+ },
+ "worked.dTh.r14": {
+  "value": 6.300000000000004,
+  "string": "6.3",
+  "unit": "K",
+  "note": ""
+ },
+ "worked.dTh.r15": {
+  "value": 6.100000000000001,
+  "string": "6.1",
+  "unit": "K",
+  "note": ""
+ },
+ "worked.dTh.r16": {
+  "value": 10.799999999999997,
+  "string": "10.8",
+  "unit": "K",
+  "note": ""
+ },
+ "worked.dTh.r17": {
+  "value": 10.299999999999997,
+  "string": "10.3",
+  "unit": "K",
+  "note": ""
+ },
+ "worked.dTh.r18": {
+  "value": 9.899999999999999,
+  "string": "9.9",
+  "unit": "K",
+  "note": ""
+ },
+ "worked.dTh.r19": {
+  "value": 2.6999999999999957,
+  "string": "2.7",
+  "unit": "K",
+  "note": ""
+ },
+ "worked.dTh.r20": {
+  "value": 2.6999999999999957,
+  "string": "2.7",
+  "unit": "K",
+  "note": ""
+ },
+ "setting1.n": {
+  "value": 3.0,
+  "string": "3",
+  "unit": "",
+  "note": ""
+ },
+ "setting1.T_hot_in_min": {
+  "value": 50.1,
+  "string": "50.1",
+  "unit": "degC",
+  "note": ""
+ },
+ "setting1.T_hot_in_max": {
+  "value": 50.4,
+  "string": "50.4",
+  "unit": "degC",
+  "note": ""
+ },
+ "setting1.T_tube_in_min": {
+  "value": 24.8,
+  "string": "24.8",
+  "unit": "degC",
+  "note": ""
+ },
+ "setting1.T_tube_in_max": {
+  "value": 25.0,
+  "string": "25.0",
+  "unit": "degC",
+  "note": ""
+ },
+ "setting1.eps_min": {
+  "value": -6.812279649021789,
+  "string": "-6.8",
+  "unit": "%",
+  "note": ""
+ },
+ "setting1.eps_max": {
+  "value": 3.97283712192966,
+  "string": "4.0",
+  "unit": "%",
+  "note": ""
+ },
+ "setting1.U_min": {
+  "value": 309.4527760721441,
+  "string": "309",
+  "unit": "W/m2K",
+  "note": ""
+ },
+ "setting1.U_max": {
+  "value": 321.1226812571639,
+  "string": "321",
+  "unit": "W/m2K",
+  "note": ""
+ },
+ "setting2.n": {
+  "value": 3.0,
+  "string": "3",
+  "unit": "",
+  "note": ""
+ },
+ "setting2.T_hot_in_min": {
+  "value": 50.1,
+  "string": "50.1",
+  "unit": "degC",
+  "note": ""
+ },
+ "setting2.T_hot_in_max": {
+  "value": 50.2,
+  "string": "50.2",
+  "unit": "degC",
+  "note": ""
+ },
+ "setting2.T_tube_in_min": {
+  "value": 25.7,
+  "string": "25.7",
+  "unit": "degC",
+  "note": ""
+ },
+ "setting2.T_tube_in_max": {
+  "value": 26.0,
+  "string": "26.0",
+  "unit": "degC",
+  "note": ""
+ },
+ "setting2.eps_min": {
+  "value": 4.002602800175083,
+  "string": "4.0",
+  "unit": "%",
+  "note": ""
+ },
+ "setting2.eps_max": {
+  "value": 7.405201221614837,
+  "string": "7.4",
+  "unit": "%",
+  "note": ""
+ },
+ "setting2.U_min": {
+  "value": 269.82898580886257,
+  "string": "270",
+  "unit": "W/m2K",
+  "note": ""
+ },
+ "setting2.U_max": {
+  "value": 277.5182687270242,
+  "string": "278",
+  "unit": "W/m2K",
+  "note": ""
+ },
+ "setting3.n": {
+  "value": 4.0,
+  "string": "4",
+  "unit": "",
+  "note": ""
+ },
+ "setting3.T_hot_in_min": {
+  "value": 50.8,
+  "string": "50.8",
+  "unit": "degC",
+  "note": ""
+ },
+ "setting3.T_hot_in_max": {
+  "value": 50.9,
+  "string": "50.9",
+  "unit": "degC",
+  "note": ""
+ },
+ "setting3.T_tube_in_min": {
+  "value": 23.2,
+  "string": "23.2",
+  "unit": "degC",
+  "note": ""
+ },
+ "setting3.T_tube_in_max": {
+  "value": 24.5,
+  "string": "24.5",
+  "unit": "degC",
+  "note": ""
+ },
+ "setting3.eps_min": {
+  "value": -5.8164961340856625,
+  "string": "-5.8",
+  "unit": "%",
+  "note": ""
+ },
+ "setting3.eps_max": {
+  "value": 11.664748835288966,
+  "string": "11.7",
+  "unit": "%",
+  "note": ""
+ },
+ "setting3.U_min": {
+  "value": 274.4103790581718,
+  "string": "274",
+  "unit": "W/m2K",
+  "note": ""
+ },
+ "setting3.U_max": {
+  "value": 292.98254913825224,
+  "string": "293",
+  "unit": "W/m2K",
+  "note": ""
+ },
+ "setting4.n": {
+  "value": 5.0,
+  "string": "5",
+  "unit": "",
+  "note": ""
+ },
+ "setting4.T_hot_in_min": {
+  "value": 57.0,
+  "string": "57.0",
+  "unit": "degC",
+  "note": ""
+ },
+ "setting4.T_hot_in_max": {
+  "value": 57.1,
+  "string": "57.1",
+  "unit": "degC",
+  "note": ""
+ },
+ "setting4.T_tube_in_min": {
+  "value": 23.1,
+  "string": "23.1",
+  "unit": "degC",
+  "note": ""
+ },
+ "setting4.T_tube_in_max": {
+  "value": 23.3,
+  "string": "23.3",
+  "unit": "degC",
+  "note": ""
+ },
+ "setting4.eps_min": {
+  "value": 6.471409312585184,
+  "string": "6.5",
+  "unit": "%",
+  "note": ""
+ },
+ "setting4.eps_max": {
+  "value": 11.064256710934023,
+  "string": "11.1",
+  "unit": "%",
+  "note": ""
+ },
+ "setting4.U_min": {
+  "value": 229.73245732974473,
+  "string": "230",
+  "unit": "W/m2K",
+  "note": ""
+ },
+ "setting4.U_max": {
+  "value": 235.5168584118819,
+  "string": "236",
+  "unit": "W/m2K",
+  "note": ""
+ },
+ "setting5.n": {
+  "value": 3.0,
+  "string": "3",
+  "unit": "",
+  "note": ""
+ },
+ "setting5.T_hot_in_min": {
+  "value": 62.1,
+  "string": "62.1",
+  "unit": "degC",
+  "note": ""
+ },
+ "setting5.T_hot_in_max": {
+  "value": 62.8,
+  "string": "62.8",
+  "unit": "degC",
+  "note": ""
+ },
+ "setting5.T_tube_in_min": {
+  "value": 24.1,
+  "string": "24.1",
+  "unit": "degC",
+  "note": ""
+ },
+ "setting5.T_tube_in_max": {
+  "value": 24.3,
+  "string": "24.3",
+  "unit": "degC",
+  "note": ""
+ },
+ "setting5.eps_min": {
+  "value": 12.943589381914917,
+  "string": "12.9",
+  "unit": "%",
+  "note": ""
+ },
+ "setting5.eps_max": {
+  "value": 14.855002086711657,
+  "string": "14.9",
+  "unit": "%",
+  "note": ""
+ },
+ "setting5.U_min": {
+  "value": 215.45754274798435,
+  "string": "215",
+  "unit": "W/m2K",
+  "note": ""
+ },
+ "setting5.U_max": {
+  "value": 232.66064683225895,
+  "string": "233",
+  "unit": "W/m2K",
+  "note": ""
+ },
+ "setting6.n": {
+  "value": 2.0,
+  "string": "2",
+  "unit": "",
+  "note": ""
+ },
+ "setting6.T_hot_in_min": {
+  "value": 54.8,
+  "string": "54.8",
+  "unit": "degC",
+  "note": ""
+ },
+ "setting6.T_hot_in_max": {
+  "value": 54.9,
+  "string": "54.9",
+  "unit": "degC",
+  "note": ""
+ },
+ "setting6.T_tube_in_min": {
+  "value": 27.8,
+  "string": "27.8",
+  "unit": "degC",
+  "note": ""
+ },
+ "setting6.T_tube_in_max": {
+  "value": 27.9,
+  "string": "27.9",
+  "unit": "degC",
+  "note": ""
+ },
+ "setting6.eps_min": {
+  "value": -16.55250420350937,
+  "string": "-16.6",
+  "unit": "%",
+  "note": ""
+ },
+ "setting6.eps_max": {
+  "value": -10.05255839417336,
+  "string": "-10.1",
+  "unit": "%",
+  "note": ""
+ },
+ "setting6.U_min": {
+  "value": 138.57081329599555,
+  "string": "139",
+  "unit": "W/m2K",
+  "note": ""
+ },
+ "setting6.U_max": {
+  "value": 145.2806868368751,
+  "string": "145",
+  "unit": "W/m2K",
+  "note": ""
+ },
+ "worked.U_rise_pct": {
+  "value": 36.56599758810759,
+  "string": "37",
+  "unit": "%",
+  "note": ""
+ },
+ "worked.U_model_change_pct": {
+  "value": 7.116427574700723,
+  "string": "7",
+  "unit": "%",
+  "note": ""
+ },
+ "worked.uQh_pct.r19": {
+  "value": 28.574174889465183,
+  "string": "28.6",
+  "unit": "%",
+  "note": ""
+ },
+ "worked.ueps_water_min": {
+  "value": 21.137702136348626,
+  "string": "21",
+  "unit": "points",
+  "note": ""
+ },
+ "worked.ueps_water_max": {
+  "value": 23.94223919647863,
+  "string": "24",
+  "unit": "points",
+  "note": ""
+ },
+ "meta": {
+  "value": null,
+  "string": "",
+  "unit": "",
+  "note": "source energy_balance_as_run.csv sha256 4177b13671418cc626e9c536235afe10603b0cfa7cd708fc53f9138197e9d998; all values computed by asrun.py"
+ }
+}

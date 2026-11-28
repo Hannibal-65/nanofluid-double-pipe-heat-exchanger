@@ -1,0 +1,3 @@
+particle,rho_p_kg_m3,cp_p_J_kgK,status,source
+TiO2,4250,686,PLACEHOLDER textbook values; supplier certificate pending,CH08 PREDICTIONS_FOR_THE_RIG.md Table P-10 and PREDICTIONS_ADDENDUM_V2.md Section 2
+Ash,1886,795,rho_p measured by flask 10 Nov (one batch); cp_p placeholder (coal fly ash stand-in),Run Sheets v1.2 page P1; PREDICTIONS_ADDENDUM_V2.md Section 2

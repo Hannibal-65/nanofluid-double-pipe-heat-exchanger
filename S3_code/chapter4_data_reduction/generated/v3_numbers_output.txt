@@ -1,0 +1,78 @@
+## 1. The five flows (Table 4.2)
+   Re-400: 0.219 L/min; sample in 60 s 219 mL; bore velocity 23.7 mm/s; time in tube 75.9 s
+   Re-800: 0.466 L/min; sample in 60 s 466 mL; bore velocity 50.4 mm/s; time in tube 35.7 s
+   Re-1200: 0.715 L/min; sample in 60 s 715 mL; bore velocity 77.4 mm/s; time in tube 23.3 s
+   Re-1600: 0.965 L/min; sample in 60 s 965 mL; bore velocity 104.5 mm/s; time in tube 17.2 s
+   Re-2000: 1.216 L/min; sample in 45 s 912 mL; bore velocity 131.7 mm/s; time in tube 13.7 s
+   water at 22 C: rho 999.64 kg/m3, mu 9.5478e-04 Pa s
+
+## 2. Particle density, settling, excess density (Section 4.3)
+   displaced 19.3 - 9.1 = 10.2 g; rho_p = 19.3 x 997 / 10.2 = 1886.5 kg/m3
+   8 um at 1886: u_s = 3.238e-05 m/s; in 75.9 s falls 2.46 mm = 17.5 % of the bore
+   15 um at 1886: u_s = 1.138e-04 m/s; in 75.9 s falls 8.64 mm = 61.7 % of the bore
+   flask resolves 0.0544 % of density (0.02 %, 0.0078 %, 0.05 %)
+   TiO2 2 %: excess 65.06 kg/m3 = 0.0651 g/mL = 6.526 % of water; 80 % gate 0.0520 g/mL; flask is 0.8 % of the excess
+   palm ash 2 %: excess 17.78 kg/m3 = 0.0178 g/mL = 1.783 % of water; 80 % gate 0.0142 g/mL; flask is 3.1 % of the excess
+   hybrid 1+1 %: excess 41.42 kg/m3 = 0.0414 g/mL = 4.154 % of water; 80 % gate 0.0331 g/mL; flask is 1.3 % of the excess
+   dose TiO2: 0.02 x 4250 = 85.00 g per litre
+   dose ash: 0.02 x 1886.0 = 37.72 g per litre
+
+## 3. Predicted temperature differences and absolute h (Section 4.7)
+   no gravity dT_c [12.64, 6.97, 4.86, 3.75, 3.07]  dT_w [10.83, 10.22, 9.59, 9.06, 8.62]
+   mixed      dT_c [18.76, 12.01, 9.11, 7.45, 6.37]  dT_w [18.82, 20.59, 21.07, 21.17, 21.13]
+   delta(dT_c) = sqrt2 x 0.2 = 0.2828 K; delta(dT_w) = sqrt(0.2^2 + 0.2^2/2) = 0.2449 K
+   bias on dT_c, %: [2.2, 4.1, 5.8, 7.5, 9.2]; on dT_w: [2.3, 2.4, 2.6, 2.7, 2.8]
+   h band no gravity: 3.6-4.1, 5.1-5.7, 6.7-7.6, 8.3-9.5, 10.0-11.4
+   h band mixed: 2.6-2.8, 3.1-3.5, 3.7-4.2, 4.3-4.9, 4.9-5.6
+   panel Re-800, s 0.05: dTc 4.06 %, dTw 2.40 %, scatter 2 x 0.05/sqrt3 x sqrt(1/6.972^2 + 0.75/10.220^2) = 0.96 %; Q 4.21 %; h 5.06 %; Nu 5.16 %
+   scatter factor sqrt(1/dTc^2+0.75/dTw^2) at Re-800 = 0.1666 per K
+
+## 4. The band, middle row, TiO2 2 % (Section 4.10 panel)
+   slope n of ln h on ln V: [0.288, 0.301, 0.32, 0.337, 0.343]
+   sqrt(1/dTc^2 + 0.75/dTw^2), per K: [0.1125, 0.1666, 0.2246, 0.283, 0.3412]
+   U_rand = 100 x 2 x 0.05 x sqrt(2/3) x that: [0.92, 1.36, 1.83, 2.31, 2.79] %
+   U_flow = (1-n) x sqrt2 x 1 %: [1.01, 0.99, 0.96, 0.94, 0.93] %
+   (1/25) sum(U_rand^2 + U_flow^2) = 0.952
+   common: 0.362^2 + 0.219^2 + 0.0955^2 = 0.1881
+   drift: (100 x 2 x 0.020)^2 x (0.2041^2 + 0.75 x 0.1042^2) = 16 x 0.0498 = 0.797
+   U_mean = sqrt(0.952 + 0.188 + 0.797) = 1.392 %
+   n_k [0.1844, 0.2646, 0.3061, 0.3306, 0.3461]; spread |1.0275 - 1.0495| x 100 = 2.20 %; delta sqrt(2.20^2 + 1^2) = 2.417 %
+   U_k per flow (1-n_k) x delta: [1.97, 1.78, 1.68, 1.62, 1.58]; mean 1.725 %
+   U_comp = sqrt(1.392^2 + 1.725^2) = 2.216 %   (band script: 1.39 and 2.22)
+   0.6 % middle row from the same per-flow terms: sqrt(0.952 + 0.15^2 + 0.07^2 + 0.10^2 + 0.797) = 1.337
+
+## 5. Detection limit and offset in kelvin (Section 4.11)
+   s 0.05: 2 x 0.05 x sqrt(1/3 + 1/10) = 65.8 mK
+   s 0.15: 2 x 0.15 x sqrt(1/3 + 1/10) = 197.5 mK
+   flow part: |-0.853| x sqrt2 x 1 % x 4.864 K = 58.7 mK
+   limit s 0.05: sqrt(66^2 + 59^2) = 88 mK
+   limit s 0.15: sqrt(197^2 + 59^2) = 206 mK
+   factor for a 100 mK offset at the Re-1200 bracket: (4.864 + 0.100)/4.864 = 1.0206; removes dT_c x (f-1): [260.0, 143.0, 100.0, 77.0, 63.0] mK
+
+## 6. Factor C targets (Section 4.11)
+   Re-400: T_b 28.32 C; Re 402, Pr 5.65; Re Pr D/L = 401.6 x 5.649 x 0.014/1.8 = 17.64; Hausen 4.59; 1.86 X^0.33 4.80; predicted Nu(TC-W) 5.15; C 0.931; Eq.19 form above Hausen by 4.6 %
+   Re-800: T_b 25.49 C; Re 801, Pr 6.06; Re Pr D/L = 801.2 x 6.064 x 0.014/1.8 = 37.79; Hausen 5.40; 1.86 X^0.33 6.17; predicted Nu(TC-W) 6.45; C 0.956; Eq.19 form above Hausen by 14.2 %
+   Re-1200: T_b 24.43 C; Re 1201, Pr 6.23; Re Pr D/L = 1201.0 x 6.230 x 0.014/1.8 = 58.20; Hausen 6.09; 1.86 X^0.33 7.11; predicted Nu(TC-W) 7.38; C 0.963; Eq.19 form above Hausen by 16.8 %
+   Re-1600: T_b 23.88 C; Re 1601, Pr 6.32; Re Pr D/L = 1600.8 x 6.320 x 0.014/1.8 = 78.69; Hausen 6.69; 1.86 X^0.33 7.86; predicted Nu(TC-W) 8.16; C 0.963; Eq.19 form above Hausen by 17.4 %
+   Re-2000: T_b 23.53 C; Re 2001, Pr 6.38; Re Pr D/L = 2000.7 x 6.377 x 0.014/1.8 = 99.24; Hausen 7.23; 1.86 X^0.33 8.48; predicted Nu(TC-W) 8.84; C 0.959; Eq.19 form above Hausen by 17.3 %
+
+## 7. The ratio r of the two heat rates (Section 4.9)
+   mixed outlet (model, Q_h = Q_c + Q_loss): [1.085, 1.072, 1.068, 1.065, 1.063]
+   Re-400 with 56 % of the rise missed: 1.085/0.44 = 2.47; Re-2000 with 99 % missed: 1.063/0.01 = 106
+
+## 8. TiO2 2 % predictions against the two bands (check only; Chapter 8 prints them)
+   set B, frozen +3.62 %: against 0.81 to 2.84: 1.27 to 4.47 times; against 1.91 to 3.32: 1.09 to 1.90 times
+   set A, estimate +3.25 %: against 0.81 to 2.84: 1.14 to 4.01 times; against 1.91 to 3.32: 0.98 to 1.70 times
+
+## 9. Effect of an uncorrected offset on the mean of five flows (Section 4.11, isothermal rule)
+   sqrt(mean(1/dT_c)^2 + 0.75 mean(1/dT_w)^2) = 0.2231 per K: 0.223 % per 10 mK; 3.35 points for 0.15 K
+   polynomials at T_b 25.486 C: c_p 4179.9, k 0.6070, mu 8.8065e-04; rho at 22 C 999.64
+   offset-only example: 55.00 - 0.42 = 54.58; two-point 55.31; difference 0.73 K; gain part 0.31 K
+
+## 10. TiO2 2 % band, unrounded, and the predicted change as multiples of it
+   alone 0.8121  compared 1.9062
+   alone 1.3918  compared 2.2162
+   alone 2.8401  compared 3.3227
+   smallest resolvable 0.8121 to 2.8401; comparison 1.9062 to 3.3227
+   set B, frozen +3.62 %: 1.27 to 4.46 times the smallest resolvable change; 1.09 to 1.9 times the comparison band
+   set A, estimate +3.25 %: 1.14 to 4 times the smallest resolvable change; 0.978 to 1.7 times the comparison band

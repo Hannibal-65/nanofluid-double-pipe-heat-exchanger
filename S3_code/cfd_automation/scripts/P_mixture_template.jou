@@ -1,0 +1,137 @@
+; =====================================================================
+; @CASE_ID@ -- PASS @NPASS@   BLOCK P: Fluent MIXTURE model
+; run_case.py v@VERSION@, @STAMP@
+; mesh @MESH@   water + @PARTICLE@ phi @PHI@ d_p @DP_M@ m   slip ON   gravity OFF
+; properties at T_bulk,nf = @TB@ K   T_bulk,hw = @TBH@ K
+; ---------------------------------------------------------------------
+; THIS IS A TEMPLATE (scripts/P_mixture_template.jou), filled by run_case.py.
+; Every section headed "PROBE" is a TUI chain that could NOT be run on the Mac.
+; Probe it on the PC before block P runs: 00_PROTOCOL.md s9.2 and
+; reference/MIXTURE_MODEL_CRIBSHEET.md.  Fix TUI SYNTAX here, in this text file,
+; never in run_case.py.  Never change a value: values arrive only through the
+; placeholders run_case.py fills.  Log every edit in WORK_LOG.md and 07_WHAT_WENT_WRONG.md.
+; Comments stay on their own lines: nothing after a command on the same line.
+; =====================================================================
+/file/set-batch-options no yes yes
+/file/read-case "@MESH_FWD@"
+/define/models/axisymmetric? yes
+/define/models/energy? yes no no no yes
+/define/models/viscous/laminar? yes
+; ---- KNOWN: materials, the V2/V3 chains (mesh loaded first). hot_water = the primary phase;
+; ---- tio2_eff = the particle phase with its real rho and cp and its EFFECTIVE k and mu tables
+/define/materials/change-create air hot_water yes @HW_RHO@ yes @HW_CP@ yes @HW_K@ yes @HW_MU@ no no no no
+/define/materials/change-create air tio2_eff yes constant @P_RHO@ yes constant @P_CP@ yes @P_K@ yes @P_MU@ no no no no
+/define/materials/change-create aluminum copper_sdp2 yes constant 8960 yes constant 385 yes constant 385 no
+; ---- PROBE 1: gravity OFF (Fluent's default; stated so the transcript shows it)
+/define/operating-conditions/gravity no
+; ---- PROBE 2: the mixture model with two phases and the slip velocity ON
+/define/models/multiphase/model mixture
+/define/models/multiphase/number-of-phases 2
+/define/models/multiphase/mixture-parameters yes
+; ---- PROBE 3: the phases. phase-1 (primary) = hot_water; phase-2 (secondary, NOT granular)
+; ---- = tio2_eff with diameter @DP_M@ m
+/define/phases/phase-domain phase-1 water yes hot_water
+/define/phases/phase-domain phase-2 particles yes tio2_eff @DP_M@
+; ---- PROBE 4: phase interaction. Intended: drag schiller-naumann, slip manninen-et-al.
+; ---- These are Fluent's defaults for the mixture model: no command here; CONFIRM in the probe.
+; ---- KNOWN: the solid zone (the fluid zones take their materials from the phases)
+/define/boundary-conditions/solid solid_copper yes copper_sdp2 no no no no no no
+; ---- PROBE 5: nanofluid inlet. Mixture level: T = @T_NF_IN@ K, direction normal.
+; ---- Phase level: phase-1 mass flow @MDOT_NF_P1@ kg/s; phase-2 mass flow @MDOT_NF_P2@ kg/s and
+; ---- volume fraction @PHI@.  Their sum is the single-phase twin's flow, @MDOT_NF@ kg/s.
+/define/boundary-conditions/mass-flow-inlet nf_inlet mixture yes no @T_NF_IN@ no 0 no yes
+/define/boundary-conditions/mass-flow-inlet nf_inlet phase-1 yes no @MDOT_NF_P1@
+/define/boundary-conditions/mass-flow-inlet nf_inlet phase-2 yes no @MDOT_NF_P2@ no @PHI@
+; ---- PROBE 6: hot-water inlet. Mixture level: T = @T_HW_IN@ K. phase-1 @MDOT_HW@ kg/s;
+; ---- phase-2: mass flow 0, volume fraction 0.
+/define/boundary-conditions/mass-flow-inlet hw_inlet mixture yes no @T_HW_IN@ no 0 no yes
+/define/boundary-conditions/mass-flow-inlet hw_inlet phase-1 yes no @MDOT_HW@
+/define/boundary-conditions/mass-flow-inlet hw_inlet phase-2 yes no 0 no 0
+; ---- PROBE 7: outlets. Mixture level: gauge 0 Pa, backflow T; phase-2 backflow volume fraction
+; ---- @PHI@ at nf_outlet and 0 at hw_outlet.
+/define/boundary-conditions/pressure-outlet nf_outlet mixture yes no 0 no @T_NF_OUT_BF@ no yes yes no no
+/define/boundary-conditions/pressure-outlet nf_outlet phase-2 no @PHI@
+/define/boundary-conditions/pressure-outlet hw_outlet mixture yes no 0 no @T_HW_OUT_BF@ no yes yes no no
+/define/boundary-conditions/pressure-outlet hw_outlet phase-2 no 0
+; ---- KNOWN (from V2/V3): reference values and the single-phase methods
+/report/reference-values/temperature 295.15
+/report/reference-values/length 0.014
+/report/reference-values/area 0.00015394
+/solve/set/p-v-coupling 20
+/solve/set/discretization-scheme/pressure 12
+/solve/set/discretization-scheme/mom 1
+/solve/set/discretization-scheme/temperature 1
+; ---- PROBE 8: volume-fraction discretization (second-order upwind) and FIVE residual criteria
+; ---- (continuity, x-velocity, y-velocity, energy, the volume fraction). Four would let the
+; ---- fifth prompt swallow the next line.
+/solve/set/discretization-scheme/mp 1
+/solve/monitors/residual/convergence-criteria 1e-6 1e-6 1e-6 1e-6 1e-6
+; ---- PROBE 9: the four monitors of V3 (mixture level) and the report file (G05 and G21 read it)
+/solve/report-definitions/add tout-nf surface-massavg field temperature surface-names nf_outlet () quit
+/solve/report-definitions/add thw-out surface-massavg field temperature surface-names hw_outlet () quit
+/solve/report-definitions/add twall-i surface-areaavg field temperature surface-names wall_inner_tube () quit
+/solve/report-definitions/add pin-nf surface-areaavg field pressure surface-names nf_inlet () quit
+/solve/report-files/add monitors report-defs tout-nf thw-out twall-i pin-nf () file-name "@MON@" quit
+/solve/initialize/hyb-initialization
+; ---- PROBE 10: patch the particle volume fraction @PHI@ into fluid_inner (0 elsewhere).
+; ---- OPTIONAL: the steady answer does not depend on it. If it cannot be made to work, delete
+; ---- these two lines and say so in WORK_LOG.md.
+/solve/patch phase-2 fluid_inner () mp @PHI@
+; ---- PROBE 11 (the rest): V3's reports, at the MIXTURE level. The markers ==== / ---- must stay
+; ---- exactly as they are: run_case.py parses the transcript by them.
+(display "==== PRE-ITERATION CHECK ====")(newline)
+/report/fluxes/mass-flow no nf_inlet () no
+(display "---- AREA_wall_inner_tube ----")(newline)
+/report/surface-integrals/area wall_inner_tube () no
+(display "---- AREA_wall_outer_pvc ----")(newline)
+/report/surface-integrals/area wall_outer_pvc () no
+(display "==== SOLVE START ====")(newline)
+/solve/iterate @ITERS@
+(display "==== SOLVE END ====")(newline)
+(display "==== STABILITY START ====")(newline)
+/solve/monitors/residual/convergence-criteria 1e-12 1e-12 1e-12 1e-12 1e-12
+/solve/iterate @STAB@
+(display "==== STABILITY END ====")(newline)
+(display "---- T_wall_i ----")(newline)
+/report/surface-integrals/area-weighted-avg wall_inner_tube () temperature no
+(display "---- T_wall_o ----")(newline)
+/report/surface-integrals/area-weighted-avg wall_outer_tube () temperature no
+(display "---- T_pvc ----")(newline)
+/report/surface-integrals/area-weighted-avg wall_outer_pvc () temperature no
+(display "---- T_nf_out ----")(newline)
+/report/surface-integrals/mass-weighted-avg nf_outlet () temperature no
+(display "---- T_nf_in ----")(newline)
+/report/surface-integrals/mass-weighted-avg nf_inlet () temperature no
+(display "---- T_hw_out ----")(newline)
+/report/surface-integrals/mass-weighted-avg hw_outlet () temperature no
+(display "---- T_hw_in ----")(newline)
+/report/surface-integrals/mass-weighted-avg hw_inlet () temperature no
+(display "---- P_nf_in ----")(newline)
+/report/surface-integrals/area-weighted-avg nf_inlet () pressure no
+/report/surface-integrals/area-weighted-avg nf_outlet () pressure no
+(display "---- P_hw ----")(newline)
+/report/surface-integrals/area-weighted-avg hw_inlet () pressure no
+/report/surface-integrals/area-weighted-avg hw_outlet () pressure no
+(display "---- U_nf_in ----")(newline)
+/report/surface-integrals/area-weighted-avg nf_inlet () axial-velocity no
+(display "---- Q_wall_i ----")(newline)
+/report/fluxes/heat-transfer no wall_inner_tube () no
+(display "---- Q_zones ----")(newline)
+/report/fluxes/heat-transfer no wall_inner_tube wall_outer_tube wall_outer_pvc wall_end_left wall_end_right () no
+(display "---- mass flow balance ----")(newline)
+/report/fluxes/mass-flow no nf_inlet nf_outlet hw_inlet hw_outlet () no
+/file/export/ascii "@EX_FIELD@" int_fluid_inner int_solid_copper int_fluid_annulus () no temperature axial-velocity radial-velocity pressure () no
+/file/export/ascii "@EX_WALL_I@" wall_inner_tube () no temperature heat-flux () yes
+/file/export/ascii "@EX_WALL_O@" wall_outer_tube () no temperature heat-flux () yes
+/file/export/ascii "@EX_AXIS@" axis () no temperature axial-velocity pressure () no
+; ---- PROBE 12: gate G18 for block P -- the MIXTURE's cell-centred properties, which must equal
+; ---- set B (this is the check that Fluent mixes the phases the way 07 assumes). All four
+; ---- columns are required: density, specific-heat-cp, thermal-conductivity, viscosity-lam.
+/file/export/ascii "@EX_PROPS@" int_fluid_inner () no temperature density specific-heat-cp thermal-conductivity viscosity-lam () yes
+; ---- PROBE 13 (optional): the particle volume fraction and the drift/slip velocity in the tube.
+; ---- Any column whose name contains vof / volume-fraction and drift / slip / relative is read.
+; ---- If no spelling works, delete this line: the P table then says "not reported".
+/file/export/ascii "@EX_PHASE@" int_fluid_inner () no phase-2-vof phase-2-drift-velocity-magnitude () yes
+/file/write-case-data "@OUTCAS@"
+(display "==== CASE COMPLETE ====")(newline)
+/exit yes

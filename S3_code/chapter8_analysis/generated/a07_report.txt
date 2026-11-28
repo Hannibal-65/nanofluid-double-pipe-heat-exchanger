@@ -1,0 +1,156 @@
+====================================================================================================
+1. CHANGE IN h AT WATER'S VOLUMETRIC FLOW: solved cells (V3 block E, V4 block C) and interpolated cells
+--- test of the interpolation route on the 18 cells that were also solved (0.6 %)
+   fluid set  water_Re  dh_solved  dh_interp  diff_pts  dQ_solved  dQ_interp  dQ_diff_pts  straight_line_diff_pts                        how
+    TiO2   A       400    +1.0479    +1.1015   +0.0536    +0.5557    +0.6219      +0.0662                 +1.4630 extrapolated 5.6 % in flow
+    TiO2   A      1200    +0.9605    +0.9650   +0.0046    +0.3350    +0.3332      -0.0018                 +0.0521               interpolated
+    TiO2   A      2000    +0.8939    +0.8903   -0.0035    +0.2631    +0.2739      +0.0108                 +0.0221               interpolated
+    TiO2   B       400    +1.1844    +1.1790   -0.0054    +0.3175    +0.3139      -0.0036                 +0.0029               interpolated
+    TiO2   B      1200    +1.0549    +1.0543   -0.0006    +0.2592    +0.2607      +0.0014                 +0.0039               interpolated
+    TiO2   B      2000    +1.0111    +1.0118   +0.0007    +0.2383    +0.2365      -0.0017                 -0.1532 extrapolated 0.5 % in flow
+palm ash   A       400    +0.7287    +0.7965   +0.0678    +0.2515    +0.3332      +0.0818                 +1.7745 extrapolated 6.9 % in flow
+palm ash   A      1200    +0.5876    +0.5925   +0.0049    +0.1603    +0.1589      -0.0014                 +0.0620               interpolated
+palm ash   A      2000    +0.4890    +0.4828   -0.0063    +0.1134    +0.1313      +0.0179                 +0.0234               interpolated
+palm ash   B       400    -0.2021    -0.1794   +0.0227    -0.1250    -0.0972      +0.0278                 +0.5985 extrapolated 2.3 % in flow
+palm ash   B      1200    -0.2253    -0.2228   +0.0025    -0.0841    -0.0854      -0.0012                 +0.0236               interpolated
+palm ash   B      2000    -0.2579    -0.2584   -0.0005    -0.0629    -0.0605      +0.0023                 +0.0119               interpolated
+  hybrid   A       400    +0.8887    +0.9491   +0.0604    +0.4042    +0.4779      +0.0737                 +1.6159 extrapolated 6.2 % in flow
+  hybrid   A      1200    +0.7743    +0.7791   +0.0048    +0.2480    +0.2463      -0.0017                 +0.0572               interpolated
+  hybrid   A      2000    +0.6876    +0.6868   -0.0008    +0.2007    +0.2033      +0.0025                 +0.0270               interpolated
+  hybrid   B       400    +0.4910    +0.4999   +0.0089    +0.0972    +0.1091      +0.0119                 +0.2336 extrapolated 0.9 % in flow
+  hybrid   B      1200    +0.4147    +0.4158   +0.0011    +0.0883    +0.0881      -0.0002                 +0.0097               interpolated
+  hybrid   B      2000    +0.3763    +0.3763   -0.0000    +0.0890    +0.0898      +0.0008                 +0.0052               interpolated
+inside the fluid's solved range: 12 cells, |interpolated - solved|: h largest 0.0063 point, median 0.0030; Q largest 0.0179; a straight line instead of the cubic: h largest 0.0620
+outside it (up to 6.9 % in flow): 6 cells, h largest 0.0678 point, Q largest 0.0818
+--- TiO2 0.6 %: change in h [%] at water's volumetric flow; * interpolated, ** extrapolated, *** scaled from 0.6 %
+    set A: +1.048   +1.002*   +0.960   +0.925*   +0.894    mean of five: +0.966
+    set B: +1.184   +1.099*   +1.055   +1.027*   +1.011    mean of five: +1.075
+--- palm ash 0.6 %: change in h [%] at water's volumetric flow; * interpolated, ** extrapolated, *** scaled from 0.6 %
+    set A: +0.729   +0.657*   +0.588   +0.533*   +0.489    mean of five: +0.599
+    set B: -0.202   -0.208*   -0.225   -0.242*   -0.258    mean of five: -0.227
+--- hybrid 0.6 %: change in h [%] at water's volumetric flow; * interpolated, ** extrapolated, *** scaled from 0.6 %
+    set A: +0.889   +0.830*   +0.774   +0.729*   +0.688    mean of five: +0.782
+    set B: +0.491   +0.446*   +0.415   +0.392*   +0.376    mean of five: +0.424
+--- TiO2 0.3 %: change in h [%] at water's volumetric flow; * interpolated, ** extrapolated, *** scaled from 0.6 %
+    set A: +0.523***   +0.501*   +0.483*   +0.461*   +0.443*    mean of five: +0.483
+    set B: +0.588*   +0.549*   +0.526*   +0.511***   +0.504***    mean of five: +0.536
+--- palm ash 0.3 %: change in h [%] at water's volumetric flow; * interpolated, ** extrapolated, *** scaled from 0.6 %
+    set A: +0.362***   +0.328*   +0.296*   +0.265*   +0.239*    mean of five: +0.298
+    set B: -0.095***   -0.100*   -0.105*   -0.113*   -0.119*    mean of five: -0.106
+--- Re-averaged change in h, in Q and their ratio (mean of the five water points)
+   fluid  phi_pct set     dh     dQ    dNu  dQ_over_dh
+    TiO2   +0.300   A +0.483 +0.189 +0.075      +0.392
+    TiO2   +0.300   B +0.536 +0.136 -0.197      +0.253
+    TiO2   +0.600   A +0.966 +0.367 +0.150      +0.380
+    TiO2   +0.600   B +1.075 +0.271 -0.389      +0.252
+  hybrid   +0.600   A +0.782 +0.270 -0.037      +0.346
+  hybrid   +0.600   B +0.424 +0.092 -0.256      +0.217
+palm ash   +0.300   A +0.298 +0.089 -0.113      +0.298
+palm ash   +0.300   B -0.106 -0.038 -0.053      +0.358
+palm ash   +0.600   A +0.599 +0.168 -0.222      +0.280
+palm ash   +0.600   B -0.227 -0.089 -0.119      +0.392
+--- 0.3 % against 0.6 % at equal volumetric flow (ratio of the changes in h)
+    TiO2 set A: 0.500  0.500  0.503  0.499  0.496
+    TiO2 set B: 0.497  0.499  0.499  0.498  0.498
+    palm ash set A: 0.497  0.500  0.505  0.497  0.488
+    palm ash set B: 0.469  0.482  0.466  0.469  0.460
+
+====================================================================================================
+2. THE HYBRID (0.3 % palm ash + 0.3 % TiO2) AGAINST THE MEAN OF ITS PARENTS AT 0.6 %
+                basis set  water_Re  TiO2_h   ash_h   hyb_h  hyb_minus_mean_h  hyb_minus_mean_Nu  hyb_minus_mean_Q  hyb_minus_mean_dP
+              same Re   A       400 +2.5108 +2.5032 +2.5047           -0.0023            -0.0024           -0.0022            -0.0155
+              same Re   A       800 +2.5204 +2.5198 +2.5192           -0.0009            -0.0009           -0.0005            -0.0082
+              same Re   A      1200 +2.5725 +2.5741 +2.5728           -0.0005            -0.0005           -0.0002            -0.0063
+              same Re   A      1600 +2.6001 +2.6034 +2.6011           -0.0006            -0.0006           +0.0006            -0.0055
+              same Re   A      2000 +2.6192 +2.6226 +2.6207           -0.0002            -0.0002           +0.0000            -0.0052
+              same Re   B       400 +1.0544 +0.3963 +0.7246           -0.0008            -0.0045           -0.0001            -0.0309
+              same Re   B       800 +0.9639 +0.4189 +0.6913           -0.0001            -0.0042           +0.0006            -0.0226
+              same Re   B      1200 +0.9111 +0.4445 +0.6783           +0.0005            -0.0038           +0.0007            -0.0201
+              same Re   B      1600 +0.8774 +0.4564 +0.6677           +0.0007            -0.0038           +0.0011            -0.0191
+              same Re   B      2000 +0.8579 +0.4650 +0.6623           +0.0009            -0.0037           +0.0016            -0.0185
+equal volumetric flow   A       400 +1.0479 +0.7287 +0.8887           +0.0004            +0.0004           +0.0006            +0.0002
+equal volumetric flow   A      1200 +0.9605 +0.5876 +0.7743           +0.0003            +0.0003           +0.0003            +0.0001
+equal volumetric flow   A      2000 +0.8939 +0.4890 +0.6876           -0.0038            -0.0038           +0.0124            +0.0010
+equal volumetric flow   B       400 +1.1844 -0.2021 +0.4910           -0.0001            -0.0009           +0.0009            +0.0002
+equal volumetric flow   B      1200 +1.0549 -0.2253 +0.4147           -0.0000            -0.0012           +0.0008            +0.0002
+equal volumetric flow   B      2000 +1.0111 -0.2579 +0.3763           -0.0004            -0.0016           +0.0013            +0.0003
+      equal mass flow   A       400 +0.5356 +0.5385 +0.5370           -0.0001            -0.0001           -0.0000            -0.0039
+      equal mass flow   A      1200 +0.3622 +0.3660 +0.3641           +0.0000            +0.0000           +0.0000            -0.0039
+      equal mass flow   A      2000 +0.2372 +0.2413 +0.2393           +0.0000            +0.0000           +0.0000            -0.0038
+      equal mass flow   B       400 +0.6705 -0.3912 +0.1399           +0.0002            -0.0018           +0.0007            -0.0079
+      equal mass flow   B      1200 +0.4560 -0.4460 +0.0052           +0.0002            -0.0024           +0.0005            -0.0072
+      equal mass flow   B      2000 +0.3548 -0.4992 -0.0722           -0.0000            -0.0028           +0.0013            -0.0069
+rows: 22; largest |hybrid - mean of parents|: h 0.0038, Nu 0.0045, Q 0.0124, dP 0.0309 point
+by basis, largest |difference| in h: {'equal mass flow': 0.0002, 'equal volumetric flow': 0.0038, 'same Re': 0.0023}
+the hybrid lies between its parents in h in 21 of 22 rows
+
+====================================================================================================
+3. SET A MINUS SET B AT EQUAL VOLUMETRIC FLOW, AND THE PROPERTY BEHIND IT
+exponents of h at a fixed volumetric flow: a for k (block D), b for rho c_p (water's own flow exponent), c for mu (block D)
+           a       b       c
+400  +0.8477 +0.2708 -0.0033
+800  +0.7888 +0.2842 -0.0079
+1200 +0.7568 +0.3075 -0.0132
+1600 +0.7385 +0.3248 -0.0189
+2000 +0.7266 +0.3321 -0.0244
+   fluid  water_Re   dh_A   dh_B  gap_pts  from_k  from_cp  from_mu    sum  misfit
+    TiO2       400 +1.048 +1.184   -0.137  -0.557   +0.438   -0.018 -0.137  -0.002
+    TiO2      1200 +0.960 +1.055   -0.094  -0.490   +0.496   -0.071 -0.064  +0.029
+    TiO2      2000 +0.894 +1.011   -0.117  -0.468   +0.536   -0.130 -0.063  +0.054
+palm ash       400 +0.729 -0.202   +0.931  +0.790   +0.158   -0.013 +0.934  +0.006
+palm ash      1200 +0.588 -0.225   +0.813  +0.701   +0.179   -0.053 +0.827  +0.016
+palm ash      2000 +0.489 -0.258   +0.747  +0.673   +0.193   -0.097 +0.769  +0.023
+  hybrid       400 +0.889 +0.491   +0.398  +0.114   +0.298   -0.016 +0.396  +0.002
+  hybrid      1200 +0.774 +0.415   +0.360  +0.103   +0.338   -0.062 +0.380  +0.022
+  hybrid      2000 +0.688 +0.376   +0.311  +0.100   +0.365   -0.113 +0.351  +0.042
+property ratios to water at the Re-1200 point (final-pass bulk values):
+   fluid     kA     kB    muA    muB    cpA    cpB    rho
+    TiO2 1.0082 1.0147 1.0706 1.0149 0.9950 0.9791 1.0195
+palm ash 1.0082 0.9989 1.0700 1.0282 0.9951 0.9894 1.0072
+  hybrid 1.0082 1.0068 1.0703 1.0216 0.9951 0.9842 1.0134
+--- the same exponents as a prediction of each fluid's change in h (not only of the gap)
+   fluid set  water_Re  from_k  from_rhocp  from_mu    law  solved  law_minus_solved
+    TiO2   A       400  +0.682      +0.389   -0.023 +1.048  +1.042            +0.006
+    TiO2   A      1200  +0.615      +0.440   -0.090 +0.965  +0.956            +0.009
+    TiO2   A      2000  +0.592      +0.475   -0.166 +0.901  +0.890            +0.011
+    TiO2   B       400  +1.239      -0.049   -0.005 +1.185  +1.177            +0.007
+    TiO2   B      1200  +1.104      -0.056   -0.020 +1.029  +1.049            -0.020
+    TiO2   B      2000  +1.060      -0.060   -0.036 +0.963  +1.006            -0.043
+palm ash   A       400  +0.695      +0.063   -0.023 +0.736  +0.726            +0.009
+palm ash   A      1200  +0.620      +0.071   -0.089 +0.602  +0.586            +0.016
+palm ash   A      2000  +0.595      +0.077   -0.165 +0.507  +0.488            +0.019
+palm ash   B       400  -0.095      -0.095   -0.009 -0.198  -0.202            +0.004
+palm ash   B      1200  -0.082      -0.107   -0.037 -0.226  -0.226            -0.000
+palm ash   B      2000  -0.078      -0.116   -0.068 -0.262  -0.258            -0.004
+  hybrid   A       400  +0.689      +0.227   -0.023 +0.892  +0.885            +0.008
+  hybrid   A      1200  +0.617      +0.256   -0.090 +0.784  +0.771            +0.012
+  hybrid   A      2000  +0.594      +0.277   -0.166 +0.704  +0.685            +0.019
+  hybrid   B       400  +0.575      -0.072   -0.007 +0.496  +0.490            +0.006
+  hybrid   B      1200  +0.514      -0.082   -0.028 +0.404  +0.414            -0.010
+  hybrid   B      2000  +0.493      -0.088   -0.052 +0.353  +0.376            -0.023
+largest |law - solved|: 0.043
+
+====================================================================================================
+4. HEAT DUTY AGAINST h AT EQUAL VOLUMETRIC FLOW (the 18 solved runs at 0.6 %)
+      fluid set  water_Re     dh     dQ  dQ_over_dh  tube_share  dTout_mK  dTwall_mK   dCap
+HYB_WA_TiO2   A      1200 +0.774 +0.248      +0.320      +0.319   -28.340    -63.450 +0.835
+HYB_WA_TiO2   A      2000 +0.688 +0.201      +0.292      +0.281   -19.310    -50.860 +0.835
+HYB_WA_TiO2   A       400 +0.889 +0.404      +0.455      +0.405   -54.070    -77.330 +0.836
+HYB_WA_TiO2   B      1200 +0.415 +0.088      +0.213      +0.319   +17.340    -22.000 -0.266
+HYB_WA_TiO2   B      2000 +0.376 +0.089      +0.236      +0.281   +10.940    -18.920 -0.266
+HYB_WA_TiO2   B       400 +0.491 +0.097      +0.198      +0.405   +46.350    -17.870 -0.268
+   TiO2_0p6   A      1200 +0.960 +0.335      +0.349      +0.319   -52.970    -84.940 +1.440
+   TiO2_0p6   A      2000 +0.894 +0.263      +0.294      +0.281   -35.580    -71.060 +1.440
+   TiO2_0p6   A       400 +1.048 +0.556      +0.530      +0.405  -110.170   -106.090 +1.440
+   TiO2_0p6   B      1200 +1.055 +0.259      +0.246      +0.319   +21.600    -63.490 -0.183
+   TiO2_0p6   B      2000 +1.011 +0.238      +0.236      +0.281   +12.960    -58.720 -0.182
+   TiO2_0p6   B       400 +1.184 +0.318      +0.268      +0.405   +63.750    -57.850 -0.185
+     WA_0p6   A      1200 +0.588 +0.160      +0.273      +0.319    -3.440    -41.800 +0.231
+     WA_0p6   A      2000 +0.489 +0.113      +0.232      +0.281    -3.600    -33.650 +0.231
+     WA_0p6   A       400 +0.729 +0.251      +0.345      +0.405    +2.560    -48.340 +0.231
+     WA_0p6   B      1200 -0.225 -0.084      +0.373      +0.319   +12.990    +19.850 -0.350
+     WA_0p6   B      2000 -0.258 -0.063      +0.244      +0.281    +8.840    +21.080 -0.349
+     WA_0p6   B       400 -0.202 -0.125      +0.619      +0.405   +28.680    +22.430 -0.351
+range of the change in h: -0.26 to +1.18 %; in Q: -0.13 to +0.56 %
+dQ/dh over the 15 runs with |dh| > 0.3 %: 0.20 to 0.53, median 0.27; tube-side share of the resistance 0.28 to 0.41
+what the rig's sensors would see: outlet temperature moves -110 to +64 mK, mean wall temperature -106 to +22 mK

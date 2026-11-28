@@ -1,0 +1,43 @@
+====================================================================================================
+1. IS THE FLOW LAMINAR IN EVERY RUN?
+largest tube Reynolds number at the bulk properties over the 413 runs: 2048 (T_rig_TiO2_brk_p050_mB_eqQ_Re2000); runs above 2000: 29; above 2100: 0
+rig water at Re 2000: Reynolds number with the outlet viscosity 2072, with the mean wall viscosity 2414; annulus Reynolds number 800 in every run
+
+====================================================================================================
+2. DO THE PARTICLES FOLLOW THE WATER? relaxation time t_p = rho_p d^2 / (18 mu), Stokes number t_p V / D
+                      particle   Re    t_p_s   stokes  settling_um_per_s  residence_s  fall_mm  fall_pct_of_bore
+                   TiO2, 40 nm  400 3.96e-10  6.7e-10            0.00297         75.9 0.000225           0.00161
+                   TiO2, 40 nm 2000 3.96e-10 3.72e-09            0.00297         13.7 4.06e-05           0.00029
+                palm ash, 5 um  400  3.2e-06 5.42e-06               17.1         75.9      1.3              9.28
+                palm ash, 5 um 2000  3.2e-06 3.01e-05               17.1         13.7    0.234              1.67
+                palm ash, 8 um  400 8.19e-06 1.39e-05               43.9         75.9     3.33              23.8
+                palm ash, 8 um 2000 8.19e-06 7.71e-05               43.9         13.7    0.599              4.28
+palm ash, 15 um (unclassified)  400 2.88e-05 4.88e-05                154         75.9     11.7              83.6
+palm ash, 15 um (unclassified) 2000 2.88e-05 0.000271                154         13.7     2.11              15.1
+
+====================================================================================================
+3. BUOYANCY: Gr/Re^2 from the solved rig-water runs (no gravity was solved; this sizes what was left out)
+  Re  dT_tube_K   Gr_tube  GrRe2_tube   Ra_tube  dT_annulus_K  Gr_annulus  GrRe2_annulus
+ 400      10.47  1.72e+05       1.067 8.577e+05         15.37   4.395e+07          68.67
+ 800      10.01 1.368e+05      0.2131 7.329e+05         18.53   4.865e+07          76.02
+1200      9.436 1.187e+05      0.0823 6.569e+05          20.1   5.054e+07          78.97
+1600       8.94 1.069e+05     0.04172 6.035e+05         21.11   5.162e+07          80.65
+2000      8.521  9.84e+04     0.02459 5.631e+05         21.84   5.233e+07          81.77
+--- how a nanofluid would change the tube-side Grashof and Rayleigh numbers at the same wall-to-bulk difference
+    (Gr ~ rho^2 beta / mu^2, Ra = Gr Pr; beta of the dilute suspension taken as water's)
+    TiO2 0.6 %, set A: Gr ratio 0.907, Ra ratio 0.958, Ra^(1/4) ratio 0.9894 (-1.06 %)
+    TiO2 0.6 %, set B: Gr ratio 1.009, Ra ratio 0.988, Ra^(1/4) ratio 0.9970 (-0.30 %)
+    palm ash 0.6 %, set A: Gr ratio 0.886, Ra ratio 0.936, Ra^(1/4) ratio 0.9836 (-1.64 %)
+    palm ash 0.6 %, set B: Gr ratio 0.960, Ra ratio 0.977, Ra^(1/4) ratio 0.9943 (-0.57 %)
+
+====================================================================================================
+4. PROPERTY INPUTS: what a different conductivity or viscosity would do to the change in h at equal flow
+TiO2 at 0.6 %: conductivity ratio under different rules, and the h it implies at equal flow (a x ln k_r):
+    set A, (1+phi)^1.37                                                    k_r 1.0082  ->  h +0.69 % (Re-400 flow) to +0.60 % (Re-2000 flow)
+    Maxwell (set B)                                                        k_r 1.0147  ->  h +1.23 % (Re-400 flow) to +1.06 % (Re-2000 flow)
+    slope 1.69 per unit loading (the regression quoted in finding F-329)   k_r 1.0101  ->  h +0.86 % (Re-400 flow) to +0.73 % (Re-2000 flow)
+    parallel bound, phi k_p + (1-phi) k_w                                  k_r 1.0767  ->  h +6.27 % (Re-400 flow) to +5.37 % (Re-2000 flow)
+viscosity ratio at 0.6 %: 1.015 (Brinkman), 1.07 (set A), 1.175 (the upper value quoted in finding F-340):
+    mu_r 1.015: h at equal flow -0.005 % (Re-400 flow) to -0.036 % (Re-2000 flow); break-even k_eff needed at equal pumping power 1.0022 to 1.0029
+    mu_r 1.07: h at equal flow -0.023 % (Re-400 flow) to -0.165 % (Re-2000 flow); break-even k_eff needed at equal pumping power 1.0098 to 1.0134
+    mu_r 1.175: h at equal flow -0.054 % (Re-400 flow) to -0.394 % (Re-2000 flow); break-even k_eff needed at equal pumping power 1.0235 to 1.0323

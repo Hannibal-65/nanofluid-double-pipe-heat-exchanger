@@ -1,0 +1,10 @@
+family,phi_tio2_pct,phi_ash_pct,expect_set_A,expect_set_B,expect_set_B_clumped,source
+TiO2,2,0,1.1744,0.9876,1.0996,Run Sheets v1.2 RIG CHECK page C (A and B); PREDICTIONS_FOR_THE_RIG.md Table P-8 (clumped)
+PalmAsh,0,2,1.2290,1.2052,,Run Sheets v1.2 RIG CHECK page C
+Hybrid,1,1,1.2011,1.0939,,Run Sheets v1.2 RIG CHECK page C
+TiO2,1,0,,0.9932,1.0459,PREDICTIONS_FOR_THE_RIG.md Table P-8
+TiO2,0.6,0,1.0495,0.9957,,PREDICTIONS_FOR_THE_RIG.md Table P-8
+TiO2,0.3,0,1.0244,0.9978,,PREDICTIONS_FOR_THE_RIG.md Table P-8
+PalmAsh,0,0.6,1.0623,1.0210,,PREDICTIONS_FOR_THE_RIG.md Table P-8
+PalmAsh,0,0.3,1.0307,1.0063,,PREDICTIONS_FOR_THE_RIG.md Table P-8
+Hybrid,0.3,0.3,1.0558,1.0083,,PREDICTIONS_FOR_THE_RIG.md Table P-8

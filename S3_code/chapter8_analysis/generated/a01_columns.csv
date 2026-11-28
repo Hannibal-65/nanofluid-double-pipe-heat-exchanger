@@ -1,0 +1,155 @@
+column,group,unit,meaning,in_V2,in_V3,in_V4,non_empty_rows_of_413
+case_id,1 identity and set-up,text,unique name of the run; also its folder name,1,1,1,413
+status,1 identity and set-up,text,"PASS, FAIL or ERROR after all gates",1,1,1,413
+block,1 identity and set-up,text,case family within the campaign,1,1,1,413
+block_name,1 identity and set-up,text,the family's name in words,1,1,1,413
+set,1 identity and set-up,text,"condition set: alhulaifi (reference study), ours, rig",1,1,1,413
+fluid,1 identity and set-up,text,fluid label,1,1,1,413
+particle,1 identity and set-up,text,first particle,1,1,1,387
+phi,1 identity and set-up,-,volume fraction of the first particle,1,1,1,413
+particle2,1 identity and set-up,text,second particle (hybrid only),1,1,1,49
+phi2,1 identity and set-up,-,volume fraction of the second particle,1,1,1,413
+dp_nm,1 identity and set-up,nm,particle diameter passed to the property module,1,1,1,413
+shape,1 identity and set-up,text,"shape of the first particle (spheres, bricks)",1,1,1,413
+shape2,1 identity and set-up,text,shape of the second particle,0,1,1,32
+prop_model,1 identity and set-up,text,"property set: as_published, model_A (set A), model_B (set B), generic",1,1,1,413
+mu_model_override,1 identity and set-up,text,V2 only: Brinkman forced on two ash rows,1,1,1,2
+mu_rule_override,1 identity and set-up,text,V4 block T: brinkman or kd_agg3,0,0,1,50
+cp_rule_override,1 identity and set-up,text,V3 blocks S1/S2: mass or volume,0,1,1,55
+hybrid_blend,1 identity and set-up,text,how the two parents are mixed: total_phi or own_phi,0,1,1,33
+k_ratio,1 identity and set-up,-,V4 block D: imposed k_nf/k_w,0,0,1,70
+mu_ratio,1 identity and set-up,-,V4 block D: imposed mu_nf/mu_w,0,0,1,70
+rho_ratio,1 identity and set-up,-,V4 block D: imposed rho_nf/rho_w (always 1),0,0,1,70
+cp_ratio,1 identity and set-up,-,V4 block D: imposed cp_nf/cp_w (always 1),0,0,1,70
+basefluid,1 identity and set-up,text,"water properties: variable (tables), frozen, frozen_inlet",1,1,1,413
+Re,1 identity and set-up,-,"nominal tube Reynolds number; on equal-flow rows, the water point whose flow is matched",1,1,1,413
+Re_annulus,1 identity and set-up,-,annulus Reynolds number (800 on every row),1,1,1,413
+T_nf_in_K,1 identity and set-up,K,tube-side inlet temperature,1,1,1,413
+T_hw_in_K,1 identity and set-up,K,hot-water inlet temperature,1,1,1,413
+mesh,1 identity and set-up,text,mesh file,1,1,1,413
+bore_m,1 identity and set-up,m,outer-pipe bore (diameter),1,1,1,413
+outer_wall,1 identity and set-up,text,"outer-wall boundary: adiabatic, or convective with h and T_inf",1,1,1,413
+flow_basis,1 identity and set-up,text,"fixed_Re, equal_volumetric or equal_mass",0,1,1,243
+mdot_override_kg_s,1 identity and set-up,kg/s,imposed tube-side mass flow on equal-flow rows,0,1,1,163
+multiphase,1 identity and set-up,text,V4 block P flag (empty: block P has no rows),0,0,1,0
+stability_iters,1 identity and set-up,-,iterations requested after convergence,0,0,1,127
+export_tier,1 identity and set-up,text,S: field every 10th column; F: full field,1,1,1,413
+prop_status,1 identity and set-up,text,"status of the property inputs (published, PLACEHOLDER, ...)",1,1,1,413
+priority,1 identity and set-up,-,run order priority in the campaign,1,1,1,413
+notes,1 identity and set-up,text,free-text note written by the matrix generator,1,1,1,413
+summary_json,1 identity and set-up,text,relative path of the run's summary.json,1,1,1,413
+v2_twin_case_id,1 identity and set-up,text,the V2 run of the same fluid at fixed Re,0,1,1,128
+v3_twin_case_id,1 identity and set-up,text,the V3 run this V4 row re-solves,0,0,1,4
+ref_case_id,1 identity and set-up,text,the water run this row is compared with,0,1,1,237
+ref_source,1 identity and set-up,text,campaign that holds the reference water run,0,1,1,237
+water_case_id,1 identity and set-up,text,"pure water at the same set, Re and base-fluid treatment",1,1,1,234
+shape_m,2 properties and flow used in the final pass,-,Hamilton-Crosser shape factor,1,1,1,317
+psi,2 properties and flow used in the final pass,-,sphericity,1,1,1,317
+k_model,2 properties and flow used in the final pass,text,conductivity rule used,1,1,1,413
+mu_model,2 properties and flow used in the final pass,text,viscosity rule used,1,1,1,413
+cp_rule,2 properties and flow used in the final pass,text,specific-heat rule used,1,1,1,387
+rho_nf,2 properties and flow used in the final pass,kg/m3,density at the solved bulk temperature,1,1,1,413
+cp_nf,2 properties and flow used in the final pass,J/kg.K,specific heat at the solved bulk temperature,1,1,1,413
+k_nf,2 properties and flow used in the final pass,W/m.K,conductivity at the solved bulk temperature,1,1,1,413
+mu_nf,2 properties and flow used in the final pass,Pa.s,viscosity at the solved bulk temperature,1,1,1,413
+k_source,2 properties and flow used in the final pass,text,"constant, or table read at the solved bulk",1,1,1,413
+mdot_nf,2 properties and flow used in the final pass,kg/s,tube-side mass flow,1,1,1,413
+mdot_hw,2 properties and flow used in the final pass,kg/s,hot-water mass flow,1,1,1,413
+V_mean_m_s,2 properties and flow used in the final pass,m/s,mean tube velocity,1,1,1,413
+Pr,2 properties and flow used in the final pass,-,Prandtl number at the solved bulk,1,1,1,413
+Gz,2 properties and flow used in the final pass,-,Re.Pr.D/L with the nominal Re (the group of the reference study's Eq. 19),1,1,1,413
+Re_m_Pr_n,2 properties and flow used in the final pass,-,Re^0.6681.Pr^0.3,1,1,1,413
+Re_check,2 properties and flow used in the final pass,-,4.mdot/(pi.D.mu) at the final-pass properties,1,1,1,413
+Re_actual,2 properties and flow used in the final pass,-,the run's own Reynolds number (differs from Re on equal-flow rows),0,1,1,243
+T_nf_out_K,3 solver output,K,tube-side outlet temperature (mass-weighted),1,1,1,413
+T_bulk_nf_K,3 solver output,K,"(T_in + T_out)/2, tube side",1,1,1,413
+T_wall_i_K,3 solver output,K,area-mean inner-wall temperature,1,1,1,413
+dT_wall_bulk_K,3 solver output,K,T_wall_i - T_bulk_nf,1,1,1,413
+dT_lm_K,3 solver output,K,log-mean of the inlet and outlet wall-to-bulk differences,1,1,1,413
+T_hw_out_K,3 solver output,K,hot-water outlet temperature,1,1,1,413
+T_bulk_hw_K,3 solver output,K,"(T_in + T_out)/2, annulus",1,1,1,413
+T_wall_o_K,3 solver output,K,area-mean outer surface temperature of the copper tube,1,1,1,413
+T_pvc_K,3 solver output,K,area-mean temperature of the outer pipe's inner surface,1,1,1,413
+Q_W,3 solver output,W,heat received by the tube-side fluid through the inner wall,1,1,1,413
+Q_pvc_W,3 solver output,W,heat lost through the outer wall (0 if adiabatic),1,1,1,413
+h_W_m2K,4 heat-transfer coefficients (three definitions),W/m2.K,bulk-mean: Q/(A_i (T_wall - T_b)); the primary definition,1,1,1,413
+Nu,4 heat-transfer coefficients (three definitions),-,"h D_i / k_nf, bulk-mean",1,1,1,413
+h_ref_inlet_W_m2K,4 heat-transfer coefficients (three definitions),W/m2.K,inlet-referenced: Q/(A_i (T_wall - T_in)),1,1,1,413
+Nu_ref_inlet,4 heat-transfer coefficients (three definitions),-,inlet-referenced Nusselt number,1,1,1,413
+h_lmtd_W_m2K,4 heat-transfer coefficients (three definitions),W/m2.K,log-mean: Q/(A_i dT_lm),1,1,1,413
+Nu_lmtd,4 heat-transfer coefficients (three definitions),-,log-mean Nusselt number,1,1,1,413
+h_o_W_m2K,5 hydraulics and exchanger,W/m2.K,annulus-side coefficient on the tube's outer surface,1,1,1,413
+Nu_o,5 hydraulics and exchanger,-,annulus-side Nusselt number,1,1,1,413
+dP_Pa,5 hydraulics and exchanger,Pa,"tube-side pressure drop, inlet to outlet",1,1,1,413
+dP_HP_Pa,5 hydraulics and exchanger,Pa,Hagen-Poiseuille pressure drop at the same flow,1,1,1,413
+dP_over_HP,5 hydraulics and exchanger,-,dP_Pa / dP_HP_Pa,1,1,1,413
+f,5 hydraulics and exchanger,-,"Darcy friction factor over the whole tube, entrance included",1,1,1,413
+fRe,5 hydraulics and exchanger,-,"f.Re over the whole tube, entrance included (not the developed-flow value)",1,1,1,413
+pump_W,5 hydraulics and exchanger,W,"pumping power, dP times volumetric flow",1,1,1,413
+dP_hw_Pa,5 hydraulics and exchanger,Pa,annulus pressure drop,1,1,1,413
+LMTD_K,5 hydraulics and exchanger,K,counter-flow log-mean temperature difference of the exchanger,1,1,1,413
+U_i_W_m2K,5 hydraulics and exchanger,W/m2.K,overall coefficient on the inner area,1,1,1,413
+effectiveness,5 hydraulics and exchanger,-,exchanger effectiveness,1,1,1,413
+NTU,5 hydraulics and exchanger,-,number of transfer units,1,1,1,413
+C_r,5 hydraulics and exchanger,-,capacity-rate ratio,1,1,1,413
+hard_fail,6 quality,text,list of failed hard gates (empty on every row),1,1,1,0
+soft_fail,6 quality,text,list of soft flags,1,1,1,0
+passes,6 quality,-,number of solver passes,1,1,1,413
+last_shift_K,6 quality,K,change of the solved bulk temperature between the last two passes,1,1,1,413
+iter_converged_last,6 quality,-,iteration at which the last pass met the residual target,1,1,1,413
+iter_total,6 quality,-,iterations over all passes,1,1,1,413
+wall_clock_total_s,6 quality,s,solver time over all passes,1,1,1,413
+energy_imbalance_pct,6 quality,%,"wall heat against mdot.cp.dT, tube side",1,1,1,413
+energy_imbalance_hw_pct,6 quality,%,the same on the annulus side,1,1,1,413
+T_out_drift_100it_K,6 quality,K,range of the outlet temperature over the last 100 iterations (gate G05),1,1,1,413
+T_wall_drift_100it_K,6 quality,K,"range of the inner-wall temperature over the last 100 iterations (gate G21, V4)",0,0,1,127
+G21_hard,6 quality,bool,whether G21 is a hard gate on this row,0,0,1,127
+stability_iters_ran,6 quality,-,stability iterations actually run,0,0,1,127
+iter_cap_ran,6 quality,-,iteration cap in force,0,0,1,127
+mixture_reported,6 quality,text,V4 block P field (empty),0,0,1,0
+vof_min,6 quality,-,V4 block P field (empty),0,0,1,0
+vof_max,6 quality,-,V4 block P field (empty),0,0,1,0
+vof_max_dev_rel,6 quality,-,V4 block P field (empty),0,0,1,0
+slip_max_m_s,6 quality,m/s,V4 block P field (empty),0,0,1,0
+pwl_worst_err,6 quality,-,worst fractional error of the property tables in the cells (gate G18),1,1,1,325
+delta_T_exit_m,6 quality,m,thermal boundary-layer thickness at the tube exit,1,1,1,413
+Q_axial_copper_max_W,6 quality,W,largest heat flow along the copper wall,1,1,1,413
+field_stride,6 quality,-,axial stride of field.csv (10 or 1),1,1,1,413
+fluent,6 quality,text,Fluent version string (parsed in V4 only),1,1,1,127
+run_case_sha,6 quality,text,hash of the run script,1,1,1,413
+Nu_hausen,7 comparisons written by the campaign,-,Hausen correlation at the run's Re and Pr,1,1,1,413
+Nu_sieder_tate,7 comparisons written by the campaign,-,Sieder-Tate correlation (reference study's Eq. 19),1,1,1,413
+Nu_shah,7 comparisons written by the campaign,-,Shah correlation,1,1,1,413
+lmtd_vs_hausen_pct,7 comparisons written by the campaign,%,log-mean Nu against Hausen,1,1,1,413
+lmtd_vs_sieder_tate_pct,7 comparisons written by the campaign,%,log-mean Nu against Sieder-Tate,1,1,1,413
+lmtd_vs_shah_pct,7 comparisons written by the campaign,%,log-mean Nu against Shah,1,1,1,413
+Nu_ratio,7 comparisons written by the campaign,-,Nu / Nu of water_case_id (same Re),1,1,1,234
+h_ratio,7 comparisons written by the campaign,-,h / h of water_case_id (same Re),1,1,1,234
+dP_ratio,7 comparisons written by the campaign,-,dP / dP of water_case_id,1,1,1,234
+pump_ratio,7 comparisons written by the campaign,-,pumping power / that of water_case_id,1,1,1,234
+dNu_pct,7 comparisons written by the campaign,%,100 (Nu_ratio - 1),1,1,1,234
+dh_pct,7 comparisons written by the campaign,%,100 (h_ratio - 1),1,1,1,234
+ddP_pct,7 comparisons written by the campaign,%,100 (dP_ratio - 1),1,1,1,234
+ref_h,"8 ratios to the reference water run (V3, V4)",W/m2.K,h of ref_case_id,0,1,1,237
+ref_ratio_h,"8 ratios to the reference water run (V3, V4)",-,the run's h divided by ref_h,0,1,1,237
+ref_Nu,"8 ratios to the reference water run (V3, V4)",-,Nu of ref_case_id,0,1,1,237
+ref_ratio_Nu,"8 ratios to the reference water run (V3, V4)",-,the run's Nu divided by ref_Nu,0,1,1,237
+ref_h_ref_inlet,"8 ratios to the reference water run (V3, V4)",W/m2.K,h_ref_inlet of ref_case_id,0,1,1,237
+ref_ratio_h_ref_inlet,"8 ratios to the reference water run (V3, V4)",-,the run's h_ref_inlet divided by ref_h_ref_inlet,0,1,1,237
+ref_Nu_ref_inlet,"8 ratios to the reference water run (V3, V4)",-,Nu_ref_inlet of ref_case_id,0,1,1,237
+ref_ratio_Nu_ref_inlet,"8 ratios to the reference water run (V3, V4)",-,the run's Nu_ref_inlet divided by ref_Nu_ref_inlet,0,1,1,237
+ref_h_lmtd,"8 ratios to the reference water run (V3, V4)",W/m2.K,h_lmtd of ref_case_id,0,1,1,237
+ref_ratio_h_lmtd,"8 ratios to the reference water run (V3, V4)",-,the run's h_lmtd divided by ref_h_lmtd,0,1,1,237
+ref_Nu_lmtd,"8 ratios to the reference water run (V3, V4)",-,Nu_lmtd of ref_case_id,0,1,1,237
+ref_ratio_Nu_lmtd,"8 ratios to the reference water run (V3, V4)",-,the run's Nu_lmtd divided by ref_Nu_lmtd,0,1,1,237
+ref_Q,"8 ratios to the reference water run (V3, V4)",W,Q of ref_case_id,0,1,1,237
+ref_ratio_Q,"8 ratios to the reference water run (V3, V4)",-,the run's Q divided by ref_Q,0,1,1,237
+ref_dP,"8 ratios to the reference water run (V3, V4)",Pa,dP of ref_case_id,0,1,1,237
+ref_ratio_dP,"8 ratios to the reference water run (V3, V4)",-,the run's dP divided by ref_dP,0,1,1,237
+ref_pump,"8 ratios to the reference water run (V3, V4)",W,pump of ref_case_id,0,1,1,237
+ref_ratio_pump,"8 ratios to the reference water run (V3, V4)",-,the run's pump divided by ref_pump,0,1,1,237
+ref_T_wall,"8 ratios to the reference water run (V3, V4)",K,T_wall of ref_case_id,0,1,1,237
+ref_ratio_T_wall,"8 ratios to the reference water run (V3, V4)",-,the run's T_wall divided by ref_T_wall,0,1,1,237
+ref_mdot,"8 ratios to the reference water run (V3, V4)",kg/s,mdot of ref_case_id,0,1,1,237
+ref_ratio_mdot,"8 ratios to the reference water run (V3, V4)",-,the run's mdot divided by ref_mdot,0,1,1,237
+ref_status,"8 ratios to the reference water run (V3, V4)",text,status of ref_case_id,0,1,1,237
