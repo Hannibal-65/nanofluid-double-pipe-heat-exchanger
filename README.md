@@ -2,7 +2,7 @@
 
 **Experimental and Numerical Investigation of Nanofluid Heat Transfer Enhancement in a Double-Pipe Heat Exchanger**
 
-Senior Design Project 2, Department of Mechanical Engineering, Yanbu Industrial College, November 2026
+Senior Design Project 2, Department of Mechanical Engineering, Yanbu Industrial College, December 2026
 
 ## What this is
 
